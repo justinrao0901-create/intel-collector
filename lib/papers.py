@@ -41,10 +41,9 @@ CHINA_KW = ("tsinghua", "peking university", "chinese academy", "shanghai ai lab
             "中国", "清华", "北大", "中科院", "米哈游", "中国电信", "蚂蚁", "阶跃", "百川", "智源",
             "商汤", "讯飞", "旷视", "快手", "小米", "美团", "网易", "混元", "通义")
 
-# 深度文章源(7 家白名单 RSS,宁缺毋滥)。Anthropic/Meta AI 无稳定 RSS、走生成端 WebSearch 补查。
+# 深度文章源(6 家白名单 RSS,宁缺毋滥)。Anthropic/Meta AI/DeepMind 无稳定 RSS 或 feed 描述为空、走生成端 WebSearch 补查。
 TECH_BLOG_SOURCES = [
     ("OpenAI", "https://openai.com/news/rss.xml", "official"),
-    ("Google DeepMind", "https://deepmind.google/blog/rss.xml", "official"),
     ("NVIDIA Developer", "https://developer.nvidia.com/blog/feed", "official"),
     ("Microsoft Research", "https://www.microsoft.com/en-us/research/feed/", "official"),
     ("Simon Willison", "https://simonwillison.net/atom/entries/", "independent"),
