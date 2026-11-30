@@ -1321,17 +1321,20 @@
       "method": "scrape",
       "url": "https://www.checkout.com/blog",
       "window_h": null,
-      "enabled": true
+      "enabled": true,
+      "link_path": "/blog",
+      "note": "首页混入产品/方案导航, link_path 只抓 /blog/ 文章"
     },
     {
       "name": "Fed Reserve",
       "section": "payment",
       "tier": "T1",
       "priority": 1,
-      "method": "scrape",
-      "url": "https://www.federalreserve.gov/paymentsystems.htm",
+      "method": "rss",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "window_h": 336,
-      "enabled": true
+      "enabled": true,
+      "note": "原 paymentsystems.htm 静态页无日期; 改 press_all.xml 全量新闻稿(关键词过滤支付相关)"
     },
     {
       "name": "ECB Press",
