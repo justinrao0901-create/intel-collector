@@ -4,7 +4,7 @@
     "OpenAI News": {
       "section": "ai",
       "method": "rss",
-      "count": 8,
+      "count": 6,
       "ok": true,
       "latest_pub": "2026-11-24"
     },
@@ -18,9 +18,8 @@
     "Google DeepMind": {
       "section": "ai",
       "method": "rss",
-      "count": 2,
-      "ok": true,
-      "latest_pub": "2026-11-24"
+      "count": 0,
+      "ok": false
     },
     "Microsoft AI Blog": {
       "section": "ai",
@@ -53,7 +52,7 @@
     "TechCrunch AI": {
       "section": "ai",
       "method": "rss",
-      "count": 4,
+      "count": 3,
       "ok": true,
       "latest_pub": "2026-11-29"
     },
@@ -74,26 +73,23 @@
     "arXiv cs.CL": {
       "section": "ai",
       "method": "rss",
-      "count": 0,
-      "ok": true
+      "count": 301,
+      "ok": true,
+      "latest_pub": "2026-11-30"
     },
     "arXiv cs.AI": {
       "section": "ai",
       "method": "rss",
-      "count": 0,
-      "ok": true
+      "count": 656,
+      "ok": true,
+      "latest_pub": "2026-11-30"
     },
     "arXiv cs.LG": {
       "section": "ai",
       "method": "rss",
-      "count": 0,
-      "ok": true
-    },
-    "Import AI": {
-      "section": "ai",
-      "method": "api",
-      "count": 0,
-      "ok": false
+      "count": 635,
+      "ok": true,
+      "latest_pub": "2026-11-30"
     },
     "Interconnects": {
       "section": "ai",
@@ -136,12 +132,6 @@
       "count": 3,
       "ok": true,
       "latest_pub": "2026-11-20"
-    },
-    "Semianalysis": {
-      "section": "ai",
-      "method": "api",
-      "count": 0,
-      "ok": false
     },
     "Lilian Weng": {
       "section": "ai",
@@ -188,8 +178,8 @@
     "Fierce Pharma": {
       "section": "vaccine",
       "method": "rss",
-      "count": 25,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     "STAT News": {
       "section": "vaccine",
@@ -388,15 +378,8 @@
     "Fierce Biotech": {
       "section": "vaccine",
       "method": "rss",
-      "count": 25,
-      "ok": true
-    },
-    "EMA": {
-      "section": "vaccine",
-      "method": "scrape",
       "count": 0,
-      "ok": true,
-      "latest_pub": "2023-11-06"
+      "ok": false
     },
     "BioNTech": {
       "section": "vaccine",
@@ -423,7 +406,7 @@
       "method": "rss",
       "count": 8,
       "ok": true,
-      "latest_pub": "2026-11-29"
+      "latest_pub": "2026-11-30"
     },
     "Labiotech.eu": {
       "section": "vaccine",
@@ -503,9 +486,9 @@
     "Nucleic Acids Research": {
       "section": "synbio",
       "method": "rss",
-      "count": 27,
+      "count": 34,
       "ok": true,
-      "latest_pub": "2026-11-28"
+      "latest_pub": "2026-11-30"
     },
     "Nature Reviews Bioengineering": {
       "section": "synbio",
@@ -545,7 +528,7 @@
     "PYMNTS.com": {
       "section": "payment",
       "method": "rss",
-      "count": 9,
+      "count": 10,
       "ok": true,
       "latest_pub": "2026-11-30"
     },
@@ -621,41 +604,30 @@
     "ECB Press": {
       "section": "payment",
       "method": "rss",
-      "count": 15,
+      "count": 14,
       "ok": true,
       "latest_pub": "2026-11-28"
-    },
-    "Circle Blog": {
-      "section": "payment",
-      "method": "scrape",
-      "count": 0,
-      "ok": true,
-      "latest_pub": "2026-04-08"
     }
   },
   "alarms": {
     "fail": [
       "Absci Blog",
       "BioNTech",
-      "Import AI",
-      "Semianalysis",
+      "Fierce Biotech",
+      "Fierce Pharma",
+      "Google DeepMind",
       "Thunes"
     ],
     "sudden_drop": [],
     "persistent_zero": [
       "Andrej Karpathy",
       "Chainalysis Blog",
-      "Circle Blog",
-      "EMA",
       "Interconnects",
       "Lancet Digital Health",
       "Lancet Infect Dis",
       "Lilian Weng",
       "Mistral AI",
-      "WHO News",
-      "arXiv cs.AI",
-      "arXiv cs.CL",
-      "arXiv cs.LG"
+      "WHO News"
     ]
   }
 }
