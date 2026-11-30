@@ -250,11 +250,11 @@ def _fetch_api(src, http):
     url = src["url"]
     txt, ok = util.http_get(url, http["timeout_s"], http["retries"], http["user_agent"])
     if not ok:
-        return [], False
+        return [], False, None
     try:
         data = json.loads(txt)
     except Exception:
-        return [], False
+        return [], False, None
     items = []
     if "huggingface.co/api/daily_papers" in url:
         for p in (data if isinstance(data, list) else [])[:15]:
@@ -304,7 +304,28 @@ def _fetch_api(src, http):
                           "link": w.get("URL") or (f"https://doi.org/{doi}" if doi else url),
                           "content": f"{journal} | DOI: {doi}",
                           "pub_date": pub})
-    return items, True
+    elif "substack.com/api/v1/archive" in url:
+        # Substack JSON 归档 API: 比 /feed RSS 更稳(网站前端同款接口)。
+        # 字段: title/subtitle/truncated_body_text/post_date/canonical_url/wordcount
+        for p in (data.get("posts") or [])[:25]:
+            pd = p.get("post_date", "")
+            if not util.within_window(util.parse_date(pd), src.get("window_h")):
+                continue
+            content = " ".join(x for x in (p.get("subtitle"), p.get("truncated_body_text")) if x).strip()
+            if not content:
+                content = p.get("description") or ""
+            items.append({"title": p.get("title", ""),
+                          "link": p.get("canonical_url", "") or url,
+                          "content": content[:3000],
+                          "pub_date": pd})
+    # 计算 latest_pub(供健康判定, 对齐 rss/scrape: 区分"活源但窗口空档" vs "真停更")
+    latest = None
+    for it in items:
+        pub = util.parse_date(it.get("pub_date"))
+        if pub and (latest is None or pub > latest):
+            latest = pub
+    latest_pub = latest.strftime("%Y-%m-%d") if latest else None
+    return items, True, latest_pub
 
 
 def fetch_all(section_filter=None, date_str=None):
@@ -342,8 +363,7 @@ def fetch_all(section_filter=None, date_str=None):
                 elif method == "scrape":
                     items, ok, latest_pub = _fetch_scrape(src, http)
                 elif method == "api":
-                    items, ok = _fetch_api(src, http)
-                    latest_pub = None
+                    items, ok, latest_pub = _fetch_api(src, http)
                 else:
                     items, ok, latest_pub = [], False, None
             except Exception as e:
