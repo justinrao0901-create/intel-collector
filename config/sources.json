@@ -1330,11 +1330,14 @@
       "section": "payment",
       "tier": "T1",
       "priority": 1,
-      "method": "rss",
-      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "method": "search",
       "window_h": 336,
       "enabled": true,
-      "note": "原 paymentsystems.htm 静态页无日期; 改 press_all.xml 全量新闻稿(关键词过滤支付相关)"
+      "note": "原 paymentsystems.htm 静态无日期; press_all.xml 混货币政策噪音, 转WebSearch",
+      "queries": [
+        "Federal Reserve FedNow Fedwire payment system announcement",
+        "Federal Reserve payment system regulation proposed rule"
+      ]
     },
     {
       "name": "ECB Press",
