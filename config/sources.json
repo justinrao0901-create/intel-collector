@@ -40,10 +40,14 @@
       "section": "ai",
       "tier": "T1",
       "priority": 3,
-      "method": "rss",
-      "url": "https://deepmind.google/blog/rss.xml",
+      "method": "search",
       "window_h": 168,
-      "enabled": true
+      "enabled": true,
+      "queries": [
+        "Google DeepMind announcement",
+        "DeepMind Gemini research"
+      ],
+      "note": "deepmind.google/blog/rss.xml 描述字段恒空(标题+链接无摘要), 且间歇失败, 转WebSearch"
     },
     {
       "name": "Meta AI Blog",
