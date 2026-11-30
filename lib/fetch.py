@@ -180,8 +180,9 @@ def _jsonld_articles(html):
     return out
 
 
-def _link_candidates(txt, url):
-    """无 JSON-LD 时的回退: 首页提取同域文章链接(过滤导航/短锚)。返回 [{title, link, content, pub_date}]。"""
+def _link_candidates(txt, url, link_path=None):
+    """无 JSON-LD 时的回退: 首页提取同域文章链接(过滤导航/短锚)。返回 [{title, link, content, pub_date}]。
+    link_path 非空时只保留该路径前缀下的链接(如 /blog), 用于筛掉首页混入的产品页/数据页等噪声。"""
     base = re.sub(r"^(https?://[^/]+).*", r"\1", url)
     links, seen = [], set()
     for m in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', txt, re.I | re.S):
@@ -190,6 +191,11 @@ def _link_candidates(txt, url):
             href = base + href
         if not href.startswith("http") or base not in href:
             continue
+        if link_path:
+            path = re.sub(r"^https?://[^/]+", "", href)
+            prefix = link_path.rstrip("/")
+            if path != prefix and not path.startswith(prefix + "/"):
+                continue
         if len(anchor) < SCRAPE_MIN_ANCHOR or util.normalize_url(href) in seen:
             continue
         if re.search(r"/(tag|category|author|page|about|privacy|terms|login)/", href, re.I):
@@ -207,8 +213,8 @@ def _fetch_scrape(src, http):
         return [], False, None
     window_h = src.get("window_h") or SCRAPE_DEFAULT_WINDOW_H
 
-    # 1) 候选: 优先 JSON-LD(带日期), 回退 <a> 链接(无日期)
-    cands = _jsonld_articles(txt) or _link_candidates(txt, src["url"])
+    # 1) 候选: 优先 JSON-LD(带日期), 回退 <a> 链接(无日期, 可用 link_path 过滤噪声)
+    cands = _jsonld_articles(txt) or _link_candidates(txt, src["url"], src.get("link_path"))
     if not cands:
         return [], True, None
 
