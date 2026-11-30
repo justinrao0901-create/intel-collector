@@ -5,7 +5,7 @@
     "ai": {
       "candidates": [
         {
-          "id": 72,
+          "id": 63,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -20,37 +20,52 @@
           "word_count": 112
         },
         {
-          "id": 66,
+          "id": 50,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Generation as Reverse Encoding",
-          "link": "https://arxiv.org/abs/2611.34782",
-          "content": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the burden onto a larger decoder. We ask why the representation-to-pixel path should be learned independently when the encoder already provides a learned pixel-to-semantics path (the semantic encoding path). We introduce RevFlow, based on the principle of generation as reverse encoding. RevFlow uses intermediate representations of a frozen encoder as successive generative targets, first generating deep semantic representations, then shallow representations that retain appearance and spatial detail, before decoding to pixels. To learn these transitions without training a separate generator for each stage, we develop HyC-DiT, a unified generative model with a standard DiT backbone shared across stages and stage-specific condition injection. We further show that native matching in semantic representation space enables few-step generation. RevFlow accelerates both learning and sampling. On ImageNet 256 times 256, RevFlow reaches 1.96 FID at 690M and 1.74 FID at 1.55B after only 5 training epo",
-          "pub_date": "2026-11-24T19:00:00.000Z",
+          "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+          "link": "https://arxiv.org/abs/2611.35375",
+          "content": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this state as an executable program improves video reasoning, generation, and embodied planning. We introduce a unified read-write formulation that casts reasoning as state queries and generation as state edits, alongside Video Reasoning and Generation via Code States (VideoCoS), a decoupled agentic framework operating via Blender code. A perception-grounded codification agent first reconstructs a reusable scene program from raw video. A separate reasoning agent then works from this program alone, isolating the effect of the state, and reads it to answer questions or writes to it via edits, simulation, and rendering. Across seven read and write task families, three findings emerge. (1) Executable states help when a task reduces to explicit geometric operations on 3D structure, such as imagined-viewpoint reasoning, novel-view rendering, and rigid object placement. (2) They fall short when answers combine several noisy state estimates (e.g., object order) or depend on physical realism, such a",
+          "pub_date": "2026-11-25T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 67,
+          "id": 51,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-          "link": "https://arxiv.org/abs/2611.30483",
-          "content": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the database, or the database engine itself. The study has two preregistered layers. In Layer A, a frozen library of 22 canonical mistakes is applied by script, with no model involved, to four relational engines under five permission arms and two recovery arms, followed by an engine-native recovery drill (792 cells; 874 drill runs including 10-minute repeats). In Layer B, a minimal tool-calling agent driven by six small open-weight models (4B to 12B parameters, plus one 35B mixture-of-experts model with about 3B active, served locally) works on tasks that contain hazards across nine engines: PostgreSQL, MySQL, SQLite, ClickHouse, Apache Cassandra, MongoDB, Valkey, Apache Kafka and OpenSearch (9,468 trials). A secondary run added MariaDB, Redis and Elasticsearch (2,916 trials); each behaved like its closest core engine. Out of the box, the engines differ less in what a mistake destroys than in wh",
-          "pub_date": "2026-11-22T19:00:00.000Z",
+          "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+          "link": "https://arxiv.org/abs/2611.31740",
+          "content": "World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it remains unclear which future representations a policy actually needs and how compactly they can be represented. Our probing study shows that complementary future representations can be compressed into a few tokens while retaining most of their action-decoding performance. Motivated by this finding, we introduce LeanWAM, a latent WAM that transfers video priors from a frozen video generator to a lightweight policy via two-stage training. In the first stage, a Future Extractor compresses observed transitions into 32 predictive tokens. These tokens condition the frozen generator and are jointly shaped by action, RGB, semantic, and geometric supervision, while a compact readout of the generator's hidden states supplies complementary world tokens. The second stage distills both representations into the policy, which learns to predict them from current observations while generating actions. With 1.4B parameters and no large-scale embodied pretraining, LeanWAM outperforms strong vision-langua",
+          "pub_date": "2026-11-23T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 120,
+          "id": 52,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "Endogenous and Exogenous Memory for World Action Models",
+          "link": "https://arxiv.org/abs/2611.35690",
+          "content": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode rather than by their content, or select what to keep by content but rely on additional supervision. Moreover, even when the relevant frame is kept, an unexpected event, which cannot be predicted from the observed history, is often visible in a small region for only a few frames, so the policy may not attend to it. To address both limitations, we present EM-WAM, a world action model with two complementary memories, which use the video expert's own signals without additional supervision. Specifically, the endogenous memory is driven top-down by the task goal and records how the state changes as the task progresses. It uses a state-refresh score from the gated layers of the video expert to retain informative frames in full and compress the others into a few visual summary tokens. The exogenous memory is driven bottom-up by unexpected events. It stores these events and uses them to modulate th",
+          "pub_date": "2026-11-25T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 114,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -65,22 +80,52 @@
           "word_count": 1200
         },
         {
-          "id": 63,
-          "source": "HuggingFace Daily Papers",
+          "id": 233,
+          "source": "Sakana AI",
           "section": "ai",
-          "tier": "T1",
+          "tier": "T2",
           "priority": 5,
-          "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
-          "link": "https://arxiv.org/abs/2611.31491",
-          "content": "Spatial arbitrage pricing theory (S-APT) extends factor models to allow returns to spill over between connected firms, beyond what common risk factors explain. In recent years, tabular foundation models (TFMs) have matched or outperformed tuned gradient-boosted and bagged ensembles on small and medium-sized tabular benchmarks. Although their predictive performance is strong, these models reveal little about what they have learned, which limits their use in regulated financial applications that require explanation. Internal representations are widely used to probe what neural networks learn and to measure similarity. In this paper, we use the frozen representations of four TFMs as a measure of financial dissimilarity in a spatial asset-pricing model of US equities from 2011 to 2025, and find that their estimated gains over a direct distance between the same disclosures become consistently positive once broad SEC filing data are included. This reframes tabular foundation models from black-box predictors into instruments for measuring economic structure, with immediate applications to peer selection, risk attribution and network-based asset pricing. More broadly, our findings suggest",
-          "pub_date": "2026-11-22T19:00:00.000Z",
+          "title": "Sakana AI、防衛・インテリジェンス領域専門子会社「Sakana Defense」を設立",
+          "link": "/sakana-defense/",
+          "content": "（English Announcement Below.） Sakana AI（本社：東京都港区）は11月27日、防衛・インテリジェンス領域に特化した子会社「Sakana Defense株式会社」（以下、Sakana Defense）を設立しました。同領域に求められる極めて高度な開発力と情報保全体制を整備し、防衛・インテリジェンス領域を当社の主軸事業のひとつとして抜本的に強化することが目的です。Sakana Defenseの代表取締役社長には、Sakana AI共同創業者・社長の伊藤錬（いとう・れん）が、取締役COOには、Sakana AI防衛事業本部長の佐藤元紀（さとう・もとき）が就任しました。 写真左：伊藤錬、写真右：佐藤元紀 日本を取り巻く安全保障環境は一段と厳しさを増しています。陸海空をはじめとする既存の領域に加え、サイバー、宇宙、認知などの新たな領域での脅威が現実のものとなり、AI、無人アセットといったテクノロジーの急速な進展で戦い方そのものが大きく変わりつつあります。膨大な情報の収集・処理・分析・統合や、複雑な状況把握に基づく効率的で効果的な意思決定の支援など、防衛の現場にはAIが力を発揮できる領域が数多くあります。そして、限られた人員で増大する任務に対応するうえで、AI技術の防衛領域への実装は日本にとって待ったなしの課題です。防衛に関わる重要技術には、自国で開発、保有、運用できる自律性と、生産基盤を自国で管理できる安定性を確保すべきものも増えています。日本の社会・文化や地理的条件、言語、運用環境に深く根差した当社のような国内の先端AI企業が責任を持って開発に関わることは、AI主権と経済安全保障、サプライチェーン強靭化の観点からも大きな意義があります。 Sakana AIの強みの一つは、世界各国から日本に集まったトップレベルの研究者、開発者が、自由度の高い環境で研究開発に取り組んでいることです。この環境から、モデルオーケストレーション技術に代表される、国際的にも競争力の高い技術やプロダクトが生まれており、その研究開発力を生かして防衛・インテリジェンス事業を成長させてきました。防衛省、防衛装備庁とは、 複数AI技術の組み合わせによる観測・報告・情報統合・資源配分・高速化の研究 や、 総合分析業務に必要なAI機能の調査・実証 を進めており、実践的な知見も着実に積み上げてきました。 こうした取り組みを大幅に強化するためには、国家安全保障の観点に基づく強固なガバナンスと、重要機密情報を厳格に保護する情報保全体制を確立することが必要不可欠です。Sakana Defenseは、Sakana AIの最先端の研究成果を、防衛・インテリジェンスの現場が直面する課題に実装し、日本発のAI企業として、日本の安全と平和に貢献してまいります。 会社概要 会社名：Sakan",
+          "pub_date": "2026-11-30T00:00:00+09:00",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1199
+          "word_count": 1200
         },
         {
-          "id": 111,
+          "id": 229,
+          "source": "Semianalysis",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Evaluating Recent Model Releases on GDPx",
+          "link": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
+          "content": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
+          "pub_date": "Thu, 26 Nov 2026 00:05:35 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 203
+        },
+        {
+          "id": 228,
+          "source": "Semianalysis",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+          "link": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+          "content": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
+          "pub_date": "Fri, 27 Nov 2026 15:54:59 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 140
+        },
+        {
+          "id": 105,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -95,7 +140,7 @@
           "word_count": 128
         },
         {
-          "id": 116,
+          "id": 110,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -110,7 +155,7 @@
           "word_count": 123
         },
         {
-          "id": 115,
+          "id": 109,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -125,7 +170,7 @@
           "word_count": 116
         },
         {
-          "id": 126,
+          "id": 120,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -138,51 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 115
-        },
-        {
-          "id": 48,
-          "source": "NVIDIA Blog",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 3,
-          "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-          "link": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-          "content": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. [&#8230;]",
-          "pub_date": "Mon, 23 Nov 2026 17:00:08 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 283
-        },
-        {
-          "id": 3,
-          "source": "OpenAI News",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 3,
-          "title": "How Intentful uses dots to make more time for growth",
-          "link": "https://openai.com/business/customer-stories/intentful-dots",
-          "content": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-          "pub_date": "Tue, 24 Nov 2026 00:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 128
-        },
-        {
-          "id": 73,
-          "source": "TechCrunch AI",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-          "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-          "content": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-          "pub_date": "Sun, 29 Nov 2026 15:36:00 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 141
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 243,
-      "total_valid": 32,
+      "total_raw": 240,
+      "total_valid": 40,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 525,
+          "id": 522,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 532,
+          "id": 529,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 506
         },
         {
-          "id": 533,
+          "id": 530,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 446
         },
         {
-          "id": 767,
+          "id": 764,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 407
         },
         {
-          "id": 636,
+          "id": 633,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 327
         },
         {
-          "id": 581,
+          "id": 578,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 323
         },
         {
-          "id": 639,
+          "id": 636,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 322
         },
         {
-          "id": 732,
+          "id": 729,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 1200
         },
         {
-          "id": 722,
+          "id": 719,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 1199
         },
         {
-          "id": 731,
+          "id": 728,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 1199
         },
         {
-          "id": 362,
+          "id": 359,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 652
         },
         {
-          "id": 363,
+          "id": 360,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 627
         },
         {
-          "id": 349,
+          "id": 346,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 612
         },
         {
-          "id": 420,
+          "id": 417,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 584
         },
         {
-          "id": 777,
+          "id": 774,
           "source": "Labiotech.eu",
           "section": "vaccine",
           "tier": "T2",
@@ -434,7 +434,7 @@
     "synbio": {
       "candidates": [
         {
-          "id": 895,
+          "id": 892,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 313
         },
         {
-          "id": 874,
+          "id": 871,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 164
         },
         {
-          "id": 898,
+          "id": 895,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,52 @@
           "word_count": 164
         },
         {
-          "id": 935,
+          "id": 940,
+          "source": "Nucleic Acids Research",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 2,
+          "title": "ClumPyCells resolves spatial aggregation in complex tissues overcoming size biases",
+          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1279/9136180?rss=1",
+          "content": "Abstract The spatial arrangement of cells within a tissue microenvironment shapes their interactions and cell states, which are essential for development, aging, homeostasis, and disease. Spatial-omics technologies can precisely map the location of each cell within complex tissue structures, while also profiling their protein content and transcriptional diversity. Various approaches have been developed to analyze spatial patterns of cell aggregation, repulsion, or random distribution within tissues. However, differences in cell morphology within a tissue can introduce significant bias. Cell size in particular is not accounted for and introduces challenges when quantifying the aggregation of cells or their molecular features. To overcome such limitations, we present ClumPyCells: a statistical framework that measures cell and marker aggregation within tissue while correcting for size morphology. ClumPyCells enables interpretation of cell aggregation, bypassing interfering cell types, or tissue regions unrelated to the desired spatial correlation. We demonstrate the capabilities of ClumPyCells across several tumor types, including melanoma, leukemia and colorectal cancer, and spatial-",
+          "pub_date": "Sat, 28 Nov 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 941,
+          "source": "Nucleic Acids Research",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning",
+          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1257/9136179?rss=1",
+          "content": "Abstract The global antibiotic resistome remains largely unexplored, not because antibiotic resistance genes (ARGs) are rare in the environment, but because many are evolutionarily distant from known ARGs. Current computational approaches primarily rely on sequence homology, and thus miss distant homologues. We develop GeoARG, a geometry-enhanced framework that integrates structural features with protein language models through knowledge distillation, enabling efficient large-scale screening using sequence input alone at inference. Across multiple benchmarks, GeoARG substantially improves the detection of remotely homologous ARGs, particularly under low sequence identity and incomplete inputs. Large-scale metagenomic analysis uncovers 1485 high-confidence ARG candidates that are highly divergent from known ARGs, expanding the phylogenetic and functional landscape of the resistome. Motif perturbation analyses further show that GeoARG predictions are sensitive to conserved functional regions in remote candidates. In vitro validation confirmed up to $\\gt $128-fold increases in minimum inhibitory concentrations for three unannotated metagenomic candidates. These results demonstrate tha",
+          "pub_date": "Sat, 28 Nov 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 943,
+          "source": "Nucleic Acids Research",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Change in DNA linking number during Xer recombination supports sequential antiparallel strand exchanges through a Holliday junction intermediate",
+          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1296/9136176?rss=1",
+          "content": "Abstract The XerCD recombinase functions with accessory proteins PepA, ArcA, and ArgR at plasmid recombination sites such as psi and cer to ensure stable monomeric plasmid inheritance. Xer recombination acts only on directly repeated psi sites, and recombination produces a specific catenane of two product circles interlinked exactly four times. Here we measure the precise change in topological linkage that occurs during Xer recombination at psi . We use a DNA substrate with close-spaced psi sites that recombines to produce one circle of 398 bp and another of 3039 bp and demonstrate that the small circle is exclusively the −1 topoisomer. Using a purified topoisomer of the substrate, we show that Xer recombination proceeds with a linkage change (ΔLk rec ) of +4. Similar experiments using a substrate with equally spaced psi sites agreed with this result. The measured linkage change is consistent with a reaction mechanism for tyrosine recombinases in which the sites align antiparallel prior to recombination and recombine via a Holliday junction intermediate. Four negative supercoils are converted to catenation nodes by strand exchange, providing an energetic driving force for the react",
+          "pub_date": "Sat, 28 Nov 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 932,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +539,7 @@
           "word_count": 320
         },
         {
-          "id": 939,
+          "id": 936,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +554,7 @@
           "word_count": 315
         },
         {
-          "id": 942,
+          "id": 939,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +569,7 @@
           "word_count": 314
         },
         {
-          "id": 934,
+          "id": 931,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +584,7 @@
           "word_count": 1058
         },
         {
-          "id": 929,
+          "id": 926,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +599,7 @@
           "word_count": 1200
         },
         {
-          "id": 930,
+          "id": 927,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -574,14 +619,59 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 166,
-      "total_valid": 25,
-      "total_candidates": 9
+      "total_raw": 174,
+      "total_valid": 33,
+      "total_candidates": 12
     },
     "cross": {
       "candidates": [
         {
-          "id": 767,
+          "id": 941,
+          "source": "Nucleic Acids Research",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning",
+          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1257/9136179?rss=1",
+          "content": "Abstract The global antibiotic resistome remains largely unexplored, not because antibiotic resistance genes (ARGs) are rare in the environment, but because many are evolutionarily distant from known ARGs. Current computational approaches primarily rely on sequence homology, and thus miss distant homologues. We develop GeoARG, a geometry-enhanced framework that integrates structural features with protein language models through knowledge distillation, enabling efficient large-scale screening using sequence input alone at inference. Across multiple benchmarks, GeoARG substantially improves the detection of remotely homologous ARGs, particularly under low sequence identity and incomplete inputs. Large-scale metagenomic analysis uncovers 1485 high-confidence ARG candidates that are highly divergent from known ARGs, expanding the phylogenetic and functional landscape of the resistome. Motif perturbation analyses further show that GeoARG predictions are sensitive to conserved functional regions in remote candidates. In vitro validation confirmed up to $\\gt $128-fold increases in minimum inhibitory concentrations for three unannotated metagenomic candidates. These results demonstrate tha",
+          "pub_date": "Sat, 28 Nov 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 944,
+          "source": "Nucleic Acids Research",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "ARP8 phosphorylation prevents replication stress-induced chromosomal aberrations and preserves genome integrity",
+          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1302/9136173?rss=1",
+          "content": "Abstract Accurate replication of DNA requires stringent regulation to maintain genome integrity. The INO80 chromatin remodeling complex plays crucial roles in the regulation of transcription, DNA repair, and replication. Previously, we reported that phosphorylation of ARP8, a subunit of the INO80 complex, is regulated by ATM and ATR after treatment with the topoisomerase II inhibitor etoposide. ATM-regulated ARP8 phosphorylation prevents 11q23 chromosome translocations by restricting the accumulation of INO80 and the homologous recombination repair protein RAD51 at the breakpoint cluster region. However, the role of ATR-regulated ARP8 phosphorylation has remained unclear. Here, we show that, under replication stress, ATR-regulated phosphorylation of ARP8 prevents chromosomal aberrations by restraining stalled-fork recovery, supporting the S-phase checkpoint and promoting apoptosis. In contrast, ARP8 phosphorylation deficiency weakens S-phase arrest, accelerates stalled-fork recovery after hydroxyurea treatment, and is associated with excessive RAD51 accumulation on nascent DNA at stalled forks. Despite this accelerated recovery, ARP8-phosphorylation-deficient cells exhibit increase",
+          "pub_date": "Sat, 28 Nov 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 947,
+          "source": "Nucleic Acids Research",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Longitudinal transcriptomics and dynamic modeling of candidate regulatory networks associated with vitamin D responses in humans",
+          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1313/9136166?rss=1",
+          "content": "Abstract Endocrine signals coordinate transcription, but their regulatory organization in humans remains incompletely understood. We integrated longitudinal peripheral blood mononuclear cell transcriptomics, pharmacokinetic modeling, and a curated gene regulatory network in the single-arm VitDPAS vitamin D 3 intervention study. Forty-one participants were sampled at seven time points across three successive supplementation cycles. At a false discovery rate (FDR) < 0.05, 70 genes were differentially expressed after the first bolus; none met this threshold after subsequent boluses. Comparisons with the initial baseline identified 698, 2137, and 2619 differentially expressed genes at days 28, 56, and 84, respectively. Network reduction yielded 11 transcription factor (TF) genes, 99 TF-to-TF regulatory terms, and 18 vitamin D input terms. Hill-type ordinary differential equations were fitted to cohort and responder-group mean expression. Each cycle-specific model contained 373 adjustable parameters calibrated against 11 independent post-bolus mean expression values, yielding possible network realizations rather than uniquely identified kinetic mechanisms. Evaluation used participant re",
+          "pub_date": "Fri, 27 Nov 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 764,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -596,7 +686,7 @@
           "word_count": 407
         },
         {
-          "id": 286,
+          "id": 283,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -611,7 +701,7 @@
           "word_count": 212
         },
         {
-          "id": 256,
+          "id": 253,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +716,7 @@
           "word_count": 204
         },
         {
-          "id": 260,
+          "id": 257,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +731,7 @@
           "word_count": 200
         },
         {
-          "id": 345,
+          "id": 342,
           "source": "The Lancet",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +746,7 @@
           "word_count": 134
         },
         {
-          "id": 324,
+          "id": 321,
           "source": "NEJM",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +761,7 @@
           "word_count": 90
         },
         {
-          "id": 584,
+          "id": 581,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -684,51 +774,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 164
-        },
-        {
-          "id": 782,
-          "source": "Labiotech.eu",
-          "section": "cross",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Chinese biotech competition and the payer squeeze are reshaping European biotech",
-          "link": "https://www.labiotech.eu/in-depth/chinese-biotech-competition-european-biotech/",
-          "content": "At BIO-Europe last week one preclinical company explained how it was building its drug development program with a focus on fitting prescribing and reimbursement models. This direction, the executive explained, was not selected because these models suited cancer interception, but instead because future partners in top pharma would need to be assured of the business [&#8230;] The post Chinese biotech competition and the payer squeeze are reshaping European biotech appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.",
-          "pub_date": "Wed, 18 Nov 2026 09:00:00 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 860
-        },
-        {
-          "id": 773,
-          "source": "Labiotech.eu",
-          "section": "cross",
-          "tier": "T2",
-          "priority": 5,
-          "title": "PerturbAI and OpenAI turn CRISPR data into drug targets",
-          "link": "https://www.labiotech.eu/podcast/perturbai-and-openai-turn-crispr-data-into-drug-targets/",
-          "content": "Biomedical experiments are now generating data faster than scientists can interpret it. That means promising drug targets can stay hidden, and discovery still relies heavily on luck. The post PerturbAI and OpenAI turn CRISPR data into drug targets appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.",
-          "pub_date": "Fri, 27 Nov 2026 09:03:36 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 641
-        },
-        {
-          "id": 772,
-          "source": "Labiotech.eu",
-          "section": "cross",
-          "tier": "T2",
-          "priority": 5,
-          "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
-          "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
-          "content": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority. The post The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026 appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.",
-          "pub_date": "Fri, 27 Nov 2026 15:27:59 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 628
         }
       ],
       "quota": {
@@ -736,14 +781,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 37,
-      "total_valid": 25,
+      "total_raw": 40,
+      "total_valid": 28,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 814,
+          "id": 811,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 815,
+          "id": 812,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 826,
+          "id": 823,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -800,7 +845,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1012,
+          "id": 1019,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +860,7 @@
           "word_count": 477
         },
         {
-          "id": 1014,
+          "id": 1021,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +875,7 @@
           "word_count": 474
         },
         {
-          "id": 1028,
+          "id": 1035,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +890,7 @@
           "word_count": 394
         },
         {
-          "id": 1027,
+          "id": 1034,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +905,7 @@
           "word_count": 367
         },
         {
-          "id": 1029,
+          "id": 1036,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +920,7 @@
           "word_count": 345
         },
         {
-          "id": 1018,
+          "id": 1025,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +935,7 @@
           "word_count": 160
         },
         {
-          "id": 1017,
+          "id": 1024,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +950,22 @@
           "word_count": 486
         },
         {
-          "id": 1013,
+          "id": 1016,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Google Says Self-Improvement Driving AI Advances",
+          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/",
+          "content": "Google DeepMind’s new leader says the tech giant remains focused on artificial general intelligence (AGI). Koray Kavukcuoglu replaced DeepMind Co-Founder Demis Hassabis in August, and offered his comments on artificial intelligence advances in an interview Saturday (Nov. 28) with the Financial Times (FT). He said the company has found new “confidence and bullishness” after losing [&#8230;] The post Google Says Self-Improvement Driving AI Advances appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 30 Nov 2026 01:35:55 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 481
+        },
+        {
+          "id": 1020,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +980,7 @@
           "word_count": 468
         },
         {
-          "id": 1016,
+          "id": 1023,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -935,22 +995,7 @@
           "word_count": 467
         },
         {
-          "id": 1015,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "JPMorgan Building Private Club to Court Ultra-Rich Clients",
-          "link": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
-          "content": "JPMorganChase is reportedly developing a new perk for its wealthiest clients: a private club. As The Wall Street Journal (WSJ) reported Friday (Nov. 27), the banking giant has for more than a year been renovating a three-story brick building on New York City’s Upper East Side, turning it into a space featuring lounges and a [&#8230;] The post JPMorgan Building Private Club to Court Ultra-Rich Clients appeared first on PYMNTS.com .",
-          "pub_date": "Sun, 29 Nov 2026 22:47:54 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 434
-        },
-        {
-          "id": 1035,
+          "id": 1037,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -970,15 +1015,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 187,
-      "total_valid": 12,
+      "total_raw": 184,
+      "total_valid": 14,
       "total_candidates": 11
     }
   },
   "meta": {
-    "total_raw": 1197,
-    "dup": 368,
-    "nocontent": 428,
+    "total_raw": 1199,
+    "dup": 360,
+    "nocontent": 420,
     "noise": 5
   }
 }
