@@ -22,12 +22,6 @@
       "ok": true,
       "latest_pub": "2026-11-24"
     },
-    "Meta AI Blog": {
-      "section": "ai",
-      "method": "scrape",
-      "count": 0,
-      "ok": false
-    },
     "Microsoft AI Blog": {
       "section": "ai",
       "method": "scrape",
@@ -58,16 +52,16 @@
     "TechCrunch AI": {
       "section": "ai",
       "method": "rss",
-      "count": 5,
+      "count": 4,
       "ok": true,
       "latest_pub": "2026-11-29"
     },
     "Sequoia Capital": {
       "section": "ai",
       "method": "rss",
-      "count": 1,
+      "count": 2,
       "ok": true,
-      "latest_pub": "2026-11-23"
+      "latest_pub": "2026-11-29"
     },
     "a16z AI": {
       "section": "ai",
@@ -133,12 +127,6 @@
       "count": 0,
       "ok": true,
       "latest_pub": "2026-11-05"
-    },
-    "Epoch AI": {
-      "section": "ai",
-      "method": "scrape",
-      "count": 0,
-      "ok": true
     },
     "Artificial Analysis": {
       "section": "ai",
@@ -322,9 +310,9 @@
     "medRxiv Infectious": {
       "section": "vaccine",
       "method": "rss",
-      "count": 8,
+      "count": 11,
       "ok": true,
-      "latest_pub": "2026-11-27"
+      "latest_pub": "2026-11-29"
     },
     "ClinicalTrials.gov": {
       "section": "vaccine",
@@ -539,7 +527,7 @@
     "NEJM AI": {
       "section": "cross",
       "method": "rss",
-      "count": 3,
+      "count": 1,
       "ok": true,
       "latest_pub": "2026-11-19"
     },
@@ -626,13 +614,6 @@
       "ok": true,
       "latest_pub": "2026-11-24"
     },
-    "Fed Reserve": {
-      "section": "payment",
-      "method": "rss",
-      "count": 7,
-      "ok": true,
-      "latest_pub": "2026-11-25"
-    },
     "ECB Press": {
       "section": "payment",
       "method": "rss",
@@ -640,24 +621,12 @@
       "ok": true,
       "latest_pub": "2026-11-28"
     },
-    "Visa Navigate": {
-      "section": "payment",
-      "method": "scrape",
-      "count": 0,
-      "ok": true
-    },
     "Circle Blog": {
       "section": "payment",
       "method": "scrape",
       "count": 0,
       "ok": true,
       "latest_pub": "2026-04-08"
-    },
-    "a16z crypto": {
-      "section": "payment",
-      "method": "scrape",
-      "count": 0,
-      "ok": true
     }
   },
   "alarms": {
@@ -665,15 +634,10 @@
       "Absci Blog",
       "BioNTech",
       "Import AI",
-      "Meta AI Blog",
       "Semianalysis",
       "Thunes"
     ],
-    "sudden_drop": [
-      "Epoch AI",
-      "Visa Navigate",
-      "a16z crypto"
-    ],
+    "sudden_drop": [],
     "persistent_zero": [
       "Andrej Karpathy",
       "Chainalysis Blog",

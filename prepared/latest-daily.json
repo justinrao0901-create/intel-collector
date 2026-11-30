@@ -55,6 +55,21 @@
           "section": "ai",
           "tier": "T1",
           "priority": 5,
+          "title": "Bathys: Advancing Deep Search Agents",
+          "link": "https://arxiv.org/abs/2611.32660",
+          "content": "Deep search is a critical capability for agents tackling complex, open-ended tasks, where solving a problem requires iterative information gathering, query reformulation, and evidence-based verification rather than a single retrieval step. To address these requirements, we present Bathys 9B and 27B deep search agents built around a training framework that spans verifiable question synthesis, post-training, and online reinforcement learning (RL) under context compression. Our high-quality data construction ensures both search depth and reliability: each clue is reformulated as an indirect reference requiring independent retrieval, and retained evidence chains enable verification that the clues jointly determine a unique answer. Curated trajectories underpin a pipeline of supervised fine-tuning (SFT), Kahneman-Tversky Optimization (KTO), and Compaction-Managed Group Sequence Policy Optimization (CM-GSPO): SFT provides a stable foundation for tool use over long horizons and query reformulation; KTO uses binary feedback on trajectories to improve the selection of answers grounded in evidence; CM-GSPO optimizes execution sub-trajectories with length-normalized likelihood ratios on the r",
+          "pub_date": "2026-11-23T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 27,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
           "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
           "link": "https://arxiv.org/abs/2611.37359",
           "content": "Code-driven world models use coding agents and engines to control world evolution, while video models synthesize appearance. However, persistent world state alone does not ensure consistent appearance beyond a streaming renderer's recent context. We present MemoRenderer, a generative world renderer with geometry-aligned visual memory. Engine-provided normal and instance maps constrain scene structure, while world coordinate maps (WCMs) and instance-level canonical coordinate maps (CCMs) establish surface correspondences across viewpoints and object motion. Code-driven retrieval uses these correspondences to select historical patches as memory context, achieving better appearance consistency than learnable memory baselines under the same conditioning. To avoid searching an ever-growing history, a persistent, instance-based memory bank deduplicates historical observations and stores key-value entries from completed chunks. Subsequent chunks search only this bank, reducing retrieval overhead during inference. We introduce CodeMemBench to evaluate visual memory in static scenes and dynamic code-driven worlds. Experiments show improved contextual appearance consistency over recent gener",
@@ -65,7 +80,7 @@
           "word_count": 1200
         },
         {
-          "id": 28,
+          "id": 30,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -74,21 +89,6 @@
           "link": "https://arxiv.org/abs/2611.36484",
           "content": "Agents that build 3D worlds need assets they can inspect, edit and reuse through code, yet dense generators such as TRELLIS.2 and Pixal3D produce hundreds of thousands to millions of triangles from one image. We present MeshAxiom, an agent-native 3D foundation stack for building programmable worlds from explicit low-polygon meshes. Its geometry backend, MeshAxiom-Base, generates vertices and triangles from a single image and a target face count. We train it on 600,000 real-world Unreal Engine (UE) assets, each with fewer than 20,000 faces. On a development set of 500 objects, MeshAxiom-Base at 2K, 4K and 8K requested faces obtains lower Chamfer, Hausdorff and edge distances and higher ULIP similarity than TRELLIS, TRELLIS.2 and Pixal3D after their official simplification to 8K faces. Requests of 2K, 4K and 8K faces yield 1,978, 4,188 and 8,837 faces on average. At a budget of 4K faces, generation takes a median of 6.7 s on one NVIDIA H200 GPU. In our export, rigging and assembly tests, the agent used 2% to 32% fewer language model tokens and took 7% to 76% less time with low-polygon inputs than with dense inputs. The agent checks geometry, makes bounded repairs to mesh files and ca",
           "pub_date": "2026-11-25T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 29,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
-          "link": "https://arxiv.org/abs/2611.35051",
-          "content": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one model-based component of that rule. A gate can reject wrong answers while changing which examples enter training, so gate quality and update utility are separate measurements. We study this measurement problem by comparing six binary admission rules under a fixed proposer, learner, update recipe, one-epoch schedule, and 48-example budget on two program-generated counting tasks. Four fixed checkpoints score candidates; the three primary rules use five ranking seeds and three fitted seeds per set, while controls use the original ranking seed. Across five rankings of the three primary rules, the signed mean held-out-accuracy difference (InternVL 2B minus Self-check) was +6.6% on shape (descriptive range +2.2% to +12.3%) and +1.5% on color (range -2.1% to +8.1%). The corresponding Random minus Self-check differences were +2.3% on shape and -0.6% on color. These ranges summarize the five ranking-seed results. In an original-seed diagnostic with three fitted updates per target, replacing pro",
-          "pub_date": "2026-11-24T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -191,13 +191,13 @@
         "max": 7
       },
       "total_raw": 118,
-      "total_valid": 51,
+      "total_valid": 52,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 400,
+          "id": 403,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 407,
+          "id": 410,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 506
         },
         {
-          "id": 408,
+          "id": 411,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 446
         },
         {
-          "id": 617,
+          "id": 620,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 407
         },
         {
-          "id": 511,
+          "id": 514,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 327
         },
         {
-          "id": 456,
+          "id": 459,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 323
         },
         {
-          "id": 514,
+          "id": 517,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 322
         },
         {
-          "id": 582,
+          "id": 585,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 1200
         },
         {
-          "id": 572,
+          "id": 575,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 1199
         },
         {
-          "id": 581,
+          "id": 584,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 584
         },
         {
-          "id": 627,
+          "id": 630,
           "source": "Labiotech.eu",
           "section": "vaccine",
           "tier": "T2",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 565,
-      "total_valid": 335,
+      "total_raw": 568,
+      "total_valid": 338,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 745,
+          "id": 748,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 313
         },
         {
-          "id": 724,
+          "id": 727,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 164
         },
         {
-          "id": 748,
+          "id": 751,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 164
         },
         {
-          "id": 793,
+          "id": 796,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 794,
+          "id": 797,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 796,
+          "id": 799,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 785,
+          "id": 788,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 320
         },
         {
-          "id": 789,
+          "id": 792,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 315
         },
         {
-          "id": 792,
+          "id": 795,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 314
         },
         {
-          "id": 784,
+          "id": 787,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 1058
         },
         {
-          "id": 779,
+          "id": 782,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 1200
         },
         {
-          "id": 780,
+          "id": 783,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -626,7 +626,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 794,
+          "id": 797,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 797,
+          "id": 800,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 800,
+          "id": 803,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 1200
         },
         {
-          "id": 617,
+          "id": 620,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -761,7 +761,7 @@
           "word_count": 90
         },
         {
-          "id": 459,
+          "id": 462,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -781,14 +781,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 40,
+      "total_raw": 38,
       "total_valid": 28,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 664,
+          "id": 667,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 665,
+          "id": 668,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 676,
+          "id": 679,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 891,
+          "id": 892,
           "source": "Stripe Blog",
           "section": "payment",
           "tier": "T1",
@@ -860,7 +860,7 @@
           "word_count": 1200
         },
         {
-          "id": 892,
+          "id": 893,
           "source": "Checkout.com Blog",
           "section": "payment",
           "tier": "T1",
@@ -875,7 +875,7 @@
           "word_count": 1200
         },
         {
-          "id": 893,
+          "id": 894,
           "source": "Checkout.com Blog",
           "section": "payment",
           "tier": "T1",
@@ -890,7 +890,7 @@
           "word_count": 1200
         },
         {
-          "id": 872,
+          "id": 873,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +905,7 @@
           "word_count": 477
         },
         {
-          "id": 874,
+          "id": 875,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +920,7 @@
           "word_count": 474
         },
         {
-          "id": 888,
+          "id": 889,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +935,7 @@
           "word_count": 394
         },
         {
-          "id": 887,
+          "id": 888,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +950,7 @@
           "word_count": 367
         },
         {
-          "id": 889,
+          "id": 890,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +965,7 @@
           "word_count": 345
         },
         {
-          "id": 878,
+          "id": 879,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -980,97 +980,7 @@
           "word_count": 160
         },
         {
-          "id": 899,
-          "source": "Fed Reserve",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 1,
-          "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-          "content": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-          "pub_date": "Fri, 20 Nov 2026 15:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 155
-        },
-        {
-          "id": 895,
-          "source": "Fed Reserve",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 1,
-          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-          "content": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-          "pub_date": "Wed, 25 Nov 2026 20:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 143
-        },
-        {
-          "id": 896,
-          "source": "Fed Reserve",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 1,
-          "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-          "content": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-          "pub_date": "Wed, 25 Nov 2026 20:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 123
-        },
-        {
-          "id": 900,
-          "source": "Fed Reserve",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 1,
-          "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-          "content": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-          "pub_date": "Thu, 19 Nov 2026 16:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 94
-        },
-        {
-          "id": 897,
-          "source": "Fed Reserve",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 1,
-          "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-          "content": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-          "pub_date": "Tue, 24 Nov 2026 19:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 80
-        },
-        {
-          "id": 901,
-          "source": "Fed Reserve",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 1,
-          "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-          "content": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-          "pub_date": "Wed, 18 Nov 2026 19:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 65
-        },
-        {
-          "id": 24,
+          "id": 26,
           "source": "HuggingFace Daily Papers",
           "section": "payment",
           "tier": "T1",
@@ -1085,7 +995,7 @@
           "word_count": 1200
         },
         {
-          "id": 894,
+          "id": 895,
           "source": "Checkout.com Blog",
           "section": "payment",
           "tier": "T1",
@@ -1100,7 +1010,7 @@
           "word_count": 1200
         },
         {
-          "id": 877,
+          "id": 878,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1115,7 +1025,7 @@
           "word_count": 486
         },
         {
-          "id": 869,
+          "id": 870,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1130,7 +1040,7 @@
           "word_count": 481
         },
         {
-          "id": 873,
+          "id": 874,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1143,6 +1053,36 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 468
+        },
+        {
+          "id": 877,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets",
+          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
+          "content": "OpenAI has reportedly countersued Apple, accusing the iPhone maker of stealing trade secrets. This new legal action also accuses Apple of blocking OpenAI’s access to hardware suppliers to “compete unfairly by any means available,” the Financial Times (FT) reported Saturday (Nov. 28). OpenAI’s suit came in response to claims by Apple from earlier this year, [&#8230;] The post OpenAI Countersuit Accuses Apple of Stealing Trade Secrets appeared first on PYMNTS.com .",
+          "pub_date": "Sun, 29 Nov 2026 22:18:29 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 467
+        },
+        {
+          "id": 891,
+          "source": "Cointelegraph Payments",
+          "section": "payment",
+          "tier": "T3",
+          "priority": 5,
+          "title": "AI agents can already move money — who is accountable when they get it wrong?",
+          "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss_tag_payments&utm_campaign=rss_partner_inbound",
+          "content": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
+          "pub_date": "Sun, 29 Nov 2026 11:30:00 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 149
         }
       ],
       "quota": {
@@ -1150,15 +1090,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 49,
-      "total_valid": 26,
-      "total_candidates": 20
+      "total_raw": 42,
+      "total_valid": 19,
+      "total_candidates": 16
     }
   },
   "meta": {
-    "total_raw": 916,
-    "dup": 355,
-    "nocontent": 120,
+    "total_raw": 910,
+    "dup": 354,
+    "nocontent": 118,
     "noise": 5
   }
 }

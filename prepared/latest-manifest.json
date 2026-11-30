@@ -2,6 +2,19 @@
   "date": "2026-11-30",
   "sources": [
     {
+      "name": "Meta AI Blog",
+      "section": "ai",
+      "method": "search",
+      "url": null,
+      "queries": [
+        "Meta AI Llama model announcement",
+        "Meta AI research breakthrough paper"
+      ],
+      "dual_china": false,
+      "window_h": 72,
+      "note": "ai.meta.com 反爬(000)拿不到, 转WebSearch(与 SWIFT/Mastercard 同模式)"
+    },
+    {
       "name": "通义 Qwen",
       "section": "ai",
       "method": "search",
@@ -13,6 +26,19 @@
       "dual_china": true,
       "window_h": null,
       "note": "原 qwenlm.github.io scrape 在 Mac 端 0 产出(JS/空 feed),改走 Cowork WebSearch;阿里系→并入中国动态"
+    },
+    {
+      "name": "Epoch AI",
+      "section": "ai",
+      "method": "search",
+      "url": null,
+      "queries": [
+        "Epoch AI compute trends report",
+        "Epoch AI AI benchmark gradient updates"
+      ],
+      "dual_china": false,
+      "window_h": 336,
+      "note": "Astro prehydratedResults JS 水合, 无 feed 且博客停在08-27, 转WebSearch"
     },
     {
       "name": "量子位",
@@ -293,6 +319,45 @@
       "dual_china": false,
       "window_h": 36,
       "note": "feed重定向损坏，转WebSearch"
+    },
+    {
+      "name": "Fed Reserve",
+      "section": "payment",
+      "method": "search",
+      "url": null,
+      "queries": [
+        "Federal Reserve FedNow Fedwire payment system announcement",
+        "Federal Reserve payment system regulation proposed rule"
+      ],
+      "dual_china": false,
+      "window_h": 336,
+      "note": "原 paymentsystems.htm 静态无日期; press_all.xml 混货币政策噪音, 转WebSearch"
+    },
+    {
+      "name": "Visa Navigate",
+      "section": "payment",
+      "method": "search",
+      "url": null,
+      "queries": [
+        "Visa payment innovation announcement",
+        "Visa Navigate digital payments report"
+      ],
+      "dual_china": false,
+      "window_h": 72,
+      "note": "navigate.visa.com SPA 无日期, 转WebSearch"
+    },
+    {
+      "name": "a16z crypto",
+      "section": "payment",
+      "method": "search",
+      "url": null,
+      "queries": [
+        "a16z crypto stablecoin payment announcement",
+        "a16z Frontier crypto announcement"
+      ],
+      "dual_china": false,
+      "window_h": 168,
+      "note": "已改名 a16z Frontier(Astro 水合无 feed); Substack 间歇失败, 转WebSearch"
     },
     {
       "name": "Agent支付协议(AP2/x402/Mastercard Agent Pay/Visa Trusted Agent/OpenAI ACP)",
