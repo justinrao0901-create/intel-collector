@@ -5,7 +5,37 @@
     "ai": {
       "candidates": [
         {
-          "id": 63,
+          "id": 10,
+          "source": "Anthropic Blog",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 3,
+          "title": "Anthropic prices initial public offering",
+          "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+          "content": "Anthropic prices initial public offering \\ Anthropic Skip to main content Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. The shares are expected to begin trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.” The offering is expected to close on November 20, 2026, subject to the satisfaction of customary closing conditions. In addition, Anthropic has granted the underwriters a 30-day option to purchase up to an additional 147,000,000 shares of its Class A common stock. A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs &amp; Co. LLC, Attention: Prospectus Department, 200 West Street, New",
+          "pub_date": "2026-11-18T00:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 9,
+          "source": "Anthropic Blog",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 3,
+          "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent",
+          "link": "https://www.anthropic.com/news/ipo-close",
+          "content": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement \\ Anthropic Skip to main content Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commissions and other offering expenses, were approximately $93.5 billion, of which approximately $91.6 billion was received by Anthropic. Anthropic did not receive any proceeds from the sale of shares by the selling stockholders. Anthropic’s Class A common stock began trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.” In addition to the shares of Class A",
+          "pub_date": "2026-11-20T00:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1199
+        },
+        {
+          "id": 40,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -20,7 +50,37 @@
           "word_count": 112
         },
         {
-          "id": 48,
+          "id": 24,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+          "link": "https://arxiv.org/abs/2611.36484",
+          "content": "Agents that build 3D worlds need assets they can inspect, edit and reuse through code, yet dense generators such as TRELLIS.2 and Pixal3D produce hundreds of thousands to millions of triangles from one image. We present MeshAxiom, an agent-native 3D foundation stack for building programmable worlds from explicit low-polygon meshes. Its geometry backend, MeshAxiom-Base, generates vertices and triangles from a single image and a target face count. We train it on 600,000 real-world Unreal Engine (UE) assets, each with fewer than 20,000 faces. On a development set of 500 objects, MeshAxiom-Base at 2K, 4K and 8K requested faces obtains lower Chamfer, Hausdorff and edge distances and higher ULIP similarity than TRELLIS, TRELLIS.2 and Pixal3D after their official simplification to 8K faces. Requests of 2K, 4K and 8K faces yield 1,978, 4,188 and 8,837 faces on average. At a budget of 4K faces, generation takes a median of 6.7 s on one NVIDIA H200 GPU. In our export, rigging and assembly tests, the agent used 2% to 32% fewer language model tokens and took 7% to 76% less time with low-polygon inputs than with dense inputs. The agent checks geometry, makes bounded repairs to mesh files and ca",
+          "pub_date": "2026-11-25T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 25,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
+          "link": "https://arxiv.org/abs/2611.35051",
+          "content": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one model-based component of that rule. A gate can reject wrong answers while changing which examples enter training, so gate quality and update utility are separate measurements. We study this measurement problem by comparing six binary admission rules under a fixed proposer, learner, update recipe, one-epoch schedule, and 48-example budget on two program-generated counting tasks. Four fixed checkpoints score candidates; the three primary rules use five ranking seeds and three fitted seeds per set, while controls use the original ranking seed. Across five rankings of the three primary rules, the signed mean held-out-accuracy difference (InternVL 2B minus Self-check) was +6.6% on shape (descriptive range +2.2% to +12.3%) and +1.5% on color (range -2.1% to +8.1%). The corresponding Random minus Self-check differences were +2.3% on shape and -0.6% on color. These ranges summarize the five ranking-seed results. In an original-seed diagnostic with three fitted updates per target, replacing pro",
+          "pub_date": "2026-11-24T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 28,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -35,37 +95,22 @@
           "word_count": 1200
         },
         {
-          "id": 52,
-          "source": "HuggingFace Daily Papers",
+          "id": 45,
+          "source": "a16z AI",
           "section": "ai",
-          "tier": "T1",
+          "tier": "T2",
           "priority": 5,
-          "title": "MaLiang: Painting Playable Game Worlds from Numbers",
-          "link": "https://arxiv.org/abs/2611.35782",
-          "content": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded frames, that must first be rendered in a game engine. We present MaLiang, which conditions a video diffusion transformer directly on a per-pixel integer map representing the scene, characters, body parts, and attack effects. Our Native Numerical Conditioning method encodes this map with a 9.4-million-parameter class-pooling encoder, eliminating the need to render proxy footage or encode it with a video autoencoder. The map serves as a Numerical Canvas that game rules can edit and the model renders into video. With the backbone and training data held fixed, integer conditioning matches color-coded conditioning in image quality and layout fidelity while providing more precise control over characters and effects, even against a color encoder of equal cost. A distilled causal student streams at 22 frames per second on a single GPU, reflects game-state edits in the next generation step, and renders previously unseen procedurally generated worlds. On held-out recordings, MaLian",
-          "pub_date": "2026-11-25T19:00:00.000Z",
+          "title": "Welcome to the B2A Economy: How Agents Buy | Andreessen Horowitz",
+          "link": "https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/",
+          "content": "Welcome to the B2A Economy: How Agents Buy | Andreessen Horowitz Consumer Welcome to the B2A Economy: How Agents Buy Olivia Moore and Justine Moore Posted November 23, 2026 Subscribe Share Share Email X LinkedIn Facebook Hacker News WhatsApp Flipboard Reddit Welcome to the B2A Economy: How Agents Buy Table of Contents Share Share Email X LinkedIn Facebook Hacker News WhatsApp Flipboard Reddit In our first piece on the B2A economy, we argued that agents will increasingly influence what products we buy, which apps we use, and where we spend money &ndash; and tokens. Almost every business will want to tap into this new distribution channel. But, how do you sell to agents? We partnered with The Prompting Company &ndash; whose customers include NVIDIA, Google, Databricks, Cloudflare, Kalshi, Vercel, Snapchat, Exa, Clay, and many more &ndash; to test Grok Bot, Muse, Instinct, and Dots across 1,270 prompts and 11,307 completed agent runs. We also tested shopping requests on ChatGPT, Gemini, and Perplexity for comparison. The tests covered physical products (&ldquo;find me noise-canceling headphones under $150&rdquo;) and software (&ldquo;should I use Adobe or Descript to edit this video?&",
+          "pub_date": "2026-11-23T14:55:42+00:00",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 53,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
-          "link": "https://arxiv.org/abs/2611.30728",
-          "content": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just fine detail. We trace this loss of seed fidelity to the start of sampling. The coarse part of the initial noise decides coarse structure first, while the noise level is still above 0.9. Few-step samplers cross this range in their first steps, which account for 25-52% of their distance to the 50-step reference. Because this decision is coarse, a half-resolution run from the same coarse noise can make nearly the same decision at a third of the cost. We therefore propose Decide-then-Render (DtR), a training-free sampler that decides the composition in a few low-resolution steps, rebuilds the full-resolution state with the seed's own noise and renders the details. On 4 large models, DtR runs 11-25times faster than the reference sampler. At each speed-up, it is closer to the reference and rated higher by ImageReward than every compared sampler, including few-step schedules calibrated per budget and published multi-resolution samplers. On FLUX.1-dev, it remains the most faithful sampler dow",
-          "pub_date": "2026-11-22T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 112,
+          "id": 66,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +125,52 @@
           "word_count": 1200
         },
         {
-          "id": 229,
+          "id": 105,
+          "source": "Artificial Analysis",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
+          "link": "https://artificialanalysis.ai/articles/inkling-2-mini",
+          "content": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer | Artificial Analysis Artificial Analysis K All articles November 20, 2026 Thinking Machines has released Inkling 2 Mini, an open weights looped transformer See model page Thinking Machines has released Inkling 2 Mini at 20 on the Artificial Analysis Intelligence Index, an open weights looped transformer on the Pareto frontier for Intelligence vs. Active Parameters Inkling 2 Mini is a 26B total, 5.4B active parameter mixture-of-experts model. The 5.4B active parameter count includes three passes through its looped layers; it uses 3.1B unique weights per text token, and it is small enough to run on a MacBook or DGX Spark. It is released under an Apache 2.0 license, with text and image input and a 1M token context window. Inkling 2 Mini matches Qwen3.8 27B (xhigh) and Nanbeige4.3-33B on the Intelligence Index with ~5x and ~6x fewer active parameters, respectively. It is on the Pareto frontier for Intelligence vs. size on both total and active parameters. Inkling 2 Mini uses ~38% more output tokens than Qwen3.8 27B for the same Intelligence Index score, but ~2.8x less compute. Twelve of its 24 layers run",
+          "pub_date": "2026-11-20",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 106,
+          "source": "Artificial Analysis",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Google continues to accelerate its release cadence with Gemini 4 Neon",
+          "link": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+          "content": "Google continues to accelerate its release cadence with Gemini 4 Neon | Artificial Analysis Artificial Analysis K All articles November 18, 2026 Google continues to accelerate its release cadence with Gemini 4 Neon See model page Google continues to accelerate its release cadence with Gemini 4 Neon, delivering a small Intelligence gain over Gemini 4 Carbon at a ~17% lower Cost per Task Google DeepMind has released Gemini 4 Neon, its fourth model in just seven weeks. Neon (xhigh) scores 61 on the Artificial Analysis Intelligence Index, 1 point ahead of Gemini 4 Carbon (high) and 3rd overall, behind GPT-6.2 Astra (max) and Claude Fable 5.2 (max). At high effort, Neon matches Carbon (high) at less than half the Cost per Task using Carbon’s standard (non-discounted) pricing. Key takeaways: ➤ Slight improvement in Intelligence for lower Cost and Time per Task: Neon (xhigh) scores 61 on the Intelligence Index, 1 point ahead of Carbon (high), with small improvements in agentic knowledge work, visual reasoning and coding. It costs $6.44 per task, ~17% less than Carbon ($7.76 at non-discounted pricing), and takes ~21 minutes per task, ~40% less than Carbon (~36 minutes). Neon uses ~15% more",
+          "pub_date": "2026-11-18",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 107,
+          "source": "Artificial Analysis",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
+          "link": "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol",
+          "content": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol | Artificial Analysis Artificial Analysis K All articles November 17, 2026 OpenAI’s release of GPT-6.2 Astra and GPT-6.2 Sol delivers the #2 model in the Artificial Analysis Intelligence Index and most of the Cost per Task Pareto frontier GPT-6.2 Astra is priced at $8/$40, 20% below GPT-6 Astra, and cached input drops to $0.40 from $1.00 per million tokens. GPT-6.2 Sol pricing is unchanged from GPT-6.1 Sol, at $2/$10 per million input/output tokens. Key takeaways: ➤ Second in Intelligence Index: OpenAI now trails only Anthropic’s Claude Fable 5.2 in the Artificial Analysis Intelligence Index. GPT-6.2 Astra jumps 5 points from GPT-6 Astra, overtaking Gemini 4 Carbon (60) and Claude Opus 5.5 (59) at their top effort settings. GPT-6.2 Sol gains 2 points at 57, placing it on par with GPT-6 Astra at ~15% of the Cost per Task. ➤ Occupies most of cost and output token frontiers: OpenAI models now occupy most of the Cost per Task Pareto frontier, sharing the frontier with only Anthropic and Meta. OpenAI also dominates the Output Token per Task Pareto Frontier, with Claude Fable 5.2 being the",
+          "pub_date": "2026-11-17",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 111,
           "source": "Sakana AI",
           "section": "ai",
           "tier": "T2",
@@ -93,96 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 103,
-          "source": "Latent Space",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
-          "link": "https://latent.space/p/formal-verification/",
-          "content": "Proving software correct with math has traditionally required specialist work. Now AI and Lean are helping automate the process.",
-          "pub_date": "Fri, 20 Nov 2026 21:18:41 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 128
-        },
-        {
-          "id": 108,
-          "source": "Latent Space",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
-          "link": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/",
-          "content": "November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with.",
-          "pub_date": "Wed, 18 Nov 2026 10:19:04 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 123
-        },
-        {
-          "id": 107,
-          "source": "Latent Space",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
-          "link": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/",
-          "content": "November 18, 2026 — Google’s middle tier scores 61 on the Intelligence Index. Plus, Anthropic prices its IPO at $83.",
-          "pub_date": "Thu, 19 Nov 2026 07:07:43 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 116
-        },
-        {
-          "id": 118,
-          "source": "Simon Willison",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "datasette-mcp 0.4",
-          "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-          "content": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-          "pub_date": "2026-11-27T00:26:17+00:00",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 115
-        },
-        {
-          "id": 94,
-          "source": "Interconnects",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "How big is the open model economy today?",
-          "link": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-          "content": "Our first open model economy research note for paid subscribers.",
-          "pub_date": "Wed, 04 Nov 2026 16:35:44 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 64
-        },
-        {
-          "id": 39,
-          "source": "NVIDIA Blog",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 3,
-          "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-          "link": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-          "content": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. [&#8230;]",
-          "pub_date": "Mon, 23 Nov 2026 17:00:08 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 283
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 236,
-      "total_valid": 43,
+      "total_raw": 118,
+      "total_valid": 51,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 518,
+          "id": 400,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 525,
+          "id": 407,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 506
         },
         {
-          "id": 526,
+          "id": 408,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 446
         },
         {
-          "id": 760,
+          "id": 617,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 407
         },
         {
-          "id": 629,
+          "id": 511,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 327
         },
         {
-          "id": 574,
+          "id": 456,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 323
         },
         {
-          "id": 632,
+          "id": 514,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 322
         },
         {
-          "id": 725,
+          "id": 582,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 1200
         },
         {
-          "id": 715,
+          "id": 572,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 1199
         },
         {
-          "id": 724,
+          "id": 581,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 1199
         },
         {
-          "id": 355,
+          "id": 237,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 652
         },
         {
-          "id": 356,
+          "id": 238,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 627
         },
         {
-          "id": 342,
+          "id": 224,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 612
         },
         {
-          "id": 413,
+          "id": 295,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 584
         },
         {
-          "id": 770,
+          "id": 627,
           "source": "Labiotech.eu",
           "section": "vaccine",
           "tier": "T2",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 590,
+      "total_raw": 565,
       "total_valid": 335,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 888,
+          "id": 745,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 313
         },
         {
-          "id": 867,
+          "id": 724,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 164
         },
         {
-          "id": 891,
+          "id": 748,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 164
         },
         {
-          "id": 936,
+          "id": 793,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 937,
+          "id": 794,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 939,
+          "id": 796,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 928,
+          "id": 785,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 320
         },
         {
-          "id": 932,
+          "id": 789,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 315
         },
         {
-          "id": 935,
+          "id": 792,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 314
         },
         {
-          "id": 927,
+          "id": 784,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 1058
         },
         {
-          "id": 922,
+          "id": 779,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 1200
         },
         {
-          "id": 923,
+          "id": 780,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -626,7 +626,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 937,
+          "id": 794,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 940,
+          "id": 797,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 943,
+          "id": 800,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 1200
         },
         {
-          "id": 760,
+          "id": 617,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 407
         },
         {
-          "id": 279,
+          "id": 161,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 212
         },
         {
-          "id": 249,
+          "id": 131,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 204
         },
         {
-          "id": 253,
+          "id": 135,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +731,7 @@
           "word_count": 200
         },
         {
-          "id": 338,
+          "id": 220,
           "source": "The Lancet",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +746,7 @@
           "word_count": 134
         },
         {
-          "id": 317,
+          "id": 199,
           "source": "NEJM",
           "section": "cross",
           "tier": "T1",
@@ -761,7 +761,7 @@
           "word_count": 90
         },
         {
-          "id": 577,
+          "id": 459,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -788,7 +788,7 @@
     "china": {
       "candidates": [
         {
-          "id": 807,
+          "id": 664,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 808,
+          "id": 665,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 819,
+          "id": 676,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,22 @@
     "payment": {
       "candidates": [
         {
-          "id": 1015,
+          "id": 891,
+          "source": "Stripe Blog",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 3,
+          "title": "Give your agents controlled access to analyze your data and move funds",
+          "link": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+          "content": "Give your agents controlled access to analyze your data and move funds 8 &nbsp;sales reps available We're here to discuss your business needs. Chat now &nbsp;with sales Stripe businesses increasingly use agents to automate individual financial tasks so they can spend more time building their companies. More than 24,000 businesses already use Stripe Treasury for agents , giving agents read access to financial data to work on those tasks, including reviewing transactions, building cash flow models, and reconciling payments. Now, we’re adding write access and customizable controls that enable agents to move money on Stripe. For agents to take on more operational work alongside humans, they need access to the right capabilities but also clear limits on what they can do. With Stripe Treasury, you can allow agents to transfer funds, convert currencies, and pay vendors within limits you set. Agents can complete end-to-end financial workflows on Stripe. They don’t just analyze your business, but also help run it. A payables agent could monitor balances across accounts, transfer funds to keep bill pay accounts topped up, and prepare vendor payments. Or you can build a payroll agent that con",
+          "pub_date": "2026-11-19T00:00-08:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 872,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +875,7 @@
           "word_count": 477
         },
         {
-          "id": 1017,
+          "id": 874,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +890,7 @@
           "word_count": 474
         },
         {
-          "id": 1031,
+          "id": 888,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +905,7 @@
           "word_count": 394
         },
         {
-          "id": 1030,
+          "id": 887,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +920,7 @@
           "word_count": 367
         },
         {
-          "id": 1032,
+          "id": 889,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +935,7 @@
           "word_count": 345
         },
         {
-          "id": 1021,
+          "id": 878,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +950,7 @@
           "word_count": 160
         },
         {
-          "id": 1020,
+          "id": 877,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +965,7 @@
           "word_count": 486
         },
         {
-          "id": 1012,
+          "id": 869,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +980,7 @@
           "word_count": 481
         },
         {
-          "id": 1016,
+          "id": 873,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +995,7 @@
           "word_count": 468
         },
         {
-          "id": 1019,
+          "id": 876,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +1010,7 @@
           "word_count": 467
         },
         {
-          "id": 1033,
+          "id": 890,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -1015,15 +1030,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 184,
-      "total_valid": 14,
-      "total_candidates": 11
+      "total_raw": 38,
+      "total_valid": 15,
+      "total_candidates": 12
     }
   },
   "meta": {
-    "total_raw": 1195,
+    "total_raw": 906,
     "dup": 355,
-    "nocontent": 418,
+    "nocontent": 120,
     "noise": 5
   }
 }

@@ -11,8 +11,9 @@
     "Anthropic Blog": {
       "section": "ai",
       "method": "scrape",
-      "count": 25,
-      "ok": true
+      "count": 2,
+      "ok": true,
+      "latest_pub": "2026-11-20"
     },
     "Google DeepMind": {
       "section": "ai",
@@ -31,7 +32,8 @@
       "section": "ai",
       "method": "scrape",
       "count": 2,
-      "ok": true
+      "ok": true,
+      "latest_pub": "2026-11-19"
     },
     "NVIDIA Blog": {
       "section": "ai",
@@ -70,8 +72,9 @@
     "a16z AI": {
       "section": "ai",
       "method": "scrape",
-      "count": 25,
-      "ok": true
+      "count": 2,
+      "ok": true,
+      "latest_pub": "2026-11-23"
     },
     "arXiv cs.CL": {
       "section": "ai",
@@ -127,20 +130,22 @@
     "Mistral AI": {
       "section": "ai",
       "method": "scrape",
-      "count": 25,
-      "ok": true
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-11-05"
     },
     "Epoch AI": {
       "section": "ai",
       "method": "scrape",
-      "count": 25,
+      "count": 0,
       "ok": true
     },
     "Artificial Analysis": {
       "section": "ai",
       "method": "scrape",
-      "count": 25,
-      "ok": true
+      "count": 3,
+      "ok": true,
+      "latest_pub": "2026-11-20"
     },
     "Semianalysis": {
       "section": "ai",
@@ -398,8 +403,9 @@
     "EMA": {
       "section": "vaccine",
       "method": "scrape",
-      "count": 25,
-      "ok": true
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2023-11-06"
     },
     "BioNTech": {
       "section": "vaccine",
@@ -602,25 +608,27 @@
     "Chainalysis Blog": {
       "section": "payment",
       "method": "scrape",
-      "count": 25,
-      "ok": true
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-11-12"
     },
     "Stripe Blog": {
       "section": "payment",
       "method": "scrape",
-      "count": 25,
-      "ok": true
+      "count": 1,
+      "ok": true,
+      "latest_pub": "2026-11-19"
     },
     "Checkout.com Blog": {
       "section": "payment",
       "method": "scrape",
-      "count": 25,
+      "count": 0,
       "ok": true
     },
     "Fed Reserve": {
       "section": "payment",
       "method": "scrape",
-      "count": 25,
+      "count": 0,
       "ok": true
     },
     "ECB Press": {
@@ -633,19 +641,20 @@
     "Visa Navigate": {
       "section": "payment",
       "method": "scrape",
-      "count": 11,
+      "count": 0,
       "ok": true
     },
     "Circle Blog": {
       "section": "payment",
       "method": "scrape",
-      "count": 25,
-      "ok": true
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-04-08"
     },
     "a16z crypto": {
       "section": "payment",
       "method": "scrape",
-      "count": 11,
+      "count": 0,
       "ok": true
     }
   },
@@ -658,13 +667,23 @@
       "Semianalysis",
       "Thunes"
     ],
-    "sudden_drop": [],
+    "sudden_drop": [
+      "Checkout.com Blog",
+      "Epoch AI",
+      "Fed Reserve",
+      "Visa Navigate",
+      "a16z crypto"
+    ],
     "persistent_zero": [
       "Andrej Karpathy",
+      "Chainalysis Blog",
+      "Circle Blog",
+      "EMA",
       "Interconnects",
       "Lancet Digital Health",
       "Lancet Infect Dis",
       "Lilian Weng",
+      "Mistral AI",
       "WHO News",
       "arXiv cs.AI",
       "arXiv cs.CL",
