@@ -3,16 +3,26 @@
 method:
   rss    → http_get → parse_feed → 时间窗过滤
   api    → 按 URL 派发(HF Daily Papers / OpenFDA / HN Algolia / Crossref；其余交 papers.py)
-  scrape → 抓首页 → 同域文章链接通用提取
+  scrape → 抓首页 → 提取同域文章链接 → 并发抓文章页回填标题/日期/正文
   search → 本地不抓，写入 search-manifest.json 供 Cowork 模型 WebSearch
 """
 from __future__ import annotations
 import os, re, json, glob
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
-from . import util
+from . import util, clean
 
 # 停更判定阈值: feed 最新条目距今超过 N 天视为"真停更"(需人工处理)
 STALE_DAYS = 14
+
+# scrape 源采集参数(2026-11-30 修复: 原实现 content/pub_date 硬编码为空 → prepare 判空全丢)
+SCRAPE_MAX_LINKS = 25        # 首页最多提取的候选链接数
+SCRAPE_MAX_FETCH = 15        # 每源实际抓文章页的上限(靠日期+时间窗过滤, 需足够多才能覆盖到新文)
+SCRAPE_FETCH_TIMEOUT = 15    # 文章页抓取超时(秒), 短于全局 30s, 防慢源拖垮采集
+SCRAPE_FETCH_RETRIES = 1     # 文章页抓取重试(1=共2次)
+SCRAPE_CONCURRENCY = 8       # 文章页并发抓取数
+SCRAPE_DEFAULT_WINDOW_H = 336  # scrape 源 window_h 缺省值(14天), 对齐 RSS 默认
+SCRAPE_MIN_ANCHOR = 20       # 锚文本最短长度(筛掉"Announcements/Policy"等栏目页短锚)
 
 
 def _prior_health(date_str):
@@ -95,28 +105,139 @@ def _fetch_rss(src, http):
     return items, True, latest_pub
 
 
-def _fetch_scrape(src, http):
-    txt, ok = util.http_get(src["url"], http["timeout_s"], http["retries"], http["user_agent"])
-    if not ok:
-        return [], False
-    # 通用同域文章链接提取:取 <a href> + 锚文本，过滤导航/太短
-    base = re.sub(r"^(https?://[^/]+).*", r"\1", src["url"])
-    items, seen = [], set()
+def _extract_article(html, url, fallback_title=""):
+    """文章页 → {title, link, content, pub_date}。标题/日期/正文按优先级回退, 缺失不抛异常。"""
+    def meta(attr, val):
+        m = re.search(r'<meta[^>]+' + re.escape(attr) + r'\s*=\s*["\']' + re.escape(val)
+                      + r'["\'][^>]*content\s*=\s*["\']([^"\']*)["\']', html, re.I)
+        return m.group(1) if m else ""
+
+    # 1) 标题: og:title → <title>(去站点后缀) → 回退锚文本
+    title = meta("property", "og:title")
+    if not title:
+        m = re.search(r'<title[^>]*>(.*?)</title>', html, re.I | re.S)
+        if m:
+            title = util.strip_html(m.group(1))
+            title = re.split(r"\s+[|\-—]\s+", title)[0].strip()
+    if not title:
+        title = fallback_title
+
+    # 2) 日期: article:published_time → JSON-LD datePublished → <time datetime> → meta date
+    pub = meta("property", "article:published_time")
+    if not pub:
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
+        pub = m.group(1) if m else ""
+    if not pub:
+        m = re.search(r'<time[^>]+datetime\s*=\s*["\']([^"\']+)["\']', html, re.I)
+        pub = m.group(1) if m else ""
+    if not pub:
+        pub = meta("name", "date") or meta("name", "dc.date")
+
+    # 3) 正文: clean.from_html(正文提取) → og:description → meta description
+    content = clean.from_html(html, url)
+    if not content:
+        content = meta("property", "og:description") or meta("name", "description")
+
+    return {"title": (title or fallback_title)[:160], "link": url,
+            "content": content, "pub_date": pub}
+
+
+_POST_TYPES = ("BlogPosting", "Article", "NewsArticle", "TechArticle", "ReportageNewsArticle")
+
+
+def _jsonld_articles(html):
+    """从首页 JSON-LD 提取文章列表(CollectionPage/ItemList/Blog 等)。返回 [{title, link, content, pub_date}]。
+    现代站点(Stripe/Circle/Checkout 等)首页常内嵌 schema.org ItemList, 直接给出标题+链接+日期, 免逐篇抓页。"""
+    out, seen = [], set()
+
+    def collect(node):
+        if isinstance(node, list):
+            for x in node:
+                collect(x)
+        elif isinstance(node, dict):
+            t = node.get("@type")
+            is_post = (isinstance(t, str) and t in _POST_TYPES) or \
+                      (isinstance(t, list) and any(x in _POST_TYPES for x in t))
+            if is_post:
+                url = node.get("url") or ""
+                mep = node.get("mainEntityOfPage")
+                if isinstance(mep, dict):
+                    url = mep.get("@id") or url
+                title = node.get("headline") or node.get("name") or ""
+                if url and title and url not in seen:
+                    seen.add(url)
+                    out.append({"title": title, "link": url,
+                                "content": node.get("description") or "",
+                                "pub_date": node.get("datePublished") or node.get("dateModified") or ""})
+            for v in node.values():
+                collect(v)
+
+    for m in re.finditer(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', html, re.I | re.S):
+        try:
+            collect(json.loads(m.group(1)))
+        except Exception:
+            continue
+    return out
+
+
+def _link_candidates(txt, url):
+    """无 JSON-LD 时的回退: 首页提取同域文章链接(过滤导航/短锚)。返回 [{title, link, content, pub_date}]。"""
+    base = re.sub(r"^(https?://[^/]+).*", r"\1", url)
+    links, seen = [], set()
     for m in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', txt, re.I | re.S):
         href, anchor = m.group(1), util.strip_html(m.group(2))
         if href.startswith("/"):
             href = base + href
         if not href.startswith("http") or base not in href:
             continue
-        if len(anchor) < 12 or util.normalize_url(href) in seen:
+        if len(anchor) < SCRAPE_MIN_ANCHOR or util.normalize_url(href) in seen:
             continue
         if re.search(r"/(tag|category|author|page|about|privacy|terms|login)/", href, re.I):
             continue
         seen.add(util.normalize_url(href))
-        items.append({"title": anchor[:160], "link": href, "content": "", "pub_date": ""})
-        if len(items) >= 25:
+        links.append({"title": anchor[:160], "link": href, "content": "", "pub_date": ""})
+        if len(links) >= SCRAPE_MAX_LINKS:
             break
-    return items, True
+    return links
+
+
+def _fetch_scrape(src, http):
+    txt, ok = util.http_get(src["url"], http["timeout_s"], http["retries"], http["user_agent"])
+    if not ok:
+        return [], False, None
+    window_h = src.get("window_h") or SCRAPE_DEFAULT_WINDOW_H
+
+    # 1) 候选: 优先 JSON-LD(带日期), 回退 <a> 链接(无日期)
+    cands = _jsonld_articles(txt) or _link_candidates(txt, src["url"])
+    if not cands:
+        return [], True, None
+
+    # 2) 并发补抓文章页: 缺正文(JSON-LD 常无 description)或缺日期(链接模式)时, 抓文章页回填
+    def enrich(c):
+        if c["pub_date"] and len(c["content"]) >= 50:
+            return c
+        h, ok2 = util.http_get(c["link"], SCRAPE_FETCH_TIMEOUT, SCRAPE_FETCH_RETRIES, http["user_agent"])
+        if not ok2:
+            return c
+        a = _extract_article(h, c["link"], c["title"])
+        return {**c, **{k: v for k, v in a.items() if v}}
+
+    with ThreadPoolExecutor(max_workers=SCRAPE_CONCURRENCY) as ex:
+        enriched = list(ex.map(enrich, cands[:SCRAPE_MAX_FETCH]))
+
+    # 3) 时间窗过滤 + latest_pub: 无日期条目(栏目聚合页/提取失败)与过期条目一并丢弃
+    latest = None
+    kept = []
+    for it in enriched:
+        pub = util.parse_date(it["pub_date"])
+        if pub is None:
+            continue
+        if latest is None or pub > latest:
+            latest = pub
+        if util.within_window(pub, window_h):
+            kept.append(it)
+    latest_pub = latest.strftime("%Y-%m-%d") if latest else None
+    return kept, True, latest_pub
 
 
 def _fetch_api(src, http):
@@ -213,8 +334,7 @@ def fetch_all(section_filter=None, date_str=None):
                 if method == "rss":
                     items, ok, latest_pub = _fetch_rss(src, http)
                 elif method == "scrape":
-                    items, ok = _fetch_scrape(src, http)
-                    latest_pub = None
+                    items, ok, latest_pub = _fetch_scrape(src, http)
                 elif method == "api":
                     items, ok = _fetch_api(src, http)
                     latest_pub = None
