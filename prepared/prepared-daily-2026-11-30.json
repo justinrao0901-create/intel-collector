@@ -5,7 +5,7 @@
     "ai": {
       "candidates": [
         {
-          "id": 61,
+          "id": 63,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -20,7 +20,37 @@
           "word_count": 112
         },
         {
-          "id": 46,
+          "id": 50,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+          "link": "https://arxiv.org/abs/2611.35782",
+          "content": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded frames, that must first be rendered in a game engine. We present MaLiang, which conditions a video diffusion transformer directly on a per-pixel integer map representing the scene, characters, body parts, and attack effects. Our Native Numerical Conditioning method encodes this map with a 9.4-million-parameter class-pooling encoder, eliminating the need to render proxy footage or encode it with a video autoencoder. The map serves as a Numerical Canvas that game rules can edit and the model renders into video. With the backbone and training data held fixed, integer conditioning matches color-coded conditioning in image quality and layout fidelity while providing more precise control over characters and effects, even against a color encoder of equal cost. A distilled causal student streams at 22 frames per second on a single GPU, reflects game-state edits in the next generation step, and renders previously unseen procedurally generated worlds. On held-out recordings, MaLian",
+          "pub_date": "2026-11-25T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 51,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+          "link": "https://arxiv.org/abs/2611.30728",
+          "content": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just fine detail. We trace this loss of seed fidelity to the start of sampling. The coarse part of the initial noise decides coarse structure first, while the noise level is still above 0.9. Few-step samplers cross this range in their first steps, which account for 25-52% of their distance to the 50-step reference. Because this decision is coarse, a half-resolution run from the same coarse noise can make nearly the same decision at a third of the cost. We therefore propose Decide-then-Render (DtR), a training-free sampler that decides the composition in a few low-resolution steps, rebuilds the full-resolution state with the seed's own noise and renders the details. On 4 large models, DtR runs 11-25times faster than the reference sampler. At each speed-up, it is closer to the reference and rated higher by ImageReward than every compared sampler, including few-step schedules calibrated per budget and published multi-resolution samplers. On FLUX.1-dev, it remains the most faithful sampler dow",
+          "pub_date": "2026-11-22T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 53,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -35,37 +65,7 @@
           "word_count": 1200
         },
         {
-          "id": 47,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-          "link": "https://arxiv.org/abs/2611.34703",
-          "content": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task",
-          "pub_date": "2026-11-25T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 48,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
-          "link": "https://arxiv.org/abs/2611.25214",
-          "content": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence. These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration. To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state through an epistemic tree linking hypotheses, evidence, beliefs, and revisions. As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation. It selects candidates by anticipated epistemic gain, accounting for both refinement of existing hypotheses and expansion of the hypothesis space, and verifies the final conclusion against the accumulated evidence. Experimental results across three scientific discovery benchmarks and three LLM backbones demonstrate that Epi",
-          "pub_date": "2026-11-21T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 110,
+          "id": 114,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +80,7 @@
           "word_count": 1200
         },
         {
-          "id": 227,
+          "id": 233,
           "source": "Sakana AI",
           "section": "ai",
           "tier": "T2",
@@ -95,7 +95,37 @@
           "word_count": 1200
         },
         {
-          "id": 101,
+          "id": 229,
+          "source": "Semianalysis",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Evaluating Recent Model Releases on GDPx",
+          "link": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
+          "content": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
+          "pub_date": "Thu, 26 Nov 2026 00:05:35 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 203
+        },
+        {
+          "id": 228,
+          "source": "Semianalysis",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+          "link": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+          "content": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
+          "pub_date": "Fri, 27 Nov 2026 15:54:59 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 140
+        },
+        {
+          "id": 105,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -110,7 +140,7 @@
           "word_count": 128
         },
         {
-          "id": 106,
+          "id": 110,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -125,7 +155,7 @@
           "word_count": 123
         },
         {
-          "id": 105,
+          "id": 109,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -140,7 +170,7 @@
           "word_count": 116
         },
         {
-          "id": 116,
+          "id": 120,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -153,36 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 115
-        },
-        {
-          "id": 92,
-          "source": "Interconnects",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "How big is the open model economy today?",
-          "link": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-          "content": "Our first open model economy research note for paid subscribers.",
-          "pub_date": "Wed, 04 Nov 2026 16:35:44 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 64
-        },
-        {
-          "id": 37,
-          "source": "NVIDIA Blog",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 3,
-          "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-          "link": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-          "content": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. [&#8230;]",
-          "pub_date": "Mon, 23 Nov 2026 17:00:08 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 283
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 234,
-      "total_valid": 41,
+      "total_raw": 240,
+      "total_valid": 45,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 516,
+          "id": 522,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 523,
+          "id": 529,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 506
         },
         {
-          "id": 524,
+          "id": 530,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 446
         },
         {
-          "id": 758,
+          "id": 764,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 407
         },
         {
-          "id": 627,
+          "id": 633,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 327
         },
         {
-          "id": 572,
+          "id": 578,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 323
         },
         {
-          "id": 630,
+          "id": 636,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 322
         },
         {
-          "id": 723,
+          "id": 729,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 1200
         },
         {
-          "id": 713,
+          "id": 719,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 1199
         },
         {
-          "id": 722,
+          "id": 728,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 1199
         },
         {
-          "id": 353,
+          "id": 359,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 652
         },
         {
-          "id": 354,
+          "id": 360,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 627
         },
         {
-          "id": 340,
+          "id": 346,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 612
         },
         {
-          "id": 411,
+          "id": 417,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 584
         },
         {
-          "id": 768,
+          "id": 774,
           "source": "Labiotech.eu",
           "section": "vaccine",
           "tier": "T2",
@@ -434,7 +434,7 @@
     "synbio": {
       "candidates": [
         {
-          "id": 886,
+          "id": 892,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 313
         },
         {
-          "id": 865,
+          "id": 871,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 164
         },
         {
-          "id": 889,
+          "id": 895,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 164
         },
         {
-          "id": 934,
+          "id": 940,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 935,
+          "id": 941,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 937,
+          "id": 943,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 926,
+          "id": 932,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 320
         },
         {
-          "id": 930,
+          "id": 936,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 315
         },
         {
-          "id": 933,
+          "id": 939,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 314
         },
         {
-          "id": 925,
+          "id": 931,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 1058
         },
         {
-          "id": 920,
+          "id": 926,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 1200
         },
         {
-          "id": 921,
+          "id": 927,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -626,7 +626,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 935,
+          "id": 941,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 938,
+          "id": 944,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 941,
+          "id": 947,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 1200
         },
         {
-          "id": 758,
+          "id": 764,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 407
         },
         {
-          "id": 277,
+          "id": 283,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 212
         },
         {
-          "id": 247,
+          "id": 253,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 204
         },
         {
-          "id": 251,
+          "id": 257,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +731,7 @@
           "word_count": 200
         },
         {
-          "id": 336,
+          "id": 342,
           "source": "The Lancet",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +746,7 @@
           "word_count": 134
         },
         {
-          "id": 315,
+          "id": 321,
           "source": "NEJM",
           "section": "cross",
           "tier": "T1",
@@ -761,7 +761,7 @@
           "word_count": 90
         },
         {
-          "id": 575,
+          "id": 581,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -788,7 +788,7 @@
     "china": {
       "candidates": [
         {
-          "id": 805,
+          "id": 811,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 806,
+          "id": 812,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 817,
+          "id": 823,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1013,
+          "id": 1019,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +860,7 @@
           "word_count": 477
         },
         {
-          "id": 1015,
+          "id": 1021,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +875,7 @@
           "word_count": 474
         },
         {
-          "id": 1029,
+          "id": 1026,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +890,7 @@
           "word_count": 394
         },
         {
-          "id": 1028,
+          "id": 1025,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +905,7 @@
           "word_count": 367
         },
         {
-          "id": 1030,
+          "id": 1027,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -920,22 +920,7 @@
           "word_count": 345
         },
         {
-          "id": 1019,
-          "source": "Finextra",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Briqs raises €1.5m to let payment companies offer financing under their own brand",
-          "link": "https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "content": "Briqs, a startup founded by former Adyen staffers to help payment companies offer financing under their own brands, has raised €1.5 million in pre-seed funding.",
-          "pub_date": "Mon, 30 Nov 2026 00:01:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 160
-        },
-        {
-          "id": 1018,
+          "id": 1024,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +935,7 @@
           "word_count": 486
         },
         {
-          "id": 1010,
+          "id": 1016,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +950,7 @@
           "word_count": 481
         },
         {
-          "id": 1014,
+          "id": 1020,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +965,7 @@
           "word_count": 468
         },
         {
-          "id": 1017,
+          "id": 1023,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +980,7 @@
           "word_count": 467
         },
         {
-          "id": 1031,
+          "id": 1028,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -1015,15 +1000,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 184,
-      "total_valid": 14,
-      "total_candidates": 11
+      "total_raw": 175,
+      "total_valid": 13,
+      "total_candidates": 10
     }
   },
   "meta": {
-    "total_raw": 1193,
-    "dup": 355,
-    "nocontent": 418,
+    "total_raw": 1190,
+    "dup": 347,
+    "nocontent": 420,
     "noise": 5
   }
 }
