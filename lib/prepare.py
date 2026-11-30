@@ -6,7 +6,7 @@ from __future__ import annotations
 import os, re, json, glob
 from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from . import util, clean
 
 
@@ -185,8 +185,18 @@ def prepare(date_str=None, raw_paths=None):
         q = quota[sec]
         valid = [x for x in items if not x["is_duplicate"] and x["has_content"] and not x["is_noise"]]
 
+        now = datetime.now(timezone.utc)
+
         def key(x):
-            base = x["priority"] + (0.5 if not x["pub_date"] else 0)
+            # 新近性权重(方案1): 越旧越靠后。无日期 +0.5(不确定); 每天 +0.2, 封顶 +3.0(≈15天以上同档)。
+            # 修复: 原排序只有 priority+字数, 无时间维度, 旧文(11-18~11-24)挤掉新文导致 AI 板块条数下滑。
+            base = x["priority"]
+            pub = util.parse_date(x.get("pub_date"))
+            if pub is None:
+                base += 0.5
+            else:
+                age_days = max(0.0, (now - pub).total_seconds() / 86400.0)
+                base += min(age_days * 0.2, 3.0)
             kws = kw.get(sec)
             if kws and not _relevant(x["title"] + " " + x["content"][:500], kws):
                 base += 3
