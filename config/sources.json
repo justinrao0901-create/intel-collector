@@ -50,10 +50,14 @@
       "section": "ai",
       "tier": "T1",
       "priority": 3,
-      "method": "scrape",
-      "url": "https://ai.meta.com/blog/",
-      "window_h": null,
-      "enabled": true
+      "method": "search",
+      "window_h": 72,
+      "enabled": true,
+      "queries": [
+        "Meta AI Llama model announcement",
+        "Meta AI research breakthrough paper"
+      ],
+      "note": "ai.meta.com 反爬(000)拿不到, 转WebSearch(与 SWIFT/Mastercard 同模式)"
     },
     {
       "name": "Microsoft AI Blog",
@@ -237,10 +241,14 @@
       "section": "ai",
       "tier": "T2",
       "priority": 5,
-      "method": "scrape",
-      "url": "https://epoch.ai/blog",
-      "window_h": null,
-      "enabled": true
+      "method": "search",
+      "window_h": 336,
+      "enabled": true,
+      "queries": [
+        "Epoch AI compute trends report",
+        "Epoch AI AI benchmark gradient updates"
+      ],
+      "note": "Astro prehydratedResults JS 水合, 无 feed 且博客停在08-27, 转WebSearch"
     },
     {
       "name": "Artificial Analysis",
@@ -1355,10 +1363,14 @@
       "section": "payment",
       "tier": "T1",
       "priority": 4,
-      "method": "scrape",
-      "url": "https://navigate.visa.com/",
-      "window_h": null,
-      "enabled": true
+      "method": "search",
+      "window_h": 72,
+      "enabled": true,
+      "queries": [
+        "Visa payment innovation announcement",
+        "Visa Navigate digital payments report"
+      ],
+      "note": "navigate.visa.com SPA 无日期, 转WebSearch"
     },
     {
       "name": "Circle Blog",
@@ -1375,10 +1387,14 @@
       "section": "payment",
       "tier": "T2",
       "priority": 4,
-      "method": "scrape",
-      "url": "https://a16zcrypto.com/posts/",
-      "window_h": null,
-      "enabled": true
+      "method": "search",
+      "window_h": 168,
+      "enabled": true,
+      "queries": [
+        "a16z crypto stablecoin payment announcement",
+        "a16z Frontier crypto announcement"
+      ],
+      "note": "已改名 a16z Frontier(Astro 水合无 feed); Substack 间歇失败, 转WebSearch"
     },
     {
       "name": "Agent支付协议(AP2/x402/Mastercard Agent Pay/Visa Trusted Agent/OpenAI ACP)",
