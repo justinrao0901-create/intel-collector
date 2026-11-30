@@ -164,11 +164,11 @@
       "section": "ai",
       "tier": "T2",
       "priority": 5,
-      "method": "rss",
-      "url": "https://importai.substack.com/feed",
+      "method": "api",
+      "url": "https://importai.substack.com/api/v1/archive?sort=new&limit=20",
       "window_h": 336,
       "enabled": true,
-      "note": "Jack Clark 的 AI 周刊;Substack feed,依赖较长超时"
+      "note": "Jack Clark AI 周刊;Substack /feed RSS 间歇失败, 改 archive JSON API(前端同款,更稳)"
     },
     {
       "name": "Interconnects",
@@ -357,11 +357,11 @@
       "section": "ai",
       "tier": "T2",
       "priority": 5,
-      "method": "rss",
-      "url": "https://semianalysis.substack.com/feed",
+      "method": "api",
+      "url": "https://semianalysis.substack.com/api/v1/archive?sort=new&limit=20",
       "window_h": 336,
       "enabled": true,
-      "note": "AI算力/芯片/供应链权威深度(投资视角);已迁Substack,原feed停更于2025-09"
+      "note": "AI算力/芯片权威深度;Substack /feed RSS 间歇失败, 改 archive JSON API(前端同款,更稳)"
     },
     {
       "name": "Lilian Weng",
