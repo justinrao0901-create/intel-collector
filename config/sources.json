@@ -164,11 +164,14 @@
       "section": "ai",
       "tier": "T2",
       "priority": 5,
-      "method": "api",
-      "url": "https://importai.substack.com/api/v1/archive?sort=new&limit=20",
-      "window_h": 336,
+      "method": "search",
+      "window_h": 168,
       "enabled": true,
-      "note": "Jack Clark AI 周刊;Substack /feed RSS 间歇失败, 改 archive JSON API(前端同款,更稳)"
+      "note": "Jack Clark AI 周刊;Substack feed 和 archive API 均被 Actions IP 封禁, 转WebSearch",
+      "queries": [
+        "Import AI Jack Clark AI newsletter",
+        "Import AI weekly AI research"
+      ]
     },
     {
       "name": "Interconnects",
@@ -357,11 +360,14 @@
       "section": "ai",
       "tier": "T2",
       "priority": 5,
-      "method": "api",
-      "url": "https://semianalysis.substack.com/api/v1/archive?sort=new&limit=20",
-      "window_h": 336,
+      "method": "search",
+      "window_h": 168,
       "enabled": true,
-      "note": "AI算力/芯片权威深度;Substack /feed RSS 间歇失败, 改 archive JSON API(前端同款,更稳)"
+      "note": "AI算力/芯片权威深度;Substack feed 和 archive API 均被 GitHub Actions IP 封禁(仅首次成功), 转WebSearch",
+      "queries": [
+        "Semianalysis AI chip analysis",
+        "Semianalysis Nvidia TSMC compute deep dive"
+      ]
     },
     {
       "name": "Lilian Weng",
