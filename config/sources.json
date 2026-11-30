@@ -804,11 +804,14 @@
       "section": "vaccine",
       "tier": "T1",
       "priority": 1,
-      "method": "scrape",
-      "url": "https://www.ema.europa.eu/en/news",
+      "method": "search",
       "window_h": 336,
       "enabled": true,
-      "validate": true
+      "queries": [
+        "European Medicines Agency news announcement",
+        "EMA medicine approval recommendation CHMP"
+      ],
+      "note": "Drupal 站 scrape 抓不到最新日期(误判2023), 转WebSearch"
     },
     {
       "name": "GAVI / CEPI / WHO ICTRP",
@@ -1383,10 +1386,14 @@
       "section": "payment",
       "tier": "T1",
       "priority": 4,
-      "method": "scrape",
-      "url": "https://www.circle.com/blog",
+      "method": "search",
       "window_h": null,
-      "enabled": true
+      "enabled": true,
+      "queries": [
+        "Circle USDC stablecoin news",
+        "Circle crypto payment announcement"
+      ],
+      "note": "SPA(clean.py SPA_HEAVY) 新鲜文章JS渲染, 只抓到旧文, 转WebSearch"
     },
     {
       "name": "a16z crypto",
