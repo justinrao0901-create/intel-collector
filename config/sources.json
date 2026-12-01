@@ -874,11 +874,14 @@
       "section": "vaccine",
       "tier": "T1",
       "priority": 3,
-      "method": "rss",
-      "url": "https://investors.biontech.de/rss/news-releases.xml",
+      "method": "search",
       "window_h": 336,
       "enabled": true,
-      "note": "mRNA疫苗大厂官方newsroom"
+      "note": "investors.biontech.de RSS 403 反爬,转 WebSearch",
+      "queries": [
+        "BioNTech mRNA vaccine announcement",
+        "BioNTech clinical trial news"
+      ]
     },
     {
       "name": "Moderna",
@@ -1043,10 +1046,14 @@
       "section": "synbio",
       "tier": "T2",
       "priority": 5,
-      "method": "rss",
-      "url": "https://investors.absci.com/rss/news-releases.xml",
+      "method": "search",
       "window_h": 336,
-      "enabled": true
+      "enabled": true,
+      "queries": [
+        "Absci AI drug discovery announcement",
+        "Absci synthetic biology news"
+      ],
+      "note": "investors.absci.com RSS 403 反爬,转 WebSearch"
     },
     {
       "name": "SynBioBeta",
