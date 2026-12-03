@@ -32,7 +32,7 @@
     "HuggingFace Blog": {
       "section": "ai",
       "method": "rss",
-      "count": 11,
+      "count": 10,
       "ok": true,
       "latest_pub": "2026-12-02"
     },
@@ -102,7 +102,7 @@
     "Simon Willison": {
       "section": "ai",
       "method": "rss",
-      "count": 18,
+      "count": 17,
       "ok": true,
       "latest_pub": "2026-12-01"
     },
@@ -144,7 +144,7 @@
     "Together AI": {
       "section": "ai",
       "method": "rss",
-      "count": 1,
+      "count": 0,
       "ok": true,
       "latest_pub": "2026-11-26"
     },
@@ -165,15 +165,15 @@
     "Endpoints News": {
       "section": "vaccine",
       "method": "rss",
-      "count": 19,
+      "count": 16,
       "ok": true,
       "latest_pub": "2026-12-02"
     },
     "Fierce Pharma": {
       "section": "vaccine",
       "method": "rss",
-      "count": 25,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     "STAT News": {
       "section": "vaccine",
@@ -233,7 +233,7 @@
     "Cell Host Microbe": {
       "section": "vaccine",
       "method": "rss",
-      "count": 5,
+      "count": 3,
       "ok": true,
       "latest_pub": "2026-11-30"
     },
@@ -275,7 +275,7 @@
     "Nature Vaccines": {
       "section": "vaccine",
       "method": "rss",
-      "count": 11,
+      "count": 10,
       "ok": true,
       "latest_pub": "2026-11-30"
     },
@@ -296,7 +296,7 @@
     "medRxiv Infectious": {
       "section": "vaccine",
       "method": "rss",
-      "count": 12,
+      "count": 11,
       "ok": true,
       "latest_pub": "2026-12-02"
     },
@@ -358,7 +358,7 @@
     "Cell Reports Medicine": {
       "section": "vaccine",
       "method": "rss",
-      "count": 16,
+      "count": 15,
       "ok": true,
       "latest_pub": "2026-12-02"
     },
@@ -420,7 +420,7 @@
     "Nature Synthetic Biology": {
       "section": "synbio",
       "method": "rss",
-      "count": 10,
+      "count": 7,
       "ok": true,
       "latest_pub": "2026-12-02"
     },
@@ -454,7 +454,7 @@
     "bioRxiv SynBio": {
       "section": "synbio",
       "method": "rss",
-      "count": 10,
+      "count": 6,
       "ok": true,
       "latest_pub": "2026-12-02"
     },
@@ -475,7 +475,7 @@
     "Nature Reviews Bioengineering": {
       "section": "synbio",
       "method": "rss",
-      "count": 8,
+      "count": 7,
       "ok": true,
       "latest_pub": "2026-11-30"
     },
@@ -531,9 +531,8 @@
     "Finextra": {
       "section": "payment",
       "method": "rss",
-      "count": 37,
-      "ok": true,
-      "latest_pub": "2027-02-17"
+      "count": 0,
+      "ok": false
     },
     "Payments Cards & Mobile": {
       "section": "payment",
@@ -572,7 +571,7 @@
     "Stripe Blog": {
       "section": "payment",
       "method": "scrape",
-      "count": 2,
+      "count": 1,
       "ok": true,
       "latest_pub": "2026-11-23"
     },
@@ -593,6 +592,8 @@
   },
   "alarms": {
     "fail": [
+      "Fierce Pharma",
+      "Finextra",
       "Thunes"
     ],
     "sudden_drop": [],
