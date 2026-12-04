@@ -5,7 +5,7 @@
     "ai": {
       "candidates": [
         {
-          "id": 19,
+          "id": 20,
           "source": "NVIDIA Blog",
           "section": "ai",
           "tier": "T1",
@@ -80,7 +80,7 @@
           "word_count": 569
         },
         {
-          "id": 33,
+          "id": 34,
           "source": "NVIDIA Blog",
           "section": "ai",
           "tier": "T1",
@@ -95,22 +95,7 @@
           "word_count": 406
         },
         {
-          "id": 34,
-          "source": "NVIDIA Blog",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 3,
-          "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-          "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-          "content": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, [&#8230;]",
-          "pub_date": "Tue, 01 Dec 2026 10:00:02 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 339
-        },
-        {
-          "id": 60,
+          "id": 62,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -125,7 +110,7 @@
           "word_count": 147
         },
         {
-          "id": 61,
+          "id": 63,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -140,7 +125,7 @@
           "word_count": 104
         },
         {
-          "id": 64,
+          "id": 66,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -155,7 +140,22 @@
           "word_count": 237
         },
         {
-          "id": 1044,
+          "id": 1061,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "datasette-graphql 3.1a0",
+          "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+          "content": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette , graphql",
+          "pub_date": "2026-12-03T19:04:57+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 987
+        },
+        {
+          "id": 1043,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -170,7 +170,7 @@
           "word_count": 199
         },
         {
-          "id": 1061,
+          "id": 1062,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -191,13 +191,13 @@
         "max": 7
       },
       "total_raw": 1112,
-      "total_valid": 812,
+      "total_valid": 813,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1435,
+          "id": 1438,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 1444,
+          "id": 1447,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 1445,
+          "id": 1448,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 369
         },
         {
-          "id": 1598,
+          "id": 1601,
           "source": "Cell Reports Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 280
         },
         {
-          "id": 1538,
+          "id": 1541,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 462
         },
         {
-          "id": 1464,
+          "id": 1467,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 425
         },
         {
-          "id": 1465,
+          "id": 1468,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 625,
-      "total_valid": 443,
+      "total_raw": 628,
+      "total_valid": 446,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1752,
+          "id": 1755,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 54
         },
         {
-          "id": 1783,
+          "id": 1786,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 188
         },
         {
-          "id": 1808,
+          "id": 1811,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 184
         },
         {
-          "id": 1788,
+          "id": 1791,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 179
         },
         {
-          "id": 1766,
+          "id": 1769,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 54
         },
         {
-          "id": 1845,
+          "id": 1848,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1846,
+          "id": 1849,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1847,
+          "id": 1850,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 1746,
+          "id": 1749,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 434
         },
         {
-          "id": 1827,
+          "id": 1830,
           "source": "Cell Systems",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 367
         },
         {
-          "id": 1745,
+          "id": 1748,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 318
         },
         {
-          "id": 1837,
+          "id": 1840,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 64
         },
         {
-          "id": 1845,
+          "id": 1848,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 1200
         },
         {
-          "id": 1850,
+          "id": 1853,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 1200
         },
         {
-          "id": 1746,
+          "id": 1749,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 434
         },
         {
-          "id": 1668,
+          "id": 1671,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +746,7 @@
           "word_count": 345
         },
         {
-          "id": 1745,
+          "id": 1748,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -781,14 +781,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 55,
-      "total_valid": 48,
+      "total_raw": 56,
+      "total_valid": 49,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1719,
+          "id": 1722,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 1720,
+          "id": 1723,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 1724,
+          "id": 1727,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1981,
+          "id": 1984,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +860,37 @@
           "word_count": 193
         },
         {
-          "id": 1987,
+          "id": 1940,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Quantum Risk Puts Banks’ Payment Partners Under Scrutiny",
+          "link": "https://www.pymnts.com/cybersecurity/2026/quantum-risk-puts-banks-payment-partners-under-scrutiny/",
+          "content": "Payment systems use public-key cryptography to establish secure connections and verify digital signatures. Advances in quantum computing may threaten to put some of the methods they rely on for both jobs at risk. The New York State Department of Financial Services issued a Dec. 3 advisory on transitioning to post-quantum cryptography that tells regulated firms [&#8230;] The post Quantum Risk Puts Banks’ Payment Partners Under Scrutiny appeared first on PYMNTS.com .",
+          "pub_date": "Fri, 04 Dec 2026 00:40:19 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 469
+        },
+        {
+          "id": 1955,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Fed finalises rule for FedNow cross-border payments",
+          "link": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
+          "pub_date": "Fri, 04 Dec 2026 00:01:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 145
+        },
+        {
+          "id": 1990,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +905,7 @@
           "word_count": 371
         },
         {
-          "id": 1988,
+          "id": 1991,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +920,7 @@
           "word_count": 341
         },
         {
-          "id": 1989,
+          "id": 1992,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +935,7 @@
           "word_count": 371
         },
         {
-          "id": 1994,
+          "id": 1997,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +950,7 @@
           "word_count": 528
         },
         {
-          "id": 1952,
+          "id": 1956,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +965,7 @@
           "word_count": 186
         },
         {
-          "id": 1953,
+          "id": 1957,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +980,7 @@
           "word_count": 239
         },
         {
-          "id": 1948,
+          "id": 1951,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +995,7 @@
           "word_count": 136
         },
         {
-          "id": 1954,
+          "id": 1958,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +1010,7 @@
           "word_count": 174
         },
         {
-          "id": 1949,
+          "id": 1952,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +1025,7 @@
           "word_count": 158
         },
         {
-          "id": 1966,
+          "id": 1970,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1010,22 +1040,7 @@
           "word_count": 180
         },
         {
-          "id": 1965,
-          "source": "Finextra",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "OpenTrade names Dan Appleton CFO",
-          "link": "https://www.finextra.com/pressarticle/111854/opentrade-names-dan-appleton-cfo?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "content": "OpenTrade, the stablecoin yield infrastructure platform, has appointed Dan Appleton as Chief Financial Officer effective immediately.",
-          "pub_date": "Thu, 03 Dec 2026 13:52:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 133
-        },
-        {
-          "id": 1947,
+          "id": 1950,
           "source": "PYMNTS Cross-Border",
           "section": "payment",
           "tier": "T2",
@@ -1040,7 +1055,7 @@
           "word_count": 475
         },
         {
-          "id": 1993,
+          "id": 1996,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -1055,7 +1070,7 @@
           "word_count": 150
         },
         {
-          "id": 99,
+          "id": 98,
           "source": "arXiv cs.CL",
           "section": "payment",
           "tier": "T1",
@@ -1070,7 +1085,7 @@
           "word_count": 1200
         },
         {
-          "id": 304,
+          "id": 303,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1085,7 +1100,7 @@
           "word_count": 1200
         },
         {
-          "id": 398,
+          "id": 397,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1100,7 +1115,7 @@
           "word_count": 1200
         },
         {
-          "id": 552,
+          "id": 551,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1115,7 +1130,7 @@
           "word_count": 1200
         },
         {
-          "id": 588,
+          "id": 587,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1123,21 +1138,6 @@
           "title": "Tapes Together Strong: The Co-evolution of Computation and Cooperation",
           "link": "https://arxiv.org/abs/2609.10817",
           "content": "arXiv:2609.10817v2 Announce Type: replace-cross Abstract: How does cooperation evolve in complex agentic systems? Prior work in evolutionary game theory studies why individuals are incentivized to cooperate by isolating social interactions from the physical costs of behavior, while artificial life models traditionally study emergent self-replication without formalizing the dilemma between acquiring resources and preserving the shared energy needed to reproduce. In contrast, we introduce Autopoietic Game Theory, a computational model where social interactions, replication mechanisms, and their associated computational costs are endogenous and simultaneously co-evolving. We study these dynamics using a computational substrate of randomly initialized programs in Z80 machine code, showing empirically, and motivating with a simplified theoretical model, that embedding a social dilemma directly into the physics of computation can favor the emergence of self-replicating, cooperative strategies. When resources are scarce, our analysis shows that defection can become self-limiting even in well-mixed populations: parasitic stealing destroys shared energy, slows execution, and can prevent rel",
-          "pub_date": "Thu, 03 Dec 2026 00:00:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 780,
-          "source": "arXiv cs.LG",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget",
-          "link": "https://arxiv.org/abs/2612.02487",
-          "content": "arXiv:2612.02487v1 Announce Type: cross Abstract: Memory limits how many requests a CPU language-model server can handle at once. llama.cpp commits its entire key-value (KV) cache before requests use it. Our kernel measurements identify start-up zero-filling and cache clearing as the cause. We adapt its multi-user server to commit pages on first write, return each finished request's pages to the kernel, and admit requests through an external proxy. The proxy reserves each request's maximum KV requirement, calculated from the model configuration, within a memory budget. In our tests, greedy output and perplexity match unmodified llama.cpp. For Qwen2.5-1.5B on identical requests with 16k context per slot and prompt caching disabled, unmodified llama.cpp uses 12.3 times as much peak memory. Across three sessions, we find no statistically detectable throughput difference (modified/unmodified ratio 0.996, 95% CI 0.92-1.08). Against unmodified llama.cpp running only the slots that fit and queueing other users, extra concurrency raises throughput 1.17-1.26x below CPU saturation. Once the CPU is saturated, throughput is similar. Requests start sooner, but each output token takes longer. We",
           "pub_date": "Thu, 03 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
@@ -1156,8 +1156,8 @@
     }
   },
   "meta": {
-    "total_raw": 2013,
-    "dup": 562,
+    "total_raw": 2016,
+    "dup": 561,
     "nocontent": 116,
     "noise": 3
   }
