@@ -4,8 +4,22 @@
   "total": 1379,
   "pool_size": 50,
   "surveys": 2,
-  "china": 8,
+  "china": 5,
   "papers": [
+    {
+      "id": "2611.41659",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "abstract": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents a",
+      "link": "https://arxiv.org/abs/2611.41659",
+      "upvotes": 236,
+      "hn_points": 0,
+      "citations": null,
+      "source": "HF Daily+arXiv",
+      "pub": "2026-11-29",
+      "is_survey": false,
+      "is_china": false,
+      "score": 708
+    },
     {
       "id": "2612.00725",
       "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
@@ -13,26 +27,12 @@
       "link": "https://arxiv.org/abs/2612.00725",
       "upvotes": 231,
       "hn_points": 0,
-      "citations": null,
+      "citations": 0,
       "source": "HF Daily",
       "pub": "2026-11-30",
       "is_survey": false,
       "is_china": false,
       "score": 693
-    },
-    {
-      "id": "2611.41659",
-      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-      "abstract": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents a",
-      "link": "https://arxiv.org/abs/2611.41659",
-      "upvotes": 229,
-      "hn_points": 0,
-      "citations": null,
-      "source": "HF Daily+arXiv",
-      "pub": "2026-11-29",
-      "is_survey": false,
-      "is_china": false,
-      "score": 687
     },
     {
       "id": "2612.04362",
@@ -41,13 +41,12 @@
       "link": "https://arxiv.org/abs/2612.04362",
       "upvotes": 215,
       "hn_points": 0,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily+alphaXiv",
       "pub": "2026-12-01",
-      "_china_affil": true,
       "is_survey": false,
-      "is_china": true,
-      "score": 680
+      "is_china": false,
+      "score": 645
     },
     {
       "id": "2612.02442",
@@ -56,12 +55,12 @@
       "link": "https://arxiv.org/abs/2612.02442",
       "upvotes": 176,
       "hn_points": 0,
-      "citations": 1,
+      "citations": null,
       "source": "HF Daily+alphaXiv",
       "pub": "2026-11-30",
       "is_survey": false,
       "is_china": true,
-      "score": 563.5
+      "score": 563
     },
     {
       "title": "Language Models Can Rewrite Their Own Weights",
@@ -83,8 +82,8 @@
       "hn_points": 399,
       "id": "2605.29713",
       "upvotes": 0,
-      "citations": 0,
-      "abstract": "This book provides a compact, derivation-oriented introduction to the mathematical foundations of modern generative artificial intelligence, and develops a coherent route through the ideas connecting major families of generative models.",
+      "citations": null,
+      "abstract": "",
       "source": "HN",
       "pub": "2026-11-03",
       "is_survey": false,
@@ -120,21 +119,6 @@
       "score": 369
     },
     {
-      "id": "2611.38800",
-      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
-      "abstract": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game. We propose an Efficient Elimination Evaluation (EEE) mechanism to facilitate game generation evaluation across Easy, Medium, and Hard tasks, plus a 15-task challenge comparing five harnesses and four-round feedback strategies. In the main study, certified annotators contributed 11,794 qualified evaluations over 979 playable versions across eight models and five harnesses. GPT-6 Astra achieves the highest RA in all three OpenCode tiers and outperforms Opus 5.5 on Easy and Medium despite lower Auto checklist scores. M",
-      "link": "https://arxiv.org/abs/2611.38800",
-      "upvotes": 110,
-      "hn_points": 0,
-      "citations": 0,
-      "source": "HF Daily",
-      "pub": "2026-11-27",
-      "_china_affil": true,
-      "is_survey": false,
-      "is_china": true,
-      "score": 365
-    },
-    {
       "id": "2611.35081",
       "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
       "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on approximately 35K hours of real-world driving data, EponaX achieves 91.9 PDMS on NAVSIM v1 before GRPO and 92",
@@ -153,14 +137,28 @@
       "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
       "abstract": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP ef",
       "link": "https://arxiv.org/abs/2612.03907",
-      "upvotes": 111,
+      "upvotes": 112,
       "hn_points": 0,
       "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-01",
       "is_survey": false,
       "is_china": false,
-      "score": 333
+      "score": 336
+    },
+    {
+      "id": "2611.38800",
+      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+      "abstract": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game. We propose an Efficient Elimination Evaluation (EEE) mechanism to facilitate game generation evaluation across Easy, Medium, and Hard tasks, plus a 15-task challenge comparing five harnesses and four-round feedback strategies. In the main study, certified annotators contributed 11,794 qualified evaluations over 979 playable versions across eight models and five harnesses. GPT-6 Astra achieves the highest RA in all three OpenCode tiers and outperforms Opus 5.5 on Easy and Medium despite lower Auto checklist scores. M",
+      "link": "https://arxiv.org/abs/2611.38800",
+      "upvotes": 110,
+      "hn_points": 0,
+      "citations": null,
+      "source": "HF Daily",
+      "pub": "2026-11-27",
+      "is_survey": false,
+      "is_china": false,
+      "score": 330
     },
     {
       "id": "2612.03216",
@@ -224,13 +222,13 @@
       "hn_points": 268,
       "id": "2611.34924",
       "upvotes": 0,
-      "citations": 3,
+      "citations": null,
       "abstract": "",
       "source": "HN",
       "pub": "2026-11-26",
       "is_survey": false,
       "is_china": false,
-      "score": 269.5
+      "score": 268
     },
     {
       "id": "2611.36464",
@@ -280,27 +278,27 @@
       "hn_points": 249,
       "id": "2609.37693",
       "upvotes": 0,
-      "citations": 3,
-      "abstract": "The method gives the first FP6 schemes, an FP8 scheme with fewer GEMMs than any previous one, and an FP4 scheme that the bounds show needs the fewest GEMMs of any scheme in the family whose moduli lie in a stated range.",
+      "citations": null,
+      "abstract": "",
       "source": "HN",
       "pub": "2026-11-29",
       "is_survey": false,
       "is_china": false,
-      "score": 250.5
+      "score": 249
     },
     {
       "id": "2612.05086",
       "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
       "abstract": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we sy",
       "link": "https://arxiv.org/abs/2612.05086",
-      "upvotes": 80,
+      "upvotes": 81,
       "hn_points": 0,
-      "citations": null,
+      "citations": 0,
       "source": "HF Daily+arXiv",
       "pub": "2026-12-02",
       "is_survey": false,
       "is_china": false,
-      "score": 240
+      "score": 243
     },
     {
       "id": "2611.24578",
@@ -331,21 +329,6 @@
       "score": 231
     },
     {
-      "id": "2612.03900",
-      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-      "abstract": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B ",
-      "link": "https://arxiv.org/abs/2612.03900",
-      "upvotes": 64,
-      "hn_points": 0,
-      "citations": 0,
-      "source": "HF Daily",
-      "pub": "2026-12-01",
-      "_china_affil": true,
-      "is_survey": false,
-      "is_china": true,
-      "score": 227
-    },
-    {
       "id": "2612.04349",
       "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
       "abstract": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improves the performance. This finding motivates Quartet4D, a framework that constructs and learns to use question-aligned relative trajectories for 4D QA. Its grounding module identifies the target and required perspective for trajectory construction, while Trajectory-QA MLLM uses the resulting motion evidence to answer questions. Experiments on DSI-Bench and VLM4D demonstrate consistent improvements over geometry-enhanced models. These gains show that expressing motion directly from the question's perspective helps MLLMs learn to digest 3D trajectory evidence more effectively for 4D QA.",
@@ -366,7 +349,7 @@
       "link": "https://arxiv.org/abs/2612.02431",
       "upvotes": 70,
       "hn_points": 0,
-      "citations": null,
+      "citations": 0,
       "source": "HF Daily",
       "pub": "2026-11-30",
       "is_survey": false,
@@ -402,6 +385,34 @@
       "score": 198
     },
     {
+      "id": "2612.03900",
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "abstract": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B ",
+      "link": "https://arxiv.org/abs/2612.03900",
+      "upvotes": 64,
+      "hn_points": 0,
+      "citations": null,
+      "source": "HF Daily",
+      "pub": "2026-12-01",
+      "is_survey": false,
+      "is_china": false,
+      "score": 192
+    },
+    {
+      "id": "2612.06322",
+      "title": "Agentic Geometric Perception",
+      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 1",
+      "link": "https://arxiv.org/abs/2612.06322",
+      "upvotes": 63,
+      "hn_points": 0,
+      "citations": null,
+      "source": "HF Daily+alphaXiv+arXiv",
+      "pub": "2026-12-02",
+      "is_survey": false,
+      "is_china": false,
+      "score": 189
+    },
+    {
       "id": "2611.36088",
       "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
       "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.",
@@ -430,27 +441,13 @@
       "score": 186
     },
     {
-      "id": "2612.06322",
-      "title": "Agentic Geometric Perception",
-      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 1",
-      "link": "https://arxiv.org/abs/2612.06322",
-      "upvotes": 61,
-      "hn_points": 0,
-      "citations": null,
-      "source": "HF Daily+alphaXiv+arXiv",
-      "pub": "2026-12-02",
-      "is_survey": false,
-      "is_china": false,
-      "score": 183
-    },
-    {
       "title": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
       "link": "https://arxiv.org/abs/2610.14162",
       "hn_points": 181,
       "id": "2610.14162",
       "upvotes": 0,
-      "citations": null,
-      "abstract": "",
+      "citations": 0,
+      "abstract": "Next-Concept Modeling is introduced, a two-stage, coarse-to-fine framework: a multiscale residual VQ-VAE encodes text into a hierarchy of discrete codes, and a transformer generates one level at a time, predicting all codes within a level in parallel.",
       "source": "HN",
       "pub": "2026-11-09",
       "is_survey": false,
@@ -617,7 +614,7 @@
       "hn_points": 140,
       "id": "2510.18203",
       "upvotes": 0,
-      "citations": 0,
+      "citations": null,
       "abstract": "",
       "source": "HN",
       "pub": "2026-11-18",
