@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sources": {
     "OpenAI News": {
       "section": "ai",
       "method": "rss",
-      "count": 16,
+      "count": 17,
       "ok": true,
-      "latest_pub": "2026-12-04"
+      "latest_pub": "2026-12-05"
     },
     "Anthropic Blog": {
       "section": "ai",
       "method": "scrape",
-      "count": 1,
+      "count": 2,
       "ok": true,
-      "latest_pub": "2026-12-02"
+      "latest_pub": "2026-12-05"
     },
     "Microsoft AI Blog": {
       "section": "ai",
@@ -46,7 +46,7 @@
     "TechCrunch AI": {
       "section": "ai",
       "method": "rss",
-      "count": 12,
+      "count": 9,
       "ok": true,
       "latest_pub": "2026-12-05"
     },
@@ -67,23 +67,20 @@
     "arXiv cs.CL": {
       "section": "ai",
       "method": "rss",
-      "count": 184,
-      "ok": true,
-      "latest_pub": "2026-12-04"
+      "count": 0,
+      "ok": true
     },
     "arXiv cs.AI": {
       "section": "ai",
       "method": "rss",
-      "count": 419,
-      "ok": true,
-      "latest_pub": "2026-12-04"
+      "count": 0,
+      "ok": true
     },
     "arXiv cs.LG": {
       "section": "ai",
       "method": "rss",
-      "count": 368,
-      "ok": true,
-      "latest_pub": "2026-12-04"
+      "count": 0,
+      "ok": true
     },
     "Interconnects": {
       "section": "ai",
@@ -95,7 +92,7 @@
     "Latent Space": {
       "section": "ai",
       "method": "rss",
-      "count": 20,
+      "count": 19,
       "ok": true,
       "latest_pub": "2026-12-05"
     },
@@ -104,14 +101,14 @@
       "method": "rss",
       "count": 19,
       "ok": true,
-      "latest_pub": "2026-12-04"
+      "latest_pub": "2026-12-05"
     },
     "Hacker News AI": {
       "section": "ai",
       "method": "api",
       "count": 20,
       "ok": true,
-      "latest_pub": "2026-12-04"
+      "latest_pub": "2026-12-05"
     },
     "Mistral AI": {
       "section": "ai",
@@ -144,9 +141,9 @@
     "Together AI": {
       "section": "ai",
       "method": "rss",
-      "count": 0,
+      "count": 1,
       "ok": true,
-      "latest_pub": "2026-11-26"
+      "latest_pub": "2026-12-05"
     },
     "Sakana AI": {
       "section": "ai",
@@ -165,9 +162,9 @@
     "Endpoints News": {
       "section": "vaccine",
       "method": "rss",
-      "count": 7,
+      "count": 6,
       "ok": true,
-      "latest_pub": "2026-12-04"
+      "latest_pub": "2026-12-05"
     },
     "Fierce Pharma": {
       "section": "vaccine",
@@ -178,7 +175,7 @@
     "STAT News": {
       "section": "vaccine",
       "method": "rss",
-      "count": 16,
+      "count": 9,
       "ok": true,
       "latest_pub": "2026-12-04"
     },
@@ -200,12 +197,12 @@
       "method": "rss",
       "count": 75,
       "ok": true,
-      "latest_pub": "2026-12-04"
+      "latest_pub": "2026-12-05"
     },
     "NEJM": {
       "section": "vaccine",
       "method": "rss",
-      "count": 16,
+      "count": 12,
       "ok": true,
       "latest_pub": "2026-12-02"
     },
@@ -365,7 +362,7 @@
     "BioPharma Dive": {
       "section": "vaccine",
       "method": "rss",
-      "count": 9,
+      "count": 6,
       "ok": true,
       "latest_pub": "2026-12-04"
     },
@@ -378,7 +375,7 @@
     "Derek Lowe In the Pipeline": {
       "section": "vaccine",
       "method": "rss",
-      "count": 13,
+      "count": 12,
       "ok": true,
       "latest_pub": "2026-12-02"
     },
@@ -436,7 +433,7 @@
       "method": "api",
       "count": 25,
       "ok": true,
-      "latest_pub": "2026-12-03"
+      "latest_pub": "2026-12-05"
     },
     "Metabolic Engineering": {
       "section": "synbio",
@@ -454,9 +451,9 @@
     "bioRxiv SynBio": {
       "section": "synbio",
       "method": "rss",
-      "count": 9,
+      "count": 10,
       "ok": true,
-      "latest_pub": "2026-12-04"
+      "latest_pub": "2026-12-05"
     },
     "Nature Chemical Biology": {
       "section": "synbio",
@@ -531,7 +528,7 @@
     "Finextra": {
       "section": "payment",
       "method": "rss",
-      "count": 28,
+      "count": 21,
       "ok": true,
       "latest_pub": "2027-02-17"
     },
@@ -551,7 +548,7 @@
     "Cointelegraph Payments": {
       "section": "payment",
       "method": "rss",
-      "count": 1,
+      "count": 0,
       "ok": true,
       "latest_pub": "2026-12-03"
     },
@@ -595,7 +592,11 @@
     "fail": [
       "Thunes"
     ],
-    "sudden_drop": [],
+    "sudden_drop": [
+      "arXiv cs.AI",
+      "arXiv cs.CL",
+      "arXiv cs.LG"
+    ],
     "persistent_zero": [
       "Andrej Karpathy",
       "Chainalysis Blog",
