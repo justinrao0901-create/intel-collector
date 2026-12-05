@@ -165,7 +165,7 @@
     "Endpoints News": {
       "section": "vaccine",
       "method": "rss",
-      "count": 9,
+      "count": 8,
       "ok": true,
       "latest_pub": "2026-12-04"
     },
@@ -178,7 +178,7 @@
     "STAT News": {
       "section": "vaccine",
       "method": "rss",
-      "count": 20,
+      "count": 19,
       "ok": true,
       "latest_pub": "2026-12-04"
     },
@@ -413,8 +413,9 @@
     "疫苗网": {
       "section": "vaccine",
       "method": "rss",
-      "count": 0,
-      "ok": false
+      "count": 20,
+      "ok": true,
+      "latest_pub": "2026-12-04"
     },
     "Nature Synthetic Biology": {
       "section": "synbio",
@@ -523,14 +524,14 @@
     "PaymentsDive": {
       "section": "payment",
       "method": "rss",
-      "count": 2,
+      "count": 1,
       "ok": true,
       "latest_pub": "2026-12-04"
     },
     "Finextra": {
       "section": "payment",
       "method": "rss",
-      "count": 30,
+      "count": 28,
       "ok": true,
       "latest_pub": "2027-02-17"
     },
@@ -592,8 +593,7 @@
   },
   "alarms": {
     "fail": [
-      "Thunes",
-      "疫苗网"
+      "Thunes"
     ],
     "sudden_drop": [],
     "persistent_zero": [
