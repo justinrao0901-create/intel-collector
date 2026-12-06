@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sources": {
     "OpenAI News": {
       "section": "ai",
@@ -11,7 +11,7 @@
     "Anthropic Blog": {
       "section": "ai",
       "method": "scrape",
-      "count": 2,
+      "count": 3,
       "ok": true,
       "latest_pub": "2026-12-05"
     },
@@ -46,9 +46,9 @@
     "TechCrunch AI": {
       "section": "ai",
       "method": "rss",
-      "count": 8,
+      "count": 7,
       "ok": true,
-      "latest_pub": "2026-12-05"
+      "latest_pub": "2026-12-06"
     },
     "Sequoia Capital": {
       "section": "ai",
@@ -92,23 +92,23 @@
     "Latent Space": {
       "section": "ai",
       "method": "rss",
-      "count": 19,
+      "count": 20,
       "ok": true,
-      "latest_pub": "2026-12-05"
+      "latest_pub": "2026-12-06"
     },
     "Simon Willison": {
       "section": "ai",
       "method": "rss",
       "count": 21,
       "ok": true,
-      "latest_pub": "2026-12-05"
+      "latest_pub": "2026-12-06"
     },
     "Hacker News AI": {
       "section": "ai",
       "method": "api",
       "count": 20,
       "ok": true,
-      "latest_pub": "2026-12-05"
+      "latest_pub": "2026-12-06"
     },
     "Mistral AI": {
       "section": "ai",
@@ -162,22 +162,22 @@
     "Endpoints News": {
       "section": "vaccine",
       "method": "rss",
-      "count": 2,
+      "count": 0,
       "ok": true,
       "latest_pub": "2026-12-05"
     },
     "Fierce Pharma": {
       "section": "vaccine",
       "method": "rss",
-      "count": 0,
-      "ok": false
+      "count": 25,
+      "ok": true
     },
     "STAT News": {
       "section": "vaccine",
       "method": "rss",
-      "count": 4,
+      "count": 2,
       "ok": true,
-      "latest_pub": "2026-12-04"
+      "latest_pub": "2026-12-06"
     },
     "WHO News": {
       "section": "vaccine",
@@ -202,9 +202,9 @@
     "NEJM": {
       "section": "vaccine",
       "method": "rss",
-      "count": 12,
+      "count": 16,
       "ok": true,
-      "latest_pub": "2026-12-02"
+      "latest_pub": "2026-12-05"
     },
     "The Lancet": {
       "section": "vaccine",
@@ -293,7 +293,7 @@
     "medRxiv Infectious": {
       "section": "vaccine",
       "method": "rss",
-      "count": 18,
+      "count": 19,
       "ok": true,
       "latest_pub": "2026-12-05"
     },
@@ -362,7 +362,7 @@
     "BioPharma Dive": {
       "section": "vaccine",
       "method": "rss",
-      "count": 6,
+      "count": 3,
       "ok": true,
       "latest_pub": "2026-12-04"
     },
@@ -417,9 +417,9 @@
     "Nature Synthetic Biology": {
       "section": "synbio",
       "method": "rss",
-      "count": 9,
+      "count": 10,
       "ok": true,
-      "latest_pub": "2026-12-04"
+      "latest_pub": "2026-12-06"
     },
     "Nature Machine Intel": {
       "section": "synbio",
@@ -507,14 +507,14 @@
     "PYMNTS.com": {
       "section": "payment",
       "method": "rss",
-      "count": 10,
+      "count": 2,
       "ok": true,
-      "latest_pub": "2026-12-05"
+      "latest_pub": "2026-12-06"
     },
     "PYMNTS Cross-Border": {
       "section": "payment",
       "method": "rss",
-      "count": 1,
+      "count": 0,
       "ok": true,
       "latest_pub": "2026-12-04"
     },
@@ -528,13 +528,14 @@
     "Finextra": {
       "section": "payment",
       "method": "rss",
-      "count": 0,
-      "ok": false
+      "count": 6,
+      "ok": true,
+      "latest_pub": "2027-02-17"
     },
     "Payments Cards & Mobile": {
       "section": "payment",
       "method": "rss",
-      "count": 3,
+      "count": 0,
       "ok": true,
       "latest_pub": "2026-12-03"
     },
@@ -554,7 +555,7 @@
     "Ledger Insights": {
       "section": "payment",
       "method": "rss",
-      "count": 1,
+      "count": 0,
       "ok": true,
       "latest_pub": "2026-12-03"
     },
@@ -589,15 +590,9 @@
   },
   "alarms": {
     "fail": [
-      "Fierce Pharma",
-      "Finextra",
       "Thunes"
     ],
-    "sudden_drop": [
-      "arXiv cs.AI",
-      "arXiv cs.CL",
-      "arXiv cs.LG"
-    ],
+    "sudden_drop": [],
     "persistent_zero": [
       "Andrej Karpathy",
       "Chainalysis Blog",
@@ -605,7 +600,10 @@
       "Lancet Infect Dis",
       "Lilian Weng",
       "NEJM AI",
-      "WHO News"
+      "WHO News",
+      "arXiv cs.AI",
+      "arXiv cs.CL",
+      "arXiv cs.LG"
     ]
   }
 }
