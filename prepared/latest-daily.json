@@ -80,7 +80,7 @@
           "word_count": 75
         },
         {
-          "id": 147,
+          "id": 148,
           "source": "Together AI",
           "section": "ai",
           "tier": "T2",
@@ -95,7 +95,37 @@
           "word_count": 153
         },
         {
+          "id": 100,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "content": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+          "pub_date": "2026-12-05T23:57:34+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 767
+        },
+        {
           "id": 101,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "datasette-llm 0.2a0",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "content": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+          "pub_date": "2026-12-05T23:12:52+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 603
+        },
+        {
+          "id": 102,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -110,7 +140,7 @@
           "word_count": 791
         },
         {
-          "id": 87,
+          "id": 86,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -125,22 +155,7 @@
           "word_count": 199
         },
         {
-          "id": 108,
-          "source": "Simon Willison",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Quoting Matthew Prince",
-          "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-          "content": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. &mdash; Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
-          "pub_date": "2026-12-03T05:06:41+00:00",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 576
-        },
-        {
-          "id": 88,
+          "id": 87,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -155,7 +170,7 @@
           "word_count": 255
         },
         {
-          "id": 79,
+          "id": 78,
           "source": "Interconnects",
           "section": "ai",
           "tier": "T2",
@@ -168,21 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 83
-        },
-        {
-          "id": 50,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-          "link": "https://arxiv.org/abs/2612.04936",
-          "content": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasonin",
-          "pub_date": "2026-12-02T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 157,
-      "total_valid": 64,
+      "total_raw": 158,
+      "total_valid": 66,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 462,
+          "id": 463,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1199
         },
         {
-          "id": 466,
+          "id": 467,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1199
         },
         {
-          "id": 477,
+          "id": 478,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 991
         },
         {
-          "id": 487,
+          "id": 488,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 410
         },
         {
-          "id": 568,
+          "id": 569,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 402
         },
         {
-          "id": 490,
+          "id": 491,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 393
         },
         {
-          "id": 165,
+          "id": 166,
           "source": "STAT News",
           "section": "vaccine",
           "tier": "T2",
@@ -302,7 +302,7 @@
           "word_count": 131
         },
         {
-          "id": 166,
+          "id": 167,
           "source": "STAT News",
           "section": "vaccine",
           "tier": "T2",
@@ -317,7 +317,7 @@
           "word_count": 121
         },
         {
-          "id": 169,
+          "id": 170,
           "source": "STAT News",
           "section": "vaccine",
           "tier": "T2",
@@ -332,7 +332,7 @@
           "word_count": 126
         },
         {
-          "id": 640,
+          "id": 641,
           "source": "BioPharma Dive",
           "section": "vaccine",
           "tier": "T2",
@@ -347,7 +347,7 @@
           "word_count": 235
         },
         {
-          "id": 603,
+          "id": 604,
           "source": "Nature Reviews Immunology",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 486
         },
         {
-          "id": 263,
+          "id": 264,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 729
         },
         {
-          "id": 269,
+          "id": 270,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 636
         },
         {
-          "id": 267,
+          "id": 268,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 567
         },
         {
-          "id": 687,
+          "id": 688,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -434,7 +434,7 @@
     "synbio": {
       "candidates": [
         {
-          "id": 773,
+          "id": 774,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 54
         },
         {
-          "id": 774,
+          "id": 775,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 54
         },
         {
-          "id": 836,
+          "id": 837,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 234
         },
         {
-          "id": 795,
+          "id": 796,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 224
         },
         {
-          "id": 800,
+          "id": 801,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 173
         },
         {
-          "id": 787,
+          "id": 788,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 54
         },
         {
-          "id": 880,
+          "id": 881,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 881,
+          "id": 882,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 876,
+          "id": 877,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 1198
         },
         {
-          "id": 852,
+          "id": 853,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 1200
         },
         {
-          "id": 856,
+          "id": 857,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 1200
         },
         {
-          "id": 861,
+          "id": 862,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -626,7 +626,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 689,
+          "id": 690,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 392
         },
         {
-          "id": 173,
+          "id": 174,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 208
         },
         {
-          "id": 773,
+          "id": 774,
           "source": "ACS Synthetic Biology",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 54
         },
         {
-          "id": 967,
+          "id": 968,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 182
         },
         {
-          "id": 969,
+          "id": 970,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 180
         },
         {
-          "id": 965,
+          "id": 966,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 175
         },
         {
-          "id": 492,
+          "id": 493,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +731,7 @@
           "word_count": 213
         },
         {
-          "id": 501,
+          "id": 502,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +746,7 @@
           "word_count": 192
         },
         {
-          "id": 491,
+          "id": 492,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -761,7 +761,7 @@
           "word_count": 112
         },
         {
-          "id": 387,
+          "id": 388,
           "source": "Nature Medicine",
           "section": "cross",
           "tier": "T1",
@@ -781,14 +781,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 41,
-      "total_valid": 37,
+      "total_raw": 40,
+      "total_valid": 36,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 746,
+          "id": 747,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 747,
+          "id": 748,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 748,
+          "id": 749,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 971,
+          "id": 972,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +860,7 @@
           "word_count": 468
         },
         {
-          "id": 977,
+          "id": 978,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +875,7 @@
           "word_count": 554
         },
         {
-          "id": 978,
+          "id": 979,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +890,7 @@
           "word_count": 486
         },
         {
-          "id": 979,
+          "id": 980,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +905,7 @@
           "word_count": 430
         },
         {
-          "id": 980,
+          "id": 981,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +920,7 @@
           "word_count": 484
         },
         {
-          "id": 983,
+          "id": 984,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +935,7 @@
           "word_count": 229
         },
         {
-          "id": 984,
+          "id": 985,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +950,7 @@
           "word_count": 188
         },
         {
-          "id": 993,
+          "id": 994,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +965,7 @@
           "word_count": 358
         },
         {
-          "id": 987,
+          "id": 988,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +980,7 @@
           "word_count": 127
         },
         {
-          "id": 991,
+          "id": 992,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +995,7 @@
           "word_count": 188
         },
         {
-          "id": 988,
+          "id": 989,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1015,15 +1015,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 56,
+      "total_raw": 55,
       "total_valid": 11,
       "total_candidates": 11
     }
   },
   "meta": {
     "total_raw": 1026,
-    "dup": 411,
-    "nocontent": 116,
+    "dup": 410,
+    "nocontent": 115,
     "noise": 3
   }
 }
