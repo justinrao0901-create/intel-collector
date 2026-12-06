@@ -169,8 +169,8 @@
     "Fierce Pharma": {
       "section": "vaccine",
       "method": "rss",
-      "count": 25,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     "STAT News": {
       "section": "vaccine",
@@ -528,9 +528,8 @@
     "Finextra": {
       "section": "payment",
       "method": "rss",
-      "count": 8,
-      "ok": true,
-      "latest_pub": "2027-02-17"
+      "count": 0,
+      "ok": false
     },
     "Payments Cards & Mobile": {
       "section": "payment",
@@ -590,6 +589,8 @@
   },
   "alarms": {
     "fail": [
+      "Fierce Pharma",
+      "Finextra",
       "Thunes"
     ],
     "sudden_drop": [
