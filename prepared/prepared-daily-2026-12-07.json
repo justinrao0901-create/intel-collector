@@ -65,6 +65,36 @@
           "word_count": 255
         },
         {
+          "id": 50,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+          "link": "https://arxiv.org/abs/2612.07271",
+          "content": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three crite",
+          "pub_date": "2026-12-03T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 51,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+          "link": "https://arxiv.org/abs/2612.07395",
+          "content": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilizat",
+          "pub_date": "2026-12-03T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
           "id": 109,
           "source": "Simon Willison",
           "section": "ai",
@@ -80,7 +110,7 @@
           "word_count": 576
         },
         {
-          "id": 49,
+          "id": 59,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -88,36 +118,6 @@
           "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
           "link": "https://arxiv.org/abs/2612.04936",
           "content": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasonin",
-          "pub_date": "2026-12-02T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 53,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Diffusion-Based View Synthesis Revisited",
-          "link": "https://arxiv.org/abs/2612.06207",
-          "content": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control fidelity across existing conditioning paradigms and introduce an architecture that accurately routes conditioning signals to their target frames. This design lets a single model handle both sparse-view and continuous-trajectory NVS, closing a longstanding divide between the two. Combining this architecture with carefully designed training and data recipes, our model, ViewNeXt, achieves the best perceptual quality across a wide range of benchmarks and more accurate camera control than geometry-conditioned methods. Remarkably, the entire training curriculum takes only 650 GPU hours, further sub",
-          "pub_date": "2026-12-02T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 54,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-          "link": "https://arxiv.org/abs/2612.04874",
-          "content": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool of learnable tasks and replaces tasks as the model improves. Using four workstation GPUs (48 GB RTX 6000 Ada), our resulting model (TMin-4B) improves upon Qwen3.5-4B to match the released TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at an order of magnitude lower compute cost per run. The same recipe generalizes out of domain to math (AIME) and software engineering (SWE-bench Verified) and scales to 27B models, where TMin-27B matches TMax-27B using one eighth of the GPUs. We show that our recipe can be used to train a low-cost model organism of reward hacking, and we use this model organi",
           "pub_date": "2026-12-02T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -242,6 +242,21 @@
           "word_count": 661
         },
         {
+          "id": 664,
+          "source": "Nature Communications",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "A highly divergent cryptic SARS-CoV-2 lineage exhibits strong receptor binding and altered antigenicity",
+          "link": "https://www.nature.com/articles/s41467-026-79917-4",
+          "content": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79917-4 In this study, the authors report a cryptic SARS-CoV-2 lineage recovered from wastewater whose receptor-binding domain binds human ACE2 more tightly than all tested variants and escapes antibodies, yet sits on an isolated evolutionary peak.",
+          "pub_date": "2026-12-07",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 330
+        },
+        {
           "id": 527,
           "source": "Vaccine (journal)",
           "section": "vaccine",
@@ -302,30 +317,45 @@
           "word_count": 123
         },
         {
-          "id": 712,
+          "id": 713,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "疫苗常见问题",
-          "link": "https://www.vaccine.vip/vaccines-faqvital-answers-for-americas-health/",
-          "content": "VACCINES FAQ:VITAL ANSWERS FOR AMERICA’S HEALTH 疫苗",
-          "pub_date": "Sun, 06 Dec 2026 05:17:04 +0000",
+          "title": "HPV 疫苗接种起始年龄：9 至 10 岁 vs 11 至 12 岁整群随机临床试验",
+          "link": "https://www.vaccine.vip/hpv-vaccine-initiation-at-9-to-10-vs-11-to-12-years-of-age/",
+          "content": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Year",
+          "pub_date": "Mon, 07 Dec 2026 03:12:56 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 725,
+          "id": 714,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "将 HPV 疫苗的接种年龄提前至 9 至 10 岁",
-          "link": "https://www.vaccine.vip/moving-the-introduction-of-hpv-vaccine-to-ages-9-to-10-years/",
-          "content": "&#160; Moving the Introduction of HPV Vaccine to A",
-          "pub_date": "Sun, 06 Dec 2026 02:02:33 +0000",
+          "title": "葛兰素史克启动 III 期临床试验，以确定欣格瑞（重组带状疱疹疫苗）是否能降低心脏病发作和中风的风险。",
+          "link": "https://www.vaccine.vip/gsk-starts-phase-iii-trial-to-determine-if-shingrix-recombinant-zoster-vaccine-reduces-risk-of-heart-attack-and-stroke/",
+          "content": "GSK starts phase III trial to determine if Shingri",
+          "pub_date": "Mon, 07 Dec 2026 03:04:03 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 50
+        },
+        {
+          "id": 715,
+          "source": "疫苗网",
+          "section": "vaccine",
+          "tier": "T2",
+          "priority": 5,
+          "title": "美国医学会疫苗完整性项目开始审查2027-28年度呼吸道疫苗",
+          "link": "https://www.vaccine.vip/vaccine-integrity-project-ama-begin-review-of-2027-28-annual-respiratory-vaccines/",
+          "content": "Vaccine Integrity Project, AMA begin review of 202",
+          "pub_date": "Mon, 07 Dec 2026 02:54:11 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -337,29 +367,14 @@
           "section": "vaccine",
           "tier": "T1",
           "priority": 2,
-          "title": "Cooperative organocatalysis in polymer science",
-          "link": "https://www.nature.com/articles/s41467-026-80351-9",
-          "content": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80351-9 Cooperative organocatalysis uses two or more catalytic sites synergistically to achieve enhanced catalytic efficiency and selectivity. Here, the authors review its use in polymer synthesis, such as in hydrogen-bonding systems and borane-based Lewis pairs, providing an overview of their development, design principles and future directions.",
-          "pub_date": "2026-12-06",
+          "title": "A surfactant cocktail overcomes air–water interface artifacts in single-particle cryoEM",
+          "link": "https://www.nature.com/articles/s41467-026-79772-3",
+          "content": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79772-3 Here the authors report SurfACT, a surfactant cocktail that improves cryoEM sample preparation by reducing protein interactions with the air–water interface, enabling more reliable structure determination across diverse and challenging biological samples.",
+          "pub_date": "2026-12-07",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 430
-        },
-        {
-          "id": 668,
-          "source": "Nature Communications",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Crystallographic observation of Fe–NO bond photoactivation in a nonheme iron nitrosyl complex",
-          "link": "https://www.nature.com/articles/s41467-026-80128-0",
-          "content": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80128-0 The interplay between nitric oxide and iron centers in metalloenzymes is central to many biological functions. Here, the authors present structural evidence for the stepwise elongation of the Fe−NO bond in a crystalline nonheme iron nitrosyl complex, captured through photocrystallography under visible light.",
-          "pub_date": "2026-12-06",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 399
+          "word_count": 345
         },
         {
           "id": 663,
@@ -367,14 +382,14 @@
           "section": "vaccine",
           "tier": "T1",
           "priority": 2,
-          "title": "A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes",
-          "link": "https://www.nature.com/articles/s41467-026-79781-2",
-          "content": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79781-2 Artificial molecular pumps can bias molecular motion but their application to mechanical stereochemistry remains underdeveloped. Here the authors integrate stereochemical control with a stepwise transamidation-driven molecular pump to generate and diversify mechanically planar chiral rotaxanes.",
-          "pub_date": "2026-12-06",
+          "title": "Oxygen passivated grain boundaries enable moisture stable sodium doped PbTe with high thermoelectric performance",
+          "link": "https://www.nature.com/articles/s41467-026-80103-9",
+          "content": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80103-9 The authors show that oxygen passivation of grain boundaries improves thermoelectric performance and moisture stability in sodium doped PbTe, achieving a peak ZT of 2.4 at 773 K and retaining its performance after 100 hours in boiling water.",
+          "pub_date": "2026-12-07",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 385
+          "word_count": 331
         },
         {
           "id": 260,
@@ -405,21 +420,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 567
-        },
-        {
-          "id": 255,
-          "source": "The Lancet",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "[Perspectives] A call for activism and health justice",
-          "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02417-7/fulltext?rss=yes",
-          "content": "In May, 2026, The Lancet announced the formation of a Commission on activism and health. Describing the need for this work, Rochelle A Burgess and colleagues noted: “Given the irrefutable influences of power and political and commercial interests in all areas of health, activism should be seen by medical and public health communities as indispensable to their mission to improve health. And yet, activism remains a dirty word.” The authors distinguished activism from advocacy. Advocacy calls for improvement; activism requires determination to act.",
-          "pub_date": "2026-12-05",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 551
         }
       ],
       "quota": {
@@ -428,7 +428,7 @@
         "max": 7
       },
       "total_raw": 575,
-      "total_valid": 355,
+      "total_valid": 359,
       "total_candidates": 15
     },
     "synbio": {
@@ -698,45 +698,45 @@
     "china": {
       "candidates": [
         {
-          "id": 712,
+          "id": 713,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "疫苗常见问题",
-          "link": "https://www.vaccine.vip/vaccines-faqvital-answers-for-americas-health/",
-          "content": "VACCINES FAQ:VITAL ANSWERS FOR AMERICA’S HEALTH 疫苗",
-          "pub_date": "Sun, 06 Dec 2026 05:17:04 +0000",
+          "title": "HPV 疫苗接种起始年龄：9 至 10 岁 vs 11 至 12 岁整群随机临床试验",
+          "link": "https://www.vaccine.vip/hpv-vaccine-initiation-at-9-to-10-vs-11-to-12-years-of-age/",
+          "content": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Year",
+          "pub_date": "Mon, 07 Dec 2026 03:12:56 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 718,
+          "id": 714,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "了解一下你不需要接种麻疹疫苗加强针的惊人原因",
-          "link": "https://www.vaccine.vip/read-about-the-surprising-reason-that-you-dont-need-a-measles-vaccine-booster-dose/",
-          "content": "Read About the Surprising Reason That You Don’t Ne",
-          "pub_date": "Sun, 06 Dec 2026 03:04:44 +0000",
+          "title": "葛兰素史克启动 III 期临床试验，以确定欣格瑞（重组带状疱疹疫苗）是否能降低心脏病发作和中风的风险。",
+          "link": "https://www.vaccine.vip/gsk-starts-phase-iii-trial-to-determine-if-shingrix-recombinant-zoster-vaccine-reduces-risk-of-heart-attack-and-stroke/",
+          "content": "GSK starts phase III trial to determine if Shingri",
+          "pub_date": "Mon, 07 Dec 2026 03:04:03 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 719,
+          "id": 715,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "当我们失去对麻疹的天然免疫力时会发生什么？",
-          "link": "https://www.vaccine.vip/what-happens-when-we-lose-natural-immunity-to-measles/",
-          "content": "What Happens When We Lose Natural Immunity to Meas",
-          "pub_date": "Sun, 06 Dec 2026 03:02:32 +0000",
+          "title": "美国医学会疫苗完整性项目开始审查2027-28年度呼吸道疫苗",
+          "link": "https://www.vaccine.vip/vaccine-integrity-project-ama-begin-review-of-2027-28-annual-respiratory-vaccines/",
+          "content": "Vaccine Integrity Project, AMA begin review of 202",
+          "pub_date": "Mon, 07 Dec 2026 02:54:11 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -749,13 +749,13 @@
         "max": 8
       },
       "total_raw": 20,
-      "total_valid": 7,
+      "total_valid": 11,
       "total_candidates": 3
     },
     "payment": {
       "candidates": [
         {
-          "id": 937,
+          "id": 939,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -770,7 +770,37 @@
           "word_count": 461
         },
         {
+          "id": 50,
+          "source": "HuggingFace Daily Papers",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 5,
+          "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+          "link": "https://arxiv.org/abs/2612.07271",
+          "content": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three crite",
+          "pub_date": "2026-12-03T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
           "id": 938,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "New York Times Shuts Down APIs After Content Scraping Suits",
+          "link": "https://www.pymnts.com/api/2026/new-york-times-shuts-down-apis-after-content-scraping-suits/",
+          "content": "The New York Times is reportedly shutting down its application programming interfaces (APIs) to guard its content from unauthorized use. That’s according to a report Friday (Dec. 4) from Seeking Alpha, which cited a discussion thread shared on Hacker News. As the report noted, APIs serve as a conduit that pulls information from an article [&#8230;] The post New York Times Shuts Down APIs After Content Scraping Suits appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 07 Dec 2026 01:40:45 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 450
+        },
+        {
+          "id": 940,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -785,7 +815,7 @@
           "word_count": 468
         },
         {
-          "id": 939,
+          "id": 941,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -800,7 +830,7 @@
           "word_count": 462
         },
         {
-          "id": 940,
+          "id": 942,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +845,7 @@
           "word_count": 455
         },
         {
-          "id": 941,
+          "id": 943,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -828,21 +858,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 459
-        },
-        {
-          "id": 942,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
-          "content": "OpenAI reportedly wants its employees focusing on ways to increase short-term revenue instead of expanding its user base. That’s according to a report Friday (Dec. 4) by Bloomberg News, citing a company memo viewed by the news outlet which covers a plan to strengthen OpenAI’s finances before it goes public next year. In the memo, [&#8230;] The post OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO appeared first on PYMNTS.com .",
-          "pub_date": "Sun, 06 Dec 2026 22:18:27 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 441
         }
       ],
       "quota": {
@@ -850,15 +865,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 31,
-      "total_valid": 6,
-      "total_candidates": 6
+      "total_raw": 34,
+      "total_valid": 9,
+      "total_candidates": 7
     }
   },
   "meta": {
-    "total_raw": 967,
-    "dup": 405,
-    "nocontent": 117,
+    "total_raw": 969,
+    "dup": 400,
+    "nocontent": 118,
     "noise": 3
   }
 }
