@@ -272,9 +272,9 @@
     "Nature Vaccines": {
       "section": "vaccine",
       "method": "rss",
-      "count": 7,
+      "count": 9,
       "ok": true,
-      "latest_pub": "2026-12-03"
+      "latest_pub": "2026-12-07"
     },
     "Nature Immunology": {
       "section": "vaccine",
@@ -286,16 +286,15 @@
     "bioRxiv Immunology": {
       "section": "vaccine",
       "method": "rss",
-      "count": 30,
-      "ok": true,
-      "latest_pub": "2026-12-05"
+      "count": 0,
+      "ok": false
     },
     "medRxiv Infectious": {
       "section": "vaccine",
       "method": "rss",
-      "count": 17,
+      "count": 18,
       "ok": true,
-      "latest_pub": "2026-12-05"
+      "latest_pub": "2026-12-06"
     },
     "ClinicalTrials.gov": {
       "section": "vaccine",
@@ -507,9 +506,9 @@
     "PYMNTS.com": {
       "section": "payment",
       "method": "rss",
-      "count": 3,
+      "count": 5,
       "ok": true,
-      "latest_pub": "2026-12-06"
+      "latest_pub": "2026-12-07"
     },
     "PYMNTS Cross-Border": {
       "section": "payment",
@@ -590,7 +589,8 @@
   },
   "alarms": {
     "fail": [
-      "Thunes"
+      "Thunes",
+      "bioRxiv Immunology"
     ],
     "sudden_drop": [],
     "persistent_zero": [
