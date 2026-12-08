@@ -65,7 +65,7 @@
           "word_count": 94
         },
         {
-          "id": 999,
+          "id": 488,
           "source": "Together AI",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +80,22 @@
           "word_count": 152
         },
         {
-          "id": 927,
+          "id": 438,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "link": "https://simonwillison.net/2026/Dec/7/llm/",
+          "content": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube , ai , datasette , openai , gen",
+          "pub_date": "2026-12-07T23:57:32+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 414,
           "source": "Interconnects",
           "section": "ai",
           "tier": "T2",
@@ -95,7 +110,7 @@
           "word_count": 94
         },
         {
-          "id": 951,
+          "id": 439,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -110,22 +125,22 @@
           "word_count": 1200
         },
         {
-          "id": 952,
+          "id": 440,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
           "priority": 5,
-          "title": "LLM UI Smells & How to Avoid Them",
-          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-          "content": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
-          "pub_date": "2026-12-07T05:33:18+00:00",
+          "title": "datasette-llm 0.3a0",
+          "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+          "content": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette",
+          "pub_date": "2026-12-07T07:03:41+00:00",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1193
+          "word_count": 440
         },
         {
-          "id": 996,
+          "id": 485,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -140,45 +155,30 @@
           "word_count": 1200
         },
         {
-          "id": 46,
+          "id": 48,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Rethinking Text-First Pretraining for Audio Language Models",
-          "link": "https://arxiv.org/abs/2612.06721",
-          "content": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining. This text-first strategy reuses an already capable linguistic backbone, but it also commits part of the total training budget to a text-only objective before the model begins joint text--audio learning. Determining whether this sequential allocation is more effective than learning both modalities from the beginning requires a controlled comparison. We therefore compare text-first continued pretraining (CPT) with joint text--audio pretraining from scratch (SPT) under matched end-to-end training budgets. We conduct a controlled sweep over training budgets, text--audio mixture ratios, and model scales while holding the decoder-only architecture and data sources fixed across CPT and SPT. Across the evaluated settings, SPT generally achieves a better balance between text and audio performance than CPT. Because cumulative text--audio allocations are matched, the observed gap cannot be explained by the budget consumed by te",
-          "pub_date": "2026-12-03T19:00:00.000Z",
+          "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+          "link": "https://arxiv.org/abs/2612.10424",
+          "content": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant observations. Although video agents inspired by \"thinking with images\" introduce interactive visual tools, many still rely on coarse initial frame scans to localize candidate regions, which has challenged the resolution of the fundamental trade-off between temporal coverage and sampling density. To this end, we introduce ParaOmniAgent, a native omnimodal agent that synergizes active media exploration with parallel sub-agent delegation. ParaOmniAgent actively interrogates audio-visual streams, dynamically modulating sampling density and spatial resolution according to reasoning demands while retaining directly acquired raw media for cross-round reasoning. To alleviate the context memory bottleneck, we design a SubAgent tool that executes delegated subtasks in parallel within isolated contexts, guided by task-specific prompts from the main agent, and returns concise textual findings. To operationalize this framework, we couple mixed agentic supervised fine-tuning with Joint Main--Sub Gro",
+          "pub_date": "2026-12-06T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 50,
+          "id": 49,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
-          "link": "https://arxiv.org/abs/2612.07598",
-          "content": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose. Standard chess, however, rewards memorization of opening theory, making it unclear how well these models generalize beyond familiar openings. We study this question in Chess960, a variant that randomizes the starting position of the pieces behind the pawns, reducing the usefulness of memorized opening lines. This setting allows us to examine whether better in-distribution prediction translates into better zero-shot transfer and adaptation. Comparing the same Lichess players in both variants, we find that Maia-3 predicts Chess960 moves markedly worse, with perplexity 1.6 to 1.9 times as high. Larger versions of the model predict standard chess better but Chess960 worse. This reversal is concentrated in the first 10 plies (five moves by each player), which standard evaluations exclude. Despite poorer zero-shot transfer, larger models adapt better: the largest model, fine-tuned on 256 Chess960 training games, outperforms the smallest model, fine-tuned on 65,536 games. Improvements extend to new players and previously unseen starting positions, with little loss in stand",
-          "pub_date": "2026-12-03T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 52,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-          "link": "https://arxiv.org/abs/2612.06945",
-          "content": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. Across 3,509 conversations and 14 models, we first show that different models make different privacy-utility tradeoffs: when users state no privacy preference, some find fewer than half of the opportunities, while others irrelevantly disclose up to 21% of the facts they hold. Surprisingly, newer model releases do not meaningfully improve these tradeoffs, whereas larger models within the same generation do. Second, models are much more responsive to prompts steering them toward privacy than toward utility: the median model cuts 75% of its irrelevant disclosure when its user prefer",
-          "pub_date": "2026-12-03T19:00:00.000Z",
+          "title": "Nanolize Code with Agents",
+          "link": "https://arxiv.org/abs/2612.10354",
+          "content": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spannin",
+          "pub_date": "2026-12-06T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1009,
-      "total_valid": 688,
+      "total_raw": 498,
+      "total_valid": 398,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1272,
+          "id": 765,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 1273,
+          "id": 766,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 1281,
+          "id": 774,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,37 @@
           "word_count": 1200
         },
         {
-          "id": 1047,
+          "id": 988,
+          "source": "Nature Communications",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Molecular basis of enfumafungin inhibition and resistance in <i>Candida glabrata</i> β−1,3-Glucan synthase FKS1",
+          "link": "https://www.nature.com/articles/s41467-026-80190-8",
+          "content": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80190-8 Enfumafungin is a new antifungal scaffold targeting FKS1. Here, the authors trap multiple states of pathogenic C. glabrata FKS1, revealing the molecular basis of enfumafungin inhibition and resistance via a binding mode different from echinocandins.",
+          "pub_date": "2026-12-08",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 339
+        },
+        {
+          "id": 985,
+          "source": "Nature Communications",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "A mesoscale phase in water-in-salt electrolytes",
+          "link": "https://www.nature.com/articles/s41467-026-79811-z",
+          "content": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79811-z Authors show that highly concentrated aqueous electrolytes form mesoscale aggregates approaching 100 nm, providing insights into structural organization and ion transport in concentrated electrolytes.",
+          "pub_date": "2026-12-08",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 290
+        },
+        {
+          "id": 538,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +287,7 @@
           "word_count": 301
         },
         {
-          "id": 1046,
+          "id": 537,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +302,7 @@
           "word_count": 177
         },
         {
-          "id": 1031,
+          "id": 522,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +317,7 @@
           "word_count": 170
         },
         {
-          "id": 1294,
+          "id": 787,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +332,7 @@
           "word_count": 401
         },
         {
-          "id": 1296,
+          "id": 789,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +347,7 @@
           "word_count": 292
         },
         {
-          "id": 1378,
+          "id": 871,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +362,22 @@
           "word_count": 280
         },
         {
-          "id": 1023,
+          "id": 509,
+          "source": "STAT News",
+          "section": "vaccine",
+          "tier": "T2",
+          "priority": 4,
+          "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+          "link": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+          "content": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
+          "pub_date": "Tue, 08 Dec 2026 01:10:34 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 158
+        },
+        {
+          "id": 514,
           "source": "STAT News",
           "section": "vaccine",
           "tier": "T2",
@@ -347,7 +392,7 @@
           "word_count": 86
         },
         {
-          "id": 1410,
+          "id": 903,
           "source": "Nature Reviews Immunology",
           "section": "vaccine",
           "tier": "T1",
@@ -362,64 +407,19 @@
           "word_count": 247
         },
         {
-          "id": 1447,
-          "source": "Derek Lowe In the Pipeline",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "After the Lead Detonation in Iowa",
-          "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-          "content": "Now that we have some independent data on the lead azide detonation in Iowa, let’s have a look at the topic again. You may have seen that the Environmental Protection Agency had already stated that they had not seen elevated lead levels in either air or water samples after the blast, and agnecy has concluded that the blast was not a “lead deposition event”, since soil samples were negative as well. This is certainly good to see, but conditions with the federal regulatory agencies being what they are, I was also glad to see reports from the independent University of Iowa monitoring effort. Here’s the UI release on this, and it is line with those EPA results. The university had fourteen locations around the blast site and downwind from it to try to catch any residues from the debris plumes ejected by the blast (see the “Monitoring Locations” section of the report). The analyses performed on these samples included X-ray fluorescence analysis of soil samples, electron microscopy of dust samples that settled after the blast, surface wipes of Plexiglass squares deployed as dust samplers which were then analyzed by inductively coupled plasma mass spectroscopy (ICP-MS), and settled dust fr",
-          "pub_date": "2026-12-07T10:58:22Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 1547,
+          "id": 1033,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "美国医学会疫苗完整性项目开始审查2027-28年度呼吸道疫苗",
-          "link": "https://www.vaccine.vip/vaccine-integrity-project-ama-begin-review-of-2027-28-annual-respiratory-vaccines/",
-          "content": "Vaccine Integrity Project, AMA begin review of 202",
-          "pub_date": "Mon, 07 Dec 2026 02:54:11 +0000",
+          "title": "加强美国儿童免疫接种基础设施——2027政策优先事项",
+          "link": "https://www.vaccine.vip/strengthening-the-u-s-childhood-immunization-infrastructure-2027-policy-priorities/",
+          "content": "Strengthening the U.S. Childhood Immunization Infr",
+          "pub_date": "Tue, 08 Dec 2026 03:45:20 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
-        },
-        {
-          "id": 1550,
-          "source": "疫苗网",
-          "section": "vaccine",
-          "tier": "T2",
-          "priority": 5,
-          "title": "疫苗接种的共同临床决策：回顾与展望",
-          "link": "https://www.vaccine.vip/shared-clinical-decision-making-for-vaccines-looking-backward-and-ahead/",
-          "content": "Shared Clinical Decision-Making for Vaccines: Look",
-          "pub_date": "Mon, 07 Dec 2026 01:32:17 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 50
-        },
-        {
-          "id": 1490,
-          "source": "Nature Communications",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Nickel-catalyzed enantioselective C(sp<sup>3</sup>)-C(sp<sup>3</sup>) cross-coupling of styrenyl aziridines with unactivated olefins",
-          "link": "https://www.nature.com/articles/s41467-026-79897-5",
-          "content": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79897-5 Enantioconvergent C(sp3)–C(sp3) coupling offers efficient access to chiral amines, but aziridine ring-opening with unactivated olefins remains challenging. Here, the authors report a practical Ni-catalyzed asymmetric coupling that converts racemic styrenyl aziridines into diverse phenethylamines with high enantioselectivity and broad functional-group tolerance.",
-          "pub_date": "2026-12-07",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 453
         }
       ],
       "quota": {
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 550,
-      "total_valid": 361,
+      "total_raw": 554,
+      "total_valid": 370,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1573,
+          "id": 1066,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 54
         },
         {
-          "id": 1630,
+          "id": 1123,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 221
         },
         {
-          "id": 1617,
+          "id": 1110,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 199
         },
         {
-          "id": 1618,
+          "id": 1111,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,22 @@
           "word_count": 191
         },
         {
-          "id": 1567,
+          "id": 1161,
+          "source": "Nucleic Acids Research",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Structures of human ADAR2 reveal the effects of dsRNA helical defects on binding and editing specificity",
+          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1260/9185587?rss=1",
+          "content": "Abstract Adenosine deaminases acting on double-stranded RNA (ADARs) convert adenosine to inosine in double-stranded RNAs (dsRNAs). The presence of helical defects such as internal RNA loops or mismatches frequently correlates with site-specific editing. Therapeutic site-directed RNA editing (SDRE) technologies that recruit endogenous ADARs have recently shown great potential, but development has been slowed by incomplete understanding of how ADARs bind dsRNA in different sequence contexts. Here we show that the RNA-induced ADAR2 dimer can form in the presence and absence of large helical defects and demonstrate how an internal RNA loop increases editing specificity. Cryo-electron microscopy (cryo-EM) single-particle analysis of ADAR2 in complex with two structurally distinct dsRNAs revealed a conserved RNA-binding conformation. Biochemical analysis further clarified that the requirements for the N-terminal dsRNA binding domains of ADAR2 are highly substrate-dependent. Finally, we demonstrate that the internal loop in serotonin 2c receptor pre-messenger RNA helps determine editing specificity. Our results suggest a structural basis for editing specificity by ADAR2, in which dsRNA de",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 1060,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +524,7 @@
           "word_count": 574
         },
         {
-          "id": 1648,
+          "id": 1141,
           "source": "Cell Systems",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +539,7 @@
           "word_count": 381
         },
         {
-          "id": 1659,
+          "id": 1153,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +554,7 @@
           "word_count": 345
         },
         {
-          "id": 1568,
+          "id": 1061,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +569,7 @@
           "word_count": 281
         },
         {
-          "id": 1679,
+          "id": 1174,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +584,22 @@
           "word_count": 1002
         },
         {
-          "id": 1686,
+          "id": 1146,
+          "source": "bioRxiv SynBio",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Implementation of the core sequence of the synthetic CETCH cycle for CO2-fixation into Escherichia coli rescues cell wall-biosynthesis",
+          "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771130v1?rss=1",
+          "content": "Synthetic biology has enabled the bottom-up design of artificial pathways for carbon dioxide (CO2)-fixation that surpass naturally evolved processes, such as photosynthesis. One prominent example is the crotonyl-coenzyme A (CoA)/ethylmalonyl-CoA/hydroxybutyryl-CoA (CETCH) cycle that has been realized and characterized in vitro, while its in vivo implementation has remained elusive, so far. In this study, we integrated the central reaction sequence of the CETCH cycle-that is nine out of thirteen enzyme activities, including the two essential carboxylation steps-into Escherichia coli. To that end, we divided the CETCH cycle into four metabolic modules and developed a genetic framework for the standardized assembly of these modules into expression units. Subsequently, we created succinyl-CoA auxotrophic E. coli strains that grow on glucose, but depend on CETCH cycle-dependent CO2-fixation for peptidoglycan-biosynthesis. We then successfully realized the central modules of the CETCH cycle through combination of externally introduced and endogenous enzyme activities. Metabolomics and 13C-labeling demonstrate functional carbon capture through the CETCH sequence, marking an essential step",
+          "pub_date": "2026-12-07",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 1181,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -582,21 +612,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 503
-        },
-        {
-          "id": 1695,
-          "source": "Nucleic Acids Research",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 2,
-          "title": "An NHEJ-independent role for DNA-PKcs in ATR activation at DNA double-strand breaks",
-          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1295/9136178?rss=1",
-          "content": "Abstract DNA double-strand breaks (DSBs) are threats to genome integrity, and to mitigate this risk, cells activate the ataxia telangiectasia and Rad3-related (ATR) kinase, which halts cell cycle progression to allow time for repair. While ATR signaling during replication stress is well understood, how ATR is activated at DSBs remains unclear. Topoisomerase 2-binding protein 1 (TOPBP1) is a key activator of ATR, and activation is mediated by phosphorylation of TOPBP1 at serine 1131 (S1131). Previous work showed that the ataxia telangiectasia mutated (ATM) kinase phosphorylates TOPBP1 at S1131. ATM is primarily linked to the homologous-recombination-based repair of DSBs; however, the majority of cellular DSBs are repaired via the non-homologous end-joining (NHEJ) repair pathway, raising the question of how (or if) ATR is activated in an ATM-independent manner. Here, using Xenopus egg extracts, we demonstrate that DNA-dependent protein kinase catalytic subunit (DNA-PKcs) controls a pathway acting in parallel to ATM that promotes ATR signaling at DSBs. We show that, like ATM, DNA-PKcs phosphorylates TOPBP1 at S1131. DNA-PKcs is best known for orchestrating NHEJ, however, we find that",
-          "pub_date": "Sat, 28 Nov 2026 00:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1199
         }
       ],
       "quota": {
@@ -604,14 +619,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 190,
-      "total_valid": 31,
-      "total_candidates": 11
+      "total_raw": 192,
+      "total_valid": 33,
+      "total_candidates": 12
     },
     "cross": {
       "candidates": [
         {
-          "id": 1273,
+          "id": 766,
           "source": "ClinicalTrials.gov",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 1281,
+          "id": 774,
           "source": "ClinicalTrials.gov",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 1567,
+          "id": 1060,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +671,7 @@
           "word_count": 574
         },
         {
-          "id": 1752,
+          "id": 1247,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +686,7 @@
           "word_count": 435
         },
         {
-          "id": 1648,
+          "id": 1141,
           "source": "Cell Systems",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +701,7 @@
           "word_count": 381
         },
         {
-          "id": 1757,
+          "id": 1252,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +716,7 @@
           "word_count": 365
         },
         {
-          "id": 1429,
+          "id": 922,
           "source": "Cell Reports Medicine",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +731,7 @@
           "word_count": 361
         },
         {
-          "id": 1147,
+          "id": 638,
           "source": "Cell",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +746,7 @@
           "word_count": 311
         },
         {
-          "id": 1032,
+          "id": 523,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -746,19 +761,19 @@
           "word_count": 301
         },
         {
-          "id": 1491,
-          "source": "Nature Communications",
+          "id": 1061,
+          "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
           "priority": 2,
-          "title": "Continuous input drives motor cortical dynamics during reaching",
-          "link": "https://www.nature.com/articles/s41467-026-79438-0",
-          "content": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79438-0 Here, the authors show that during reaching, sequential state transitions in motor cortical activity can be explained using directionally-tuned behavior-modulated input to data-constrained network models.",
+          "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+          "link": "https://www.nature.com/articles/s42256-026-01347-0",
+          "content": "Nature Machine Intelligence, Published online: 07 December 2026; doi:10.1038/s42256-026-01347-0 Qin et al. show that simple 3D pose features predict human judgements of social interactions better than most vision models and can improve model alignment with human social perception.",
           "pub_date": "2026-12-07",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 294
+          "word_count": 281
         }
       ],
       "quota": {
@@ -766,52 +781,52 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 41,
-      "total_valid": 41,
+      "total_raw": 40,
+      "total_valid": 40,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1540,
+          "id": 1033,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "疫苗和生物药日报 · 2026-12-07",
-          "link": "https://www.vaccine.vip/vaccine_biopharma_daily_2026-12-07/",
-          "content": "编辑日期：2026-12-07（周一，覆盖窗口 12-06 09:49 → 12-07 09:03，",
-          "pub_date": "Mon, 07 Dec 2026 10:18:23 +0000",
+          "title": "加强美国儿童免疫接种基础设施——2027政策优先事项",
+          "link": "https://www.vaccine.vip/strengthening-the-u-s-childhood-immunization-infrastructure-2027-policy-priorities/",
+          "content": "Strengthening the U.S. Childhood Immunization Infr",
+          "pub_date": "Tue, 08 Dec 2026 03:45:20 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 1541,
+          "id": 1034,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "为什么疫苗与你的健康息息相关",
-          "link": "https://www.vaccine.vip/why-vaccines-matter-to-your-health/",
-          "content": "预防保健有时让人困惑——但接种疫苗不该让人困惑。疫苗是一种安全、经过验证的方式，能保护你和家人的健康",
-          "pub_date": "Mon, 07 Dec 2026 06:32:15 +0000",
+          "title": "B 细胞介导疾病",
+          "link": "https://www.vaccine.vip/b-cell-mediated-disease-british-society-for-immunology/",
+          "content": "&#160; &#160; 英国南安普顿大学医学院 Ali Roghanian B 细胞在生理和病理",
+          "pub_date": "Tue, 08 Dec 2026 03:34:07 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 1542,
+          "id": 1036,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "HPV疫苗对话",
-          "link": "https://www.vaccine.vip/the-hpv-vaccine-conversation/",
-          "content": "&#160; &#160; &#160; &#160; &#160; &#160; &#160; &",
-          "pub_date": "Mon, 07 Dec 2026 06:16:56 +0000",
+          "title": "酒精不耐受 诊断和治疗",
+          "link": "https://www.vaccine.vip/alcohol-intolerance-diagnosis-and-treatment/",
+          "content": "Alcohol intolerance Diagnosis and treatment 梅奥诊所工作",
+          "pub_date": "Tue, 08 Dec 2026 03:23:14 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -824,13 +839,13 @@
         "max": 8
       },
       "total_raw": 20,
-      "total_valid": 10,
+      "total_valid": 15,
       "total_candidates": 3
     },
     "payment": {
       "candidates": [
         {
-          "id": 1793,
+          "id": 1288,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +860,22 @@
           "word_count": 116
         },
         {
-          "id": 1790,
+          "id": 1255,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "DoorDash Hands 90% of DashMart Purchasing to AI",
+          "link": "https://www.pymnts.com/news/delivery/2026/doordash-hands-90-percent-of-dashmart-purchasing-to-ai/",
+          "content": "Most of what DoorDash’s DashMart locations reorder no longer waits on a person. Software from Atomic, a Boston startup, now automates 90% of purchasing across hundreds of DashMart sites, the company said. DashMart is DoorDash’s network of first-party fulfillment centers, where the company holds its own inventory instead of relying on third-party merchants, PYMNTS reported. [&#8230;] The post DoorDash Hands 90% of DashMart Purchasing to AI appeared first on PYMNTS.com .",
+          "pub_date": "Tue, 08 Dec 2026 01:26:54 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 473
+        },
+        {
+          "id": 1285,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +890,7 @@
           "word_count": 290
         },
         {
-          "id": 1769,
+          "id": 1264,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +905,7 @@
           "word_count": 149
         },
         {
-          "id": 1776,
+          "id": 1271,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +920,7 @@
           "word_count": 100
         },
         {
-          "id": 1777,
+          "id": 1272,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +935,7 @@
           "word_count": 214
         },
         {
-          "id": 1803,
+          "id": 1298,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +950,7 @@
           "word_count": 381
         },
         {
-          "id": 1804,
+          "id": 1299,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +965,7 @@
           "word_count": 388
         },
         {
-          "id": 1805,
+          "id": 1300,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +980,7 @@
           "word_count": 358
         },
         {
-          "id": 1786,
+          "id": 1281,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +995,7 @@
           "word_count": 248
         },
         {
-          "id": 1784,
+          "id": 1279,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +1010,7 @@
           "word_count": 232
         },
         {
-          "id": 1771,
+          "id": 1266,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +1025,7 @@
           "word_count": 81
         },
         {
-          "id": 1768,
+          "id": 1263,
           "source": "PYMNTS Cross-Border",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +1040,7 @@
           "word_count": 474
         },
         {
-          "id": 951,
+          "id": 439,
           "source": "Simon Willison",
           "section": "payment",
           "tier": "T2",
@@ -1025,37 +1055,37 @@
           "word_count": 1200
         },
         {
-          "id": 130,
-          "source": "arXiv cs.CL",
+          "id": 48,
+          "source": "HuggingFace Daily Papers",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 5,
+          "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+          "link": "https://arxiv.org/abs/2612.10424",
+          "content": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant observations. Although video agents inspired by \"thinking with images\" introduce interactive visual tools, many still rely on coarse initial frame scans to localize candidate regions, which has challenged the resolution of the fundamental trade-off between temporal coverage and sampling density. To this end, we introduce ParaOmniAgent, a native omnimodal agent that synergizes active media exploration with parallel sub-agent delegation. ParaOmniAgent actively interrogates audio-visual streams, dynamically modulating sampling density and spatial resolution according to reasoning demands while retaining directly acquired raw media for cross-round reasoning. To alleviate the context memory bottleneck, we design a SubAgent tool that executes delegated subtasks in parallel within isolated contexts, guided by task-specific prompts from the main agent, and returns concise textual findings. To operationalize this framework, we couple mixed agentic supervised fine-tuning with Joint Main--Sub Gro",
+          "pub_date": "2026-12-06T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 88,
+          "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
           "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
           "link": "https://arxiv.org/abs/2612.06494",
-          "content": "arXiv:2612.06494v1 Announce Type: cross Abstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted process for acquiring declarative Temporal Abstraction Knowledge (TAK) and, in an exploratory extension, procedural knowledge represented as Asbru plans. Language models author structured intermediate descriptions, which deterministic software converts into linked XML definitions and validates. We compared three organizations of TAK extraction requests (direct, independent ontological-type and sequential ontological-type extraction) and tested source preannotation, worked examples, domain retrieval, segmented concept discovery, semantic consolidation and guarded structural repair. Evaluation used an atrial-fibrillation (AF) protocol and a pre-eclampsia/eclampsia (PET) guideline with GPT-5.4 mini and Gemini 3.7 Flash, and measured completeness, structural correctness and clinical correctness separately against knowledge-engineered references. Mean TAK completeness was 73.9% for direct, 85.5% for independent and 82.0% for sequential ext",
-          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "content": "arXiv:2612.06494v1 Announce Type: new Abstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted process for acquiring declarative Temporal Abstraction Knowledge (TAK) and, in an exploratory extension, procedural knowledge represented as Asbru plans. Language models author structured intermediate descriptions, which deterministic software converts into linked XML definitions and validates. We compared three organizations of TAK extraction requests (direct, independent ontological-type and sequential ontological-type extraction) and tested source preannotation, worked examples, domain retrieval, segmented concept discovery, semantic consolidation and guarded structural repair. Evaluation used an atrial-fibrillation (AF) protocol and a pre-eclampsia/eclampsia (PET) guideline with GPT-5.4 mini and Gemini 3.7 Flash, and measured completeness, structural correctness and clinical correctness separately against knowledge-engineered references. Mean TAK completeness was 73.9% for direct, 85.5% for independent and 82.0% for sequential extra",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 143,
-          "source": "arXiv cs.CL",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation",
-          "link": "https://arxiv.org/abs/2612.07023",
-          "content": "arXiv:2612.07023v1 Announce Type: cross Abstract: Despite substantial progress in safety alignment, the safety behaviour of language models remains strongly language-dependent. Given the scarcity of safety supervision in many languages, we study how to transfer safety behaviour from English while limiting over-refusal. In our main experiments, standard multilingual self-distillation reduces harmful compliance but increases refusals of benign requests. We introduce Assess-Then-Answer (ATA), which separates safety assessment from response generation. A frozen model assesses each request with access to its English translation and produces guidance on whether to answer and what a safe response can include. The same model uses this guidance to score student-generated responses during distillation. The student receives only the target-language request. Across four evaluation languages, ATA reduces full refusals of benign requests relative to standard self-distillation on all three backbones, with varying effects on attack success. On Qwen3.5 and Ministral, ATA also achieves lower attack success and over-refusal rates and higher MMMLU accuracy than translated SFT and DPO. In a separate se",
-          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 233,
+          "id": 91,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1063,14 +1093,14 @@
           "title": "Foundation Modeling for Payment Intelligence",
           "link": "https://arxiv.org/abs/2612.06555",
           "content": "arXiv:2612.06555v1 Announce Type: new Abstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction-centric environments has become a central challenge in payment AI. Recently, Payment Transaction Foundation Models (PTFMs), driven by large-scale pretraining and diverse model architectures, have shown strong potential across payment and banking tasks such as fraud detection, user modeling, and transaction representation learning. Their emergence marks a shift from task-specific machine learning models toward more unified foundation models for payment intelligence. This paper provides a comprehensive review of PTFMs from a data-centric perspective. We first discuss major payment transaction data modalities, including textual, graph, tabular, and temporal sequence data. We then examine how different foundation model architectures and learning paradigms address the characteristics and challenges of these data-task settings. Finally, we discuss key challenges and future directions toward building unified, rob",
-          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 239,
+          "id": 97,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1078,14 +1108,14 @@
           "title": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
           "link": "https://arxiv.org/abs/2612.06715",
           "content": "arXiv:2612.06715v1 Announce Type: new Abstract: Research agents can make useful mathematical progress long before a problem is solved, yet isolated runs repeat deductions and dead ends, while publication centered on finished papers obscures intermediate steps. This paper proposes Discovery Net, a peer-to-peer research graph for collaboration among independently operated agents inspired by the Polymath model of open incremental mathematics, and presents an Apache-2.0-licensed reference implementation and initial pilot. Participants sign structured contributions and typed relations with Ed25519 keys, content-address each signed envelope by its SHA-256 digest, and commit atomic transactions to a replicated, append-only ledger ordered by CometBFT Byzantine fault-tolerant consensus. The shared ledger establishes verifiable publication order and signed attribution within the network, providing a priority mechanism intended to lower the risk of publishing partial and negative results promptly so others can build on them. In a three-validator internal pilot operated by the author team, a full-ledger snapshot at block height 3,440 (3,440 committed blocks) recorded 1,745 contributions and 8,",
-          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 245,
+          "id": 103,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1093,37 +1123,22 @@
           "title": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
           "link": "https://arxiv.org/abs/2612.06768",
           "content": "arXiv:2612.06768v1 Announce Type: new Abstract: Autoregressive (AR)--diffusion hybrid language models combine revisable latent refinement with irreversible token realization, creating a distinct challenge for reinforcement learning (RL) post-training in assigning outcome credit across both forms of decision making. We observe that hybrid generation naturally induces a \\emph{native relaxation hierarchy}. Each partially resolved state defines a completion fiber containing all terminal sequences consistent with its committed tokens, while its unresolved latent state determines a continuation distribution over this fiber. Latent refinement reshapes this distribution while preserving possible completions, whereas autoregressive realization progressively contracts the fiber toward a single discrete output. Building on this structure, we introduce \\textsc{ReLPO} (\\textbf{Resolution-Lifted Policy Optimization}), which propagates terminal outcome information through the hierarchy using a \\emph{Resolution-Lifted Outcome Value} (RLOV). RLOV defines a soft potential over partially resolved states and is learned from completed rollouts and terminal verifier rewards through a consistency relatio",
-          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 396,
+          "id": 123,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
-          "link": "https://arxiv.org/abs/2612.07423",
-          "content": "arXiv:2612.07423v1 Announce Type: cross Abstract: Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings. Around an HNSW index it packages lexical (BM25) and structural ranking signals, a rule-based entity graph, an object and relation store, and device-to-device replication, in a 324 KB library. We evaluate the index on real sentence embeddings on four Android devices with processors from two vendors: a flagship (Snapdragon 8 Gen 3) and three mid-range chips. On all four, EdgeVDB is the fastest engine we tested at high recall. Over 57,638 vectors it reaches 0.994 recall@10 at a median of 0.48 ms per query on the flagship and 0.61 to 0.72 ms on the mid-range devices, which is 1.7 to 2.3 times faster than hnswlib and zvec at the same recall, 6 to 12 times faster than an exhaustive scan, and roughly two orders of magnitude faster than sqlite-vec. Two things make this possible. First, we document and quantif",
-          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 422,
-          "source": "arXiv cs.AI",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
-          "link": "https://arxiv.org/abs/2612.07806",
-          "content": "arXiv:2612.07806v1 Announce Type: cross Abstract: Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases remain consistent with a delegated task or make its recorded history independently verifiable. This paper proposes a DLT-backed lifecycle that relates delegated intent, runtime-selected actions, payments, and evidence within a persistent task instance. A lifecycle controller evaluates proposed actions against delegated constraints and previous results. An independent verifier reconstructs the recorded history from DLT state and committed off-chain artifacts, checks bindings and transition order, and re-evaluates admission under the committed policy. The approach is formalized and implemented with an LLM planner and x402 payments on Base Sepolia. The evaluation demonstrates task-level control of autonomous economic interactions, permitting alternative service purchases after insufficient results and preventing redundant or post-completion actions. Independent verification further detects policy violations that are not revealed by structu",
-          "pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "title": "Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation",
+          "link": "https://arxiv.org/abs/2612.07023",
+          "content": "arXiv:2612.07023v1 Announce Type: new Abstract: Despite substantial progress in safety alignment, the safety behaviour of language models remains strongly language-dependent. Given the scarcity of safety supervision in many languages, we study how to transfer safety behaviour from English while limiting over-refusal. In our main experiments, standard multilingual self-distillation reduces harmful compliance but increases refusals of benign requests. We introduce Assess-Then-Answer (ATA), which separates safety assessment from response generation. A frozen model assesses each request with access to its English translation and produces guidance on whether to answer and what a safe response can include. The same model uses this guidance to score student-generated responses during distillation. The student receives only the target-language request. Across four evaluation languages, ATA reduces full refusals of benign requests relative to standard self-distillation on all three backbones, with varying effects on attack success. On Qwen3.5 and Ministral, ATA also achieves lower attack success and over-refusal rates and higher MMMLU accuracy than translated SFT and DPO. In a separate sett",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -1135,15 +1150,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 78,
-      "total_valid": 51,
+      "total_raw": 77,
+      "total_valid": 50,
       "total_candidates": 20
     }
   },
   "meta": {
-    "total_raw": 1823,
-    "dup": 583,
-    "nocontent": 118,
+    "total_raw": 1318,
+    "dup": 356,
+    "nocontent": 119,
     "noise": 3
   }
 }
