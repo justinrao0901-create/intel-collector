@@ -1,0 +1,611 @@
+{
+  "date": "2026-12-10",
+  "sources": {
+    "OpenAI News": {
+      "section": "ai",
+      "method": "rss",
+      "count": 12,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Anthropic Blog": {
+      "section": "ai",
+      "method": "scrape",
+      "count": 3,
+      "ok": true,
+      "latest_pub": "2026-12-05"
+    },
+    "Microsoft AI Blog": {
+      "section": "ai",
+      "method": "scrape",
+      "count": 2,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "NVIDIA Blog": {
+      "section": "ai",
+      "method": "rss",
+      "count": 7,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "HuggingFace Blog": {
+      "section": "ai",
+      "method": "rss",
+      "count": 9,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "HuggingFace Daily Papers": {
+      "section": "ai",
+      "method": "api",
+      "count": 15,
+      "ok": true,
+      "latest_pub": "2026-12-07"
+    },
+    "TechCrunch AI": {
+      "section": "ai",
+      "method": "rss",
+      "count": 20,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Sequoia Capital": {
+      "section": "ai",
+      "method": "rss",
+      "count": 6,
+      "ok": true,
+      "latest_pub": "2026-12-10"
+    },
+    "a16z AI": {
+      "section": "ai",
+      "method": "scrape",
+      "count": 1,
+      "ok": true,
+      "latest_pub": "2026-12-03"
+    },
+    "arXiv cs.CL": {
+      "section": "ai",
+      "method": "rss",
+      "count": 188,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "arXiv cs.AI": {
+      "section": "ai",
+      "method": "rss",
+      "count": 474,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "arXiv cs.LG": {
+      "section": "ai",
+      "method": "rss",
+      "count": 458,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Interconnects": {
+      "section": "ai",
+      "method": "rss",
+      "count": 4,
+      "ok": true,
+      "latest_pub": "2026-12-07"
+    },
+    "Latent Space": {
+      "section": "ai",
+      "method": "rss",
+      "count": 20,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Simon Willison": {
+      "section": "ai",
+      "method": "rss",
+      "count": 23,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Hacker News AI": {
+      "section": "ai",
+      "method": "api",
+      "count": 20,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Mistral AI": {
+      "section": "ai",
+      "method": "scrape",
+      "count": 5,
+      "ok": true,
+      "latest_pub": "2026-12-02"
+    },
+    "Artificial Analysis": {
+      "section": "ai",
+      "method": "scrape",
+      "count": 5,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Lilian Weng": {
+      "section": "ai",
+      "method": "rss",
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-07-04"
+    },
+    "Andrej Karpathy": {
+      "section": "ai",
+      "method": "rss",
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-02-12"
+    },
+    "Together AI": {
+      "section": "ai",
+      "method": "rss",
+      "count": 2,
+      "ok": true,
+      "latest_pub": "2026-12-07"
+    },
+    "Sakana AI": {
+      "section": "ai",
+      "method": "rss",
+      "count": 3,
+      "ok": true,
+      "latest_pub": "2026-12-02"
+    },
+    "Amazon Science": {
+      "section": "ai",
+      "method": "rss",
+      "count": 3,
+      "ok": true,
+      "latest_pub": "2026-12-04"
+    },
+    "Endpoints News": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 19,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Fierce Pharma": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 0,
+      "ok": false
+    },
+    "STAT News": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 20,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "WHO News": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-10-10"
+    },
+    "FDA 审批动态": {
+      "section": "vaccine",
+      "method": "api",
+      "count": 1,
+      "ok": true
+    },
+    "Nature": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 75,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "NEJM": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 4,
+      "ok": true,
+      "latest_pub": "2026-12-05"
+    },
+    "The Lancet": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 16,
+      "ok": true,
+      "latest_pub": "2026-12-05"
+    },
+    "Lancet Infect Dis": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 9,
+      "ok": true,
+      "latest_pub": "2026-11-05"
+    },
+    "Cell": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Cell Host Microbe": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 1,
+      "ok": true,
+      "latest_pub": "2026-12-04"
+    },
+    "Immunity": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 3,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "Science": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 38,
+      "ok": true,
+      "latest_pub": "2026-12-03"
+    },
+    "JAMA": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 44,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "Nature Medicine": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Nature Biotech": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Nature Vaccines": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 9,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "Nature Immunology": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 1,
+      "ok": true,
+      "latest_pub": "2026-11-27"
+    },
+    "bioRxiv Immunology": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 30,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "medRxiv Infectious": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 22,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "ClinicalTrials.gov": {
+      "section": "vaccine",
+      "method": "api",
+      "count": 25,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Vaccine (journal)": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 100,
+      "ok": true
+    },
+    "npj Vaccines": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 5,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Sci Transl Med": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 6,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Nature Rev Drug Discovery": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-12-03"
+    },
+    "Nature Reviews Immunology": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-11-30"
+    },
+    "Nature Reviews Microbiology": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Science Immunology": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 4,
+      "ok": true,
+      "latest_pub": "2026-12-04"
+    },
+    "Cell Reports Medicine": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 13,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "BioPharma Dive": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 10,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Fierce Biotech": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 0,
+      "ok": false
+    },
+    "Derek Lowe In the Pipeline": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 13,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "PLoS Pathogens": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 30,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Nature Communications": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Labiotech.eu": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 11,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "BioPharm International": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 30,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "疫苗网": {
+      "section": "vaccine",
+      "method": "rss",
+      "count": 20,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Nature Synthetic Biology": {
+      "section": "synbio",
+      "method": "rss",
+      "count": 7,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Nature Machine Intel": {
+      "section": "synbio",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "ACS Synthetic Biology": {
+      "section": "synbio",
+      "method": "api",
+      "count": 25,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "Metabolic Engineering": {
+      "section": "synbio",
+      "method": "rss",
+      "count": 60,
+      "ok": true
+    },
+    "Cell Systems": {
+      "section": "synbio",
+      "method": "rss",
+      "count": 6,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "bioRxiv SynBio": {
+      "section": "synbio",
+      "method": "rss",
+      "count": 15,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Nature Chemical Biology": {
+      "section": "synbio",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-12-08"
+    },
+    "Nucleic Acids Research": {
+      "section": "synbio",
+      "method": "rss",
+      "count": 64,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Nature Reviews Bioengineering": {
+      "section": "synbio",
+      "method": "rss",
+      "count": 5,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "PLoS Biology": {
+      "section": "synbio",
+      "method": "rss",
+      "count": 30,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Lancet Digital Health": {
+      "section": "cross",
+      "method": "rss",
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-11-04"
+    },
+    "NEJM AI": {
+      "section": "cross",
+      "method": "rss",
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-11-19"
+    },
+    "Nature Methods": {
+      "section": "cross",
+      "method": "rss",
+      "count": 8,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "PYMNTS.com": {
+      "section": "payment",
+      "method": "rss",
+      "count": 10,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "PYMNTS Cross-Border": {
+      "section": "payment",
+      "method": "rss",
+      "count": 1,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "PaymentsDive": {
+      "section": "payment",
+      "method": "rss",
+      "count": 5,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Finextra": {
+      "section": "payment",
+      "method": "rss",
+      "count": 35,
+      "ok": true,
+      "latest_pub": "2027-02-17"
+    },
+    "Payments Cards & Mobile": {
+      "section": "payment",
+      "method": "rss",
+      "count": 6,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "Thunes": {
+      "section": "payment",
+      "method": "rss",
+      "count": 0,
+      "ok": false
+    },
+    "Cointelegraph Payments": {
+      "section": "payment",
+      "method": "rss",
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-12-03"
+    },
+    "Ledger Insights": {
+      "section": "payment",
+      "method": "rss",
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-12-04"
+    },
+    "Chainalysis Blog": {
+      "section": "payment",
+      "method": "scrape",
+      "count": 0,
+      "ok": true,
+      "latest_pub": "2026-11-12"
+    },
+    "Stripe Blog": {
+      "section": "payment",
+      "method": "scrape",
+      "count": 2,
+      "ok": true,
+      "latest_pub": "2026-12-03"
+    },
+    "Checkout.com Blog": {
+      "section": "payment",
+      "method": "scrape",
+      "count": 4,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    },
+    "ECB Press": {
+      "section": "payment",
+      "method": "rss",
+      "count": 15,
+      "ok": true,
+      "latest_pub": "2026-12-09"
+    }
+  },
+  "alarms": {
+    "fail": [
+      "Fierce Biotech",
+      "Fierce Pharma",
+      "Thunes"
+    ],
+    "sudden_drop": [],
+    "persistent_zero": [
+      "Andrej Karpathy",
+      "Chainalysis Blog",
+      "Lancet Digital Health",
+      "Lancet Infect Dis",
+      "Lilian Weng",
+      "NEJM AI",
+      "WHO News"
+    ]
+  }
+}
