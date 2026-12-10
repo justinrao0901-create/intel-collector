@@ -50,7 +50,22 @@
           "word_count": 142
         },
         {
-          "id": 50,
+          "id": 49,
+          "source": "TechCrunch AI",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+          "content": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "pub_date": "Thu, 10 Dec 2026 02:00:00 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 102
+        },
+        {
+          "id": 51,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -65,7 +80,7 @@
           "word_count": 161
         },
         {
-          "id": 51,
+          "id": 52,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -78,21 +93,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 167
-        },
-        {
-          "id": 53,
-          "source": "TechCrunch AI",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 4,
-          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-          "content": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-          "pub_date": "Wed, 09 Dec 2026 21:17:22 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 116
         },
         {
           "id": 69,
@@ -117,12 +117,42 @@
           "priority": 5,
           "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
           "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-          "content": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been installed. Tags: youtube , ai , datasette , generative-ai , local-llms , llms , qwen , datasette-agent",
+          "content": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been installed. Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of llama-server ): uvx --with datasette-apps \\ --with datasette-llama-server-mac \\ --with datasette-agent \\ datasette content.db --root --internal internal.db You can grab the content.db database I used with: wget https://datasette.io/content.db Tags: youtube , ai , datasette , generative-ai , local-llms , llms , qwen , datasette-agent",
           "pub_date": "2026-12-09T23:56:27+00:00",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 703
+          "word_count": 1052
+        },
+        {
+          "id": 1221,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "datasette-llama-server-mac 1.1.1a0",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+          "content": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running local models. Tags: llama-cpp , datasette , uv",
+          "pub_date": "2026-12-09T22:58:54+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 645
+        },
+        {
+          "id": 1222,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "datasette-llama-server 0.1a0",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+          "content": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: There's a full demo of the plugin in the latest Datasette Advent calendar video . Tags: datasette-agent , llama-cpp , llm , datasette , hugging-face",
+          "pub_date": "2026-12-09T22:49:53+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 746
         },
         {
           "id": 1200,
@@ -140,7 +170,7 @@
           "word_count": 118
         },
         {
-          "id": 1268,
+          "id": 1270,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -153,36 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1199
-        },
-        {
-          "id": 1202,
-          "source": "Latent Space",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-          "link": "https://latent.space/p/time-travel/",
-          "content": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-          "pub_date": "Tue, 08 Dec 2026 15:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 100
-        },
-        {
-          "id": 1269,
-          "source": "Artificial Analysis",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Meta&#x27;s Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per Task",
-          "link": "https://artificialanalysis.ai/articles/muse-ember-1-1",
-          "content": "Meta&#x27;s Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per Task | Artificial Analysis Artificial Analysis K All articles December 8, 2026 Four weeks after the first Muse Ember, Meta&#x27;s Muse Ember 1.1 scores 41 on the Artificial Analysis Intelligence Index, up 5 points and about 1.75x cheaper per task See model page Muse Ember 1.1 replaces Muse Ember as Meta&#x27;s efficient-tier model, with input and output token prices 30% lower Key Takeaways: ➤ Cheapest model scoring 30 or higher on the Intelligence Index. At $0.08 per task, Muse Ember 1.1 (max) is on the Intelligence Index vs. Cost per Task Pareto frontier. GPT-6.2 Sol (low) also scores 41 but costs more than twice as much at $0.18 ➤ 3 points behind Muse Wonder for about 1/90th of the Cost per Task. Muse Wonder (max) scores 44 at $6.95 per task ➤ Ahead of Muse Wonder as a coding agent. In Muse Code, Muse Ember 1.1 (max) scores 46 on the Artificial Analysis Coding Agent Index v2.1, against 44 for Muse Wonder (max) and 40 for Muse Ember (max) ➤ Knowledge is still the main weakness, and it hallucinates more than Muse Ember. Its AA-Omniscience accuracy rises from 21.1% to 25.0% but",
-          "pub_date": "2026-12-08",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1199
         }
       ],
       "quota": {
@@ -190,8 +190,8 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1280,
-      "total_valid": 886,
+      "total_raw": 1282,
+      "total_valid": 888,
       "total_candidates": 12
     },
     "vaccine": {
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 605,
-      "total_valid": 424,
+      "total_raw": 602,
+      "total_valid": 422,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1916,
+          "id": 1915,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 192
         },
         {
-          "id": 1970,
+          "id": 1969,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 192
         },
         {
-          "id": 1972,
+          "id": 1971,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 163
         },
         {
-          "id": 1909,
+          "id": 1908,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 54
         },
         {
-          "id": 1910,
+          "id": 1909,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 54
         },
         {
-          "id": 1914,
+          "id": 1913,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 54
         },
         {
-          "id": 2001,
+          "id": 2000,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 2005,
+          "id": 2004,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 2057,
+          "id": 2056,
           "source": "Nature Reviews Bioengineering",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 524
         },
         {
-          "id": 1893,
+          "id": 1892,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 363
         },
         {
-          "id": 1894,
+          "id": 1893,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 325
         },
         {
-          "id": 2006,
+          "id": 2005,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -626,7 +626,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 1787,
+          "id": 1786,
           "source": "PLoS Pathogens",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 393
         },
         {
-          "id": 1893,
+          "id": 1892,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 363
         },
         {
-          "id": 2094,
+          "id": 2093,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 331
         },
         {
-          "id": 1894,
+          "id": 1893,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +731,7 @@
           "word_count": 320
         },
         {
-          "id": 2096,
+          "id": 2095,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -761,7 +761,7 @@
           "word_count": 304
         },
         {
-          "id": 2095,
+          "id": 2094,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -788,7 +788,7 @@
     "china": {
       "candidates": [
         {
-          "id": 1866,
+          "id": 1865,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 1874,
+          "id": 1873,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 1875,
+          "id": 1874,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,37 @@
     "payment": {
       "candidates": [
         {
+          "id": 2099,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security",
+          "link": "https://www.pymnts.com/cybersecurity/2026/solana-taps-mastercard-and-59-other-firms-to-achieve-post-quantum-security/",
+          "content": "Solana Foundation said Wednesday (Dec. 9) that Mastercard, Kraken, Coinbase, Anchorage Digital and Circle are among the companies that will help it accelerate its progress toward post-quantum security for its blockchain. These companies are among 60 developers, cryptographers, wallet teams, infrastructure providers and institutions that have joined Solana Foundation’s new Solana Post-Quantum Working Group, the [&#8230;] The post Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security appeared first on PYMNTS.com .",
+          "pub_date": "Thu, 10 Dec 2026 02:10:08 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 538
+        },
+        {
           "id": 2101,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "PayPal Brings Pay Later to Apple Pay",
+          "link": "https://www.pymnts.com/bnpl/2026/paypal-brings-pay-later-to-apple-pay/",
+          "content": "PayPal Pay Later began rolling out to eligible U.S. customers checking out with Apple Pay Wednesday (Dec. 9), PayPal said in a post on LinkedIn. This option will be available when checking online and in apps with Apple Pay on iPhone and iPad, and in store with iPhone. It will roll out to all eligible [&#8230;] The post PayPal Brings Pay Later to Apple Pay appeared first on PYMNTS.com .",
+          "pub_date": "Thu, 10 Dec 2026 01:15:47 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 388
+        },
+        {
+          "id": 2103,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +890,7 @@
           "word_count": 434
         },
         {
-          "id": 49,
+          "id": 50,
           "source": "TechCrunch AI",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +905,22 @@
           "word_count": 159
         },
         {
-          "id": 2151,
+          "id": 2106,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Digital Banks Use Cross-Border Payments to Win the Whole Paycheck",
+          "link": "https://www.pymnts.com/news/banking/2026/banks-build-international-transfers-into-everyday-accounts/",
+          "content": "International money transfers are becoming part of the competition for consumers’ primary bank accounts. Recent developments in the Philippines and the United States indicate various approaches to securing that business. The Philippines’ GoTyme Bank recently expanded its Wise Platform-powered Send Money Abroad service from eight currencies to 20. The additions include the Canadian dollar, the [&#8230;] The post Digital Banks Use Cross-Border Payments to Win the Whole Paycheck appeared first on PYMNTS.com .",
+          "pub_date": "Wed, 09 Dec 2026 21:59:34 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 511
+        },
+        {
+          "id": 2147,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +935,7 @@
           "word_count": 454
         },
         {
-          "id": 2152,
+          "id": 2148,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +950,7 @@
           "word_count": 360
         },
         {
-          "id": 2153,
+          "id": 2149,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +965,7 @@
           "word_count": 384
         },
         {
-          "id": 2117,
+          "id": 2115,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +980,7 @@
           "word_count": 173
         },
         {
-          "id": 2135,
+          "id": 2131,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +995,7 @@
           "word_count": 358
         },
         {
-          "id": 2134,
+          "id": 2130,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +1010,7 @@
           "word_count": 308
         },
         {
-          "id": 2119,
+          "id": 2117,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +1025,7 @@
           "word_count": 229
         },
         {
-          "id": 2121,
+          "id": 2119,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +1040,7 @@
           "word_count": 158
         },
         {
-          "id": 2111,
+          "id": 2110,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +1055,7 @@
           "word_count": 151
         },
         {
-          "id": 2112,
+          "id": 2111,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -1025,7 +1070,7 @@
           "word_count": 152
         },
         {
-          "id": 2159,
+          "id": 2155,
           "source": "Checkout.com Blog",
           "section": "payment",
           "tier": "T1",
@@ -1040,7 +1085,7 @@
           "word_count": 1200
         },
         {
-          "id": 2160,
+          "id": 2156,
           "source": "Checkout.com Blog",
           "section": "payment",
           "tier": "T1",
@@ -1085,7 +1130,7 @@
           "word_count": 709
         },
         {
-          "id": 2140,
+          "id": 2136,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1098,51 +1143,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 91
-        },
-        {
-          "id": 2100,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Fed Hike Puts Installment Credit’s Appeal in Focus",
-          "link": "https://www.pymnts.com/consumer-finance/2026/fed-hike-puts-installment-credits-appeal-in-focus/",
-          "content": "The Federal Reserve’s decision Wednesday (Dec. 9) to raise interest rates by a quarter percentage point comes as a growing share of American consumers are using credit card installment plans to pay for purchases. The unanimous decision brings the federal funds target range to 4% to 4.25%. For consumers carrying variable-rate credit card balances, the [&#8230;] The post Fed Hike Puts Installment Credit’s Appeal in Focus appeared first on PYMNTS.com .",
-          "pub_date": "Thu, 10 Dec 2026 00:59:44 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 453
-        },
-        {
-          "id": 2102,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Portable, Private or Permissioned? How CFOs Should Sort Corporate Data for AI",
-          "link": "https://www.pymnts.com/back-office/cfo/2026/portable-private-or-permissioned-how-cfos-should-sort-corporate-data-for-ai/",
-          "content": "Artificial intelligence is creating a new class of commercial decisions around an old corporate asset. Information. The New York Times’ decision to shut down its application programming interfaces (APIs) to guard its content from unauthorized use illustrates a new tension around enterprise information that extends well beyond publishing. When the primary purpose of digital connectivity [&#8230;] The post Portable, Private or Permissioned? How CFOs Should Sort Corporate Data for AI appeared first on PYMNTS.com .",
-          "pub_date": "Thu, 10 Dec 2026 00:21:54 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 516
-        },
-        {
-          "id": 2103,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "White House Recruits Cybersecurity Engineers to Deploy AI Against Cyber Threats",
-          "link": "https://www.pymnts.com/cybersecurity/2026/white-house-recruits-cybersecurity-engineers-to-deploy-ai-against-cyber-threats/",
-          "content": "The federal government is seeking applicants for a new role dedicated to protecting critical federal systems, in part by using artificial intelligence (AI) to identify vulnerabilities, the U.S. Office of Personnel Management (OPM) said in a Wednesday (Dec. 9) press release. This role, IT Cybersecurity Specialist (Tech Force), will be held by cybersecurity software engineers who will help federal [&#8230;] The post White House Recruits Cybersecurity Engineers to Deploy AI Against Cyber Threats appeared first on PYMNTS.com .",
-          "pub_date": "Wed, 09 Dec 2026 23:42:11 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 528
         }
       ],
       "quota": {
@@ -1150,14 +1150,14 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 81,
-      "total_valid": 45,
+      "total_raw": 78,
+      "total_valid": 43,
       "total_candidates": 20
     }
   },
   "meta": {
-    "total_raw": 2177,
-    "dup": 655,
+    "total_raw": 2173,
+    "dup": 653,
     "nocontent": 119,
     "noise": 3
   }
