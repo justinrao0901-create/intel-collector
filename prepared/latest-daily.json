@@ -50,7 +50,7 @@
           "word_count": 142
         },
         {
-          "id": 49,
+          "id": 50,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -65,7 +65,7 @@
           "word_count": 161
         },
         {
-          "id": 50,
+          "id": 51,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +80,7 @@
           "word_count": 167
         },
         {
-          "id": 52,
+          "id": 53,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -110,6 +110,21 @@
           "word_count": 87
         },
         {
+          "id": 1220,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "content": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been installed. Tags: youtube , ai , datasette , generative-ai , local-llms , llms , qwen , datasette-agent",
+          "pub_date": "2026-12-09T23:56:27+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 703
+        },
+        {
           "id": 1200,
           "source": "Latent Space",
           "section": "ai",
@@ -125,7 +140,7 @@
           "word_count": 118
         },
         {
-          "id": 1267,
+          "id": 1268,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -155,7 +170,7 @@
           "word_count": 100
         },
         {
-          "id": 1268,
+          "id": 1269,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -168,21 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1199
-        },
-        {
-          "id": 34,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
-          "link": "https://arxiv.org/abs/2612.12957",
-          "content": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26times on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23times on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, withou",
-          "pub_date": "2026-12-07T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1279,
-      "total_valid": 884,
+      "total_raw": 1280,
+      "total_valid": 886,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1598,
+          "id": 1599,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 1601,
+          "id": 1602,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 1591,
+          "id": 1592,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 845
         },
         {
-          "id": 1718,
+          "id": 1721,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 69
         },
         {
-          "id": 1359,
+          "id": 1360,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 377
         },
         {
-          "id": 1343,
+          "id": 1344,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 272
         },
         {
-          "id": 1341,
+          "id": 1342,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,37 @@
           "word_count": 234
         },
         {
-          "id": 1516,
+          "id": 1715,
+          "source": "npj Vaccines",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "The COVID-19 vaccination mandate for staff in German healthcare – Lessons from a multi-component evaluation",
+          "link": "https://www.nature.com/articles/s41541-026-01619-1",
+          "content": "npj Vaccines, Published online: 09 December 2026; doi:10.1038/s41541-026-01619-1 The COVID-19 vaccination mandate for staff in German healthcare – Lessons from a multi-component evaluation",
+          "pub_date": "2026-12-09",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 188
+        },
+        {
+          "id": 1714,
+          "source": "npj Vaccines",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Safety and immunogenicity of dengue vaccine V181 at three potency levels: randomized phase 2 study",
+          "link": "https://www.nature.com/articles/s41541-026-01567-w",
+          "content": "npj Vaccines, Published online: 09 December 2026; doi:10.1038/s41541-026-01567-w Safety and immunogenicity of dengue vaccine V181 at three potency levels: randomized phase 2 study",
+          "pub_date": "2026-12-09",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 179
+        },
+        {
+          "id": 1517,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +347,7 @@
           "word_count": 288
         },
         {
-          "id": 1512,
+          "id": 1513,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +362,7 @@
           "word_count": 280
         },
         {
-          "id": 1477,
+          "id": 1478,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +377,7 @@
           "word_count": 172
         },
         {
-          "id": 1668,
+          "id": 1669,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +392,7 @@
           "word_count": 244
         },
         {
-          "id": 1688,
+          "id": 1689,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +407,7 @@
           "word_count": 238
         },
         {
-          "id": 1614,
+          "id": 1615,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -390,36 +420,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 233
-        },
-        {
-          "id": 1305,
-          "source": "STAT News",
-          "section": "vaccine",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
-          "link": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss",
-          "content": "Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants.",
-          "pub_date": "Wed, 09 Dec 2026 16:00:00 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 137
-        },
-        {
-          "id": 1318,
-          "source": "STAT News",
-          "section": "vaccine",
-          "tier": "T2",
-          "priority": 4,
-          "title": "STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel",
-          "link": "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss",
-          "content": "Federal officials have quietly remade the Advisory Commission on Childhood Vaccines, restacking it with new members with vaccine-skeptical viewpoints.",
-          "pub_date": "Tue, 08 Dec 2026 17:56:13 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 150
         }
       ],
       "quota": {
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 603,
-      "total_valid": 422,
+      "total_raw": 605,
+      "total_valid": 424,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1913,
+          "id": 1916,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 192
         },
         {
-          "id": 1967,
+          "id": 1970,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 192
         },
         {
-          "id": 1969,
+          "id": 1972,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 163
         },
         {
-          "id": 1906,
+          "id": 1909,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 54
         },
         {
-          "id": 1907,
+          "id": 1910,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 54
         },
         {
-          "id": 1911,
+          "id": 1914,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -529,6 +529,21 @@
           "section": "synbio",
           "tier": "T1",
           "priority": 2,
+          "title": "An m7G cap-free, closed-loop mini-mRNA platform enabled by 5′ conjugation and poly(A) tail modification",
+          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1329/9202526?rss=1",
+          "content": "Abstract Current manufacturing of messenger RNA (mRNA) relies on complex enzymatic processes and a 5′ m 7 G cap for efficient translation, limiting control over site-specific chemical modification. While effective for producing long protein-coding mRNAs, these workflows complicate the rapid, modular production of sequence-defined mRNAs for personalized cancer vaccines. Here, we report a fully chemically synthesized, minimal mRNA ( mini -mRNA) architecture (100–150 nucleotides) that achieves robust protein production without a conventional 5′ m 7 G cap. Using automated solid-phase synthesis, these mini -mRNAs incorporate a modified poly(A) tail and hydrophobic 5′ conjugates that both tune translation output and serve as a purification handle. Notably, these modified transcripts outperform conventional 5′ m 7 G capped mRNA controls across multiple human cell lines. Atomic force microscopy reveals that the top-performing mini -mRNAs spontaneously self-assemble into defined circular structures with increased cellular persistence, suggesting this structural conformation may drive robust translation output. Furthermore, these mini -mRNAs initiate translation through a distinct, cap-indep",
+          "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 2005,
+          "source": "Nucleic Acids Research",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 2,
           "title": "A cryptic DNA element augments transcriptional efficacy by biasing coactivator-dependent activation in nuclear receptor ERRα",
           "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1332/9202523?rss=1",
           "content": "Abstract The specificity of transcription orchestrated by nuclear receptors (NRs) is ultimately encoded in their DNA binding sites, particularly for orphan NRs. ERRα is a central regulator of energy metabolism, yet how distinct DNA elements dictate its diverse regulatory outputs remains unclear. Here, we identified a previously unrecognized overlapping-repeat response element (OR3) that drives significantly stronger ERRα-dependent transcription than canonical elements. Structural and biophysical analyses revealed that ERRα recognizes OR3 as a symmetric homodimer, stabilized by a unique “sandwiched” inter-domain packing. Rather than enhancing intrinsic DNA- or coactivator-binding affinity, OR3 remodels transcriptional complex architecture. Integrative analysis by CLMS and HDX-MS with an extended PGC1α-L3 fragment showed that OR3 binding allosterically restricts flanking-region dynamics of the PGC1α-L3 motif, thereby stabilizing coactivator engagement. This architecture biases OR3-driven transcription toward coactivator-dependent activation, enhancing transcriptional efficacy through a strengthened coactivator-dependent response. Genomically, OR3 sites bound by ERRα are enriched near",
@@ -539,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 2053,
+          "id": 2057,
           "source": "Nature Reviews Bioengineering",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +569,7 @@
           "word_count": 524
         },
         {
-          "id": 1890,
+          "id": 1893,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +584,7 @@
           "word_count": 363
         },
         {
-          "id": 1891,
+          "id": 1894,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +599,7 @@
           "word_count": 325
         },
         {
-          "id": 2002,
+          "id": 2006,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -597,21 +612,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 2004,
-          "source": "Nucleic Acids Research",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 2,
-          "title": "DNA topological regulation by topoisomerase IIβ–DNA-PK interaction is important for controlled hypoxia-inducible gene expression",
-          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1330/9201576?rss=1",
-          "content": "Abstract Hypoxic stress responses are essential for cellular and organismal survival by coordinating gene regulation across diverse biological pathways, including cell cycle progression and energy metabolism. Here, we show that topoisomerase IIβ (TOP2B) regulates DNA topology and transcription of hypoxia-inducible genes (HIGs) in a DNA-dependent protein kinase (DNA-PK)-dependent manner. Integrated cellular, biochemical, and genomic analyses reveal antagonistic yet correlated activities of TOP2B and DNA-PK in controlling HIG transcription. Under normoxic conditions, TOP2B associates with HIGs and represses transcription by suppressing negative DNA supercoiling formation and chromatin accessibility. Under hypoxic exposure, TOP2B dissociates from HIGs, while DNA-PK and HIF1α are recruited to activate HIGs. Notably, DNA-PK is required for the repressive function of TOP2B: DNA-PK knockout abrogates TOP2B release and activity and elevates the expression of a number of HIGs. Mechanistically, DNA-PK phosphorylates TOP2B at T1403, stimulating its catalytic activity to restrain DNA unwinding and accessibility, thereby suppressing HIG transcription. Collectively, these findings identify a nov",
-          "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         }
       ],
       "quota": {
@@ -619,14 +619,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 205,
-      "total_valid": 51,
+      "total_raw": 206,
+      "total_valid": 52,
       "total_candidates": 12
     },
     "cross": {
       "candidates": [
         {
-          "id": 1784,
+          "id": 1787,
           "source": "PLoS Pathogens",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 1715,
+          "id": 1718,
           "source": "Sci Transl Med",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 69
         },
         {
-          "id": 1348,
+          "id": 1349,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 393
         },
         {
-          "id": 1890,
+          "id": 1893,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 363
         },
         {
-          "id": 2090,
+          "id": 2094,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 331
         },
         {
-          "id": 1891,
+          "id": 1894,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 325
         },
         {
-          "id": 1357,
+          "id": 1358,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +731,7 @@
           "word_count": 320
         },
         {
-          "id": 2092,
+          "id": 2096,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +746,7 @@
           "word_count": 319
         },
         {
-          "id": 1342,
+          "id": 1343,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -761,7 +761,7 @@
           "word_count": 304
         },
         {
-          "id": 2091,
+          "id": 2095,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -788,7 +788,7 @@
     "china": {
       "candidates": [
         {
-          "id": 1863,
+          "id": 1866,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 1871,
+          "id": 1874,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 1872,
+          "id": 1875,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,37 @@
     "payment": {
       "candidates": [
         {
-          "id": 2146,
+          "id": 2101,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Microsoft’s AI Cuts Collection Costs by a Third",
+          "link": "https://www.pymnts.com/news/b2b-payments/2026/microsofts-ai-cuts-collection-costs-by-a-third/",
+          "content": "Before a Microsoft payments collector could call a late-paying customer, someone had to work out how much that customer owed. “We didn’t have a single view of how much a customer owed us,” Kathy Brustad, a director in Microsoft’s Global Treasury and Financial Services division, said in a Microsoft Inside Track post on cash collection, [&#8230;] The post Microsoft’s AI Cuts Collection Costs by a Third appeared first on PYMNTS.com .",
+          "pub_date": "Thu, 10 Dec 2026 00:54:50 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 434
+        },
+        {
+          "id": 49,
+          "source": "TechCrunch AI",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "content": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+          "pub_date": "Thu, 10 Dec 2026 00:38:14 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 159
+        },
+        {
+          "id": 2151,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +890,7 @@
           "word_count": 454
         },
         {
-          "id": 2147,
+          "id": 2152,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +905,7 @@
           "word_count": 360
         },
         {
-          "id": 2148,
+          "id": 2153,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +920,7 @@
           "word_count": 384
         },
         {
-          "id": 2111,
+          "id": 2117,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +935,7 @@
           "word_count": 173
         },
         {
-          "id": 2130,
+          "id": 2135,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +950,7 @@
           "word_count": 358
         },
         {
-          "id": 2129,
+          "id": 2134,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +965,7 @@
           "word_count": 308
         },
         {
-          "id": 2113,
+          "id": 2119,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +980,7 @@
           "word_count": 229
         },
         {
-          "id": 2115,
+          "id": 2121,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +995,7 @@
           "word_count": 158
         },
         {
-          "id": 2107,
+          "id": 2111,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +1010,7 @@
           "word_count": 151
         },
         {
-          "id": 2108,
+          "id": 2112,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +1025,7 @@
           "word_count": 152
         },
         {
-          "id": 2154,
+          "id": 2159,
           "source": "Checkout.com Blog",
           "section": "payment",
           "tier": "T1",
@@ -1010,7 +1040,7 @@
           "word_count": 1200
         },
         {
-          "id": 2155,
+          "id": 2160,
           "source": "Checkout.com Blog",
           "section": "payment",
           "tier": "T1",
@@ -1023,21 +1053,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 2121,
-          "source": "Finextra",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "US State Department payment system hacked",
-          "link": "https://www.finextra.com/newsarticle/48870/us-state-department-payment-system-hacked?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "content": "The US State Department took an overseas payments system for American diplomats offline two weeks ago in the wake of a cyberattack.",
-          "pub_date": "Tue, 08 Dec 2026 14:11:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 131
         },
         {
           "id": 297,
@@ -1070,7 +1085,52 @@
           "word_count": 709
         },
         {
-          "id": 2096,
+          "id": 2140,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust",
+          "link": "https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "How are financial institutions combatting increasingly complex trade-based financial crime?",
+          "pub_date": "Tue, 19 Jan 2027 15:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 91
+        },
+        {
+          "id": 2100,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Fed Hike Puts Installment Credit’s Appeal in Focus",
+          "link": "https://www.pymnts.com/consumer-finance/2026/fed-hike-puts-installment-credits-appeal-in-focus/",
+          "content": "The Federal Reserve’s decision Wednesday (Dec. 9) to raise interest rates by a quarter percentage point comes as a growing share of American consumers are using credit card installment plans to pay for purchases. The unanimous decision brings the federal funds target range to 4% to 4.25%. For consumers carrying variable-rate credit card balances, the [&#8230;] The post Fed Hike Puts Installment Credit’s Appeal in Focus appeared first on PYMNTS.com .",
+          "pub_date": "Thu, 10 Dec 2026 00:59:44 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 453
+        },
+        {
+          "id": 2102,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Portable, Private or Permissioned? How CFOs Should Sort Corporate Data for AI",
+          "link": "https://www.pymnts.com/back-office/cfo/2026/portable-private-or-permissioned-how-cfos-should-sort-corporate-data-for-ai/",
+          "content": "Artificial intelligence is creating a new class of commercial decisions around an old corporate asset. Information. The New York Times’ decision to shut down its application programming interfaces (APIs) to guard its content from unauthorized use illustrates a new tension around enterprise information that extends well beyond publishing. When the primary purpose of digital connectivity [&#8230;] The post Portable, Private or Permissioned? How CFOs Should Sort Corporate Data for AI appeared first on PYMNTS.com .",
+          "pub_date": "Thu, 10 Dec 2026 00:21:54 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 516
+        },
+        {
+          "id": 2103,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1083,66 +1143,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 528
-        },
-        {
-          "id": 2097,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Banks Build International Transfers Into Everyday Accounts",
-          "link": "https://www.pymnts.com/news/banking/2026/banks-build-international-transfers-into-everyday-accounts/",
-          "content": "International money transfers are becoming part of the competition for consumers’ primary bank accounts. Recent developments in the Philippines and the United States indicate various approaches to securing that business. The Philippines’ GoTyme Bank recently expanded its Wise Platform-powered Send Money Abroad service from eight currencies to 20. The additions include the Canadian dollar, the [&#8230;] The post Banks Build International Transfers Into Everyday Accounts appeared first on PYMNTS.com .",
-          "pub_date": "Wed, 09 Dec 2026 21:59:34 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 504
-        },
-        {
-          "id": 2098,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Global Insurance Regulators Flag Rising AI Cyber and Liability Risks",
-          "link": "https://www.pymnts.com/cybersecurity/2026/global-insurance-regulators-flag-rising-ai-cyber-and-liability-risks/",
-          "content": "The impact of artificial intelligence (AI) on insurers’ cyber resilience has become a priority for supervisors in the global insurance sector, according to a report released Wednesday (Dec. 9) by the International Association of Insurance Supervisors (IAIS). “The growing use of frontier AI models and the advent of quantum computing may increase cyber vulnerabilities, highlighting the importance of operational [&#8230;] The post Global Insurance Regulators Flag Rising AI Cyber and Liability Risks appeared first on PYMNTS.com .",
-          "pub_date": "Wed, 09 Dec 2026 21:43:22 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 531
-        },
-        {
-          "id": 2099,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Fig Founder Raises $41 Million to Challenge Salesforce and SAP With AI",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/fig-founder-raises-41-million-to-challenge-salesforce-and-sap-with-ai/",
-          "content": "The race to bring artificial intelligence-generated software into the enterprise is moving beyond prototypes. Hercules, a startup founded by former Fig CEO Brendan Falk, has raised $41 million to help businesses build the operational software they depend on, putting established providers such as Salesforce, SAP and ServiceNow in its sights, per a TechCrunch report Wednesday [&#8230;] The post Fig Founder Raises $41 Million to Challenge Salesforce and SAP With AI appeared first on PYMNTS.com .",
-          "pub_date": "Wed, 09 Dec 2026 21:38:57 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 497
-        },
-        {
-          "id": 2100,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Tight Budgets Can’t Stop Consumers From Paying for AI",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/tight-budgets-cant-stop-consumers-from-paying-for-ai/",
-          "content": "Money is tight in plenty of households. Many of them are paying for artificial intelligence anyway. Among consumers who have paid for an AI plan themselves, 43% of those living paycheck to paycheck and struggling to pay their bills started paying within the past six months, compared with 26% of payers not living paycheck to [&#8230;] The post Tight Budgets Can’t Stop Consumers From Paying for AI appeared first on PYMNTS.com .",
-          "pub_date": "Wed, 09 Dec 2026 21:18:02 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 429
         }
       ],
       "quota": {
@@ -1150,14 +1150,14 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 79,
-      "total_valid": 43,
+      "total_raw": 81,
+      "total_valid": 45,
       "total_candidates": 20
     }
   },
   "meta": {
-    "total_raw": 2172,
-    "dup": 656,
+    "total_raw": 2177,
+    "dup": 655,
     "nocontent": 119,
     "noise": 3
   }
