@@ -4,7 +4,7 @@
   "total": 1248,
   "pool_size": 50,
   "surveys": 1,
-  "china": 9,
+  "china": 10,
   "papers": [
     {
       "id": "2612.05429",
@@ -77,6 +77,21 @@
       "score": 354
     },
     {
+      "id": "2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon sol",
+      "link": "https://arxiv.org/abs/2612.04464",
+      "upvotes": 81,
+      "hn_points": 0,
+      "citations": 0,
+      "source": "HF Daily",
+      "pub": "2026-12-01",
+      "_china_affil": true,
+      "is_survey": false,
+      "is_china": true,
+      "score": 278
+    },
+    {
       "title": "An algebraic quantization of gravity from the null cone",
       "link": "https://arxiv.org/abs/2611.34924",
       "hn_points": 268,
@@ -97,12 +112,26 @@
       "link": "https://arxiv.org/abs/2612.11702",
       "upvotes": 89,
       "hn_points": 0,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-06",
       "is_survey": false,
       "is_china": false,
       "score": 267
+    },
+    {
+      "id": "2612.05701",
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+      "abstract": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The ro",
+      "link": "https://arxiv.org/abs/2612.05701",
+      "upvotes": 87,
+      "hn_points": 0,
+      "citations": null,
+      "source": "HF Daily",
+      "pub": "2026-12-02",
+      "is_survey": false,
+      "is_china": false,
+      "score": 261
     },
     {
       "id": "2612.14777",
@@ -111,23 +140,9 @@
       "link": "https://arxiv.org/abs/2612.14777",
       "upvotes": 86,
       "hn_points": 0,
-      "citations": null,
+      "citations": 0,
       "source": "HF Daily",
       "pub": "2026-12-08",
-      "is_survey": false,
-      "is_china": false,
-      "score": 258
-    },
-    {
-      "id": "2612.05701",
-      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-      "abstract": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The ro",
-      "link": "https://arxiv.org/abs/2612.05701",
-      "upvotes": 86,
-      "hn_points": 0,
-      "citations": null,
-      "source": "HF Daily",
-      "pub": "2026-12-02",
       "is_survey": false,
       "is_china": false,
       "score": 258
@@ -180,13 +195,13 @@
       "hn_points": 250,
       "id": "2609.37693",
       "upvotes": 0,
-      "citations": null,
-      "abstract": "",
+      "citations": 3,
+      "abstract": "The method gives the first FP6 schemes, an FP8 scheme with fewer GEMMs than any previous one, and an FP4 scheme that the bounds show needs the fewest GEMMs of any scheme in the family whose moduli lie in a stated range.",
       "source": "HN",
       "pub": "2026-11-29",
       "is_survey": false,
       "is_china": false,
-      "score": 250
+      "score": 251.5
     },
     {
       "id": "2612.17246",
@@ -201,20 +216,6 @@
       "is_survey": false,
       "is_china": false,
       "score": 249
-    },
-    {
-      "id": "2612.04464",
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon sol",
-      "link": "https://arxiv.org/abs/2612.04464",
-      "upvotes": 81,
-      "hn_points": 0,
-      "citations": null,
-      "source": "HF Daily",
-      "pub": "2026-12-01",
-      "is_survey": false,
-      "is_china": false,
-      "score": 243
     },
     {
       "id": "2612.12838",
@@ -251,12 +252,12 @@
       "link": "https://arxiv.org/abs/2612.07395",
       "upvotes": 58,
       "hn_points": 0,
-      "citations": 2,
+      "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-03",
       "is_survey": false,
       "is_china": true,
-      "score": 210.0
+      "score": 209
     },
     {
       "id": "2612.00568",
@@ -265,7 +266,7 @@
       "link": "https://arxiv.org/abs/2612.00568",
       "upvotes": 38,
       "hn_points": 82,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily+HN",
       "pub": "2026-12-04",
       "is_survey": false,
@@ -289,7 +290,7 @@
     {
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "link": "https://arxiv.org/abs/2509.24372",
-      "hn_points": 182,
+      "hn_points": 183,
       "id": "2509.24372",
       "upvotes": 0,
       "citations": null,
@@ -298,7 +299,7 @@
       "pub": "2026-12-11",
       "is_survey": false,
       "is_china": false,
-      "score": 182
+      "score": 183
     },
     {
       "id": "2612.15631",
@@ -347,14 +348,14 @@
       "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
       "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly",
       "link": "https://arxiv.org/abs/2612.11712",
-      "upvotes": 57,
+      "upvotes": 58,
       "hn_points": 0,
       "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-06",
       "is_survey": false,
       "is_china": false,
-      "score": 171
+      "score": 174
     },
     {
       "id": "2612.11533",
@@ -419,7 +420,7 @@
       "link": "https://arxiv.org/abs/2612.13082",
       "upvotes": 48,
       "hn_points": 0,
-      "citations": null,
+      "citations": 0,
       "source": "HF Daily",
       "pub": "2026-12-08",
       "is_survey": false,
@@ -460,7 +461,7 @@
       "hn_points": 140,
       "id": "2510.18203",
       "upvotes": 0,
-      "citations": null,
+      "citations": 0,
       "abstract": "",
       "source": "HN",
       "pub": "2026-11-18",
