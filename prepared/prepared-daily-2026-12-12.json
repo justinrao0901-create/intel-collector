@@ -95,7 +95,7 @@
           "word_count": 145
         },
         {
-          "id": 1070,
+          "id": 1068,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -111,21 +111,6 @@
         },
         {
           "id": 1071,
-          "source": "Artificial Analysis",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "OpenAI&#x27;s GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
-          "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "content": "OpenAI&#x27;s GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task | Artificial Analysis Artificial Analysis K All articles December 11, 2026 OpenAI&#x27;s GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task See model page OpenAI&#x27;s GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request Key takeaways: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62) ➤ Efficient on cost and tokens: Four of its effort levels sit on the Cost per Task Pareto frontier. At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens ➤ Leading in science and knowledge work: GPT-6.3 Astra leads Terminal-Bench-Science 0.1 at 83%, and its AA-Briefcase Elo rises 113 points",
-          "pub_date": "2026-12-11",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1199
-        },
-        {
-          "id": 1073,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -155,7 +140,7 @@
           "word_count": 746
         },
         {
-          "id": 42,
+          "id": 43,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -170,7 +155,7 @@
           "word_count": 1200
         },
         {
-          "id": 44,
+          "id": 45,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -183,6 +168,21 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
+        },
+        {
+          "id": 46,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+          "link": "https://arxiv.org/abs/2612.16400",
+          "content": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a natural-language belief about the environment and task progress, inferred from past actions and observations, and uses it to assess each retrieved skill's applicability and utility and to adapt its useful content into execution guidance. As an inference framework, B-MEM achieves the highest success rates among the compared methods on ALFWorld and WebShop while using the fewest environment steps on average. When used to train agents through reinforcement learning, B-MEM achieves state-of-the-art performance, reaching an average success rate of 98.8\\% on ALFWorld and a score of 90.3 on WebShop. Integrated into a production-grade CLI agent, B-MEM also improves performance on SkillsBench with skil",
+          "pub_date": "2026-12-09T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1085,
-      "total_valid": 762,
+      "total_raw": 1082,
+      "total_valid": 760,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1425,
+          "id": 1418,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 1428,
+          "id": 1421,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 1434,
+          "id": 1427,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 1200
         },
         {
-          "id": 1345,
+          "id": 1340,
           "source": "Nature Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 332
         },
         {
-          "id": 1346,
+          "id": 1341,
           "source": "Nature Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 331
         },
         {
-          "id": 1659,
+          "id": 1651,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 314
         },
         {
-          "id": 1546,
+          "id": 1539,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 216
         },
         {
-          "id": 1561,
+          "id": 1553,
           "source": "Nature Rev Drug Discovery",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 140
         },
         {
-          "id": 1508,
+          "id": 1501,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 403
         },
         {
-          "id": 1450,
+          "id": 1443,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 341
         },
         {
-          "id": 1448,
+          "id": 1441,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 290
         },
         {
-          "id": 1149,
+          "id": 1144,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 169
         },
         {
-          "id": 1303,
+          "id": 1298,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 172
         },
         {
-          "id": 1305,
+          "id": 1300,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 111
         },
         {
-          "id": 1214,
+          "id": 1209,
           "source": "NEJM",
           "section": "vaccine",
           "tier": "T1",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 638,
-      "total_valid": 439,
+      "total_raw": 633,
+      "total_valid": 435,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1755,
+          "id": 1746,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 332
         },
         {
-          "id": 1766,
+          "id": 1757,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 291
         },
         {
-          "id": 1757,
+          "id": 1748,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 223
         },
         {
-          "id": 1749,
+          "id": 1740,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 54
         },
         {
-          "id": 1815,
+          "id": 1806,
           "source": "Cell Systems",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 317
         },
         {
-          "id": 1853,
+          "id": 1843,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1854,
+          "id": 1844,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1856,
+          "id": 1846,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 1822,
+          "id": 1813,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 1042
         },
         {
-          "id": 1895,
+          "id": 1880,
           "source": "Nature Reviews Bioengineering",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 601
         },
         {
-          "id": 1896,
+          "id": 1881,
           "source": "Nature Reviews Bioengineering",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 467
         },
         {
-          "id": 1823,
+          "id": 1814,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -619,14 +619,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 204,
-      "total_valid": 41,
+      "total_raw": 197,
+      "total_valid": 40,
       "total_candidates": 12
     },
     "cross": {
       "candidates": [
         {
-          "id": 1815,
+          "id": 1806,
           "source": "Cell Systems",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 317
         },
         {
-          "id": 1659,
+          "id": 1651,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 314
         },
         {
-          "id": 1928,
+          "id": 1914,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 205
         },
         {
-          "id": 1129,
+          "id": 1124,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 194
         },
         {
-          "id": 1932,
+          "id": 1918,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 411
         },
         {
-          "id": 1249,
+          "id": 1244,
           "source": "Cell",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 315
         },
         {
-          "id": 1141,
+          "id": 1136,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +731,7 @@
           "word_count": 240
         },
         {
-          "id": 1145,
+          "id": 1140,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +746,7 @@
           "word_count": 176
         },
         {
-          "id": 1792,
+          "id": 1783,
           "source": "Metabolic Engineering",
           "section": "cross",
           "tier": "T1",
@@ -761,7 +761,7 @@
           "word_count": 130
         },
         {
-          "id": 1519,
+          "id": 1512,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -782,13 +782,13 @@
         "max": 5
       },
       "total_raw": 58,
-      "total_valid": 54,
+      "total_valid": 53,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1707,
+          "id": 1699,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 1708,
+          "id": 1700,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 1709,
+          "id": 1701,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1973,
+          "id": 1959,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +860,7 @@
           "word_count": 124
         },
         {
-          "id": 1936,
+          "id": 1923,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +875,7 @@
           "word_count": 482
         },
         {
-          "id": 1940,
+          "id": 1927,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +890,7 @@
           "word_count": 443
         },
         {
-          "id": 1941,
+          "id": 1928,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -905,22 +905,7 @@
           "word_count": 464
         },
         {
-          "id": 1945,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "ING Plans Q1 Launch for AI Assistant That Executes Customer Payments",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/",
-          "content": "ING is set to roll out in its home market of the Netherlands an artificial intelligence assistant that will carry out transactions such as payments for customers, Pinar Abay, head of retail, market leaders, and challengers and growth markets, told Bloomberg in a report published Friday (Dec. 11). “Our conversational bank will do transactions for you — so [&#8230;] The post ING Plans Q1 Launch for AI Assistant That Executes Customer Payments appeared first on PYMNTS.com .",
-          "pub_date": "Fri, 11 Dec 2026 17:18:02 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 475
-        },
-        {
-          "id": 1970,
+          "id": 1956,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +920,7 @@
           "word_count": 359
         },
         {
-          "id": 1947,
+          "id": 1933,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +935,7 @@
           "word_count": 162
         },
         {
-          "id": 1952,
+          "id": 1938,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +950,7 @@
           "word_count": 185
         },
         {
-          "id": 1968,
+          "id": 1954,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +965,7 @@
           "word_count": 257
         },
         {
-          "id": 1953,
+          "id": 1939,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +980,7 @@
           "word_count": 192
         },
         {
-          "id": 1965,
+          "id": 1951,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +995,7 @@
           "word_count": 212
         },
         {
-          "id": 1985,
+          "id": 1971,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -1025,7 +1010,22 @@
           "word_count": 132
         },
         {
-          "id": 1937,
+          "id": 1922,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
+          "link": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/",
+          "content": "OpenAI has introduced GPT-6.3 Astra, its new flagship model that is the company’s first to perceive motion and sound directly, according to a Friday (Dec. 11) press release. “This allows it to understand how speech, audio and action fit together, picking up on details that a transcript or still frames would miss,” OpenAI said in the release. GPT-6.3 Astra [&#8230;] The post OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound appeared first on PYMNTS.com .",
+          "pub_date": "Fri, 11 Dec 2026 23:07:54 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 474
+        },
+        {
+          "id": 1924,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1040,7 +1040,7 @@
           "word_count": 447
         },
         {
-          "id": 1938,
+          "id": 1925,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1055,7 +1055,7 @@
           "word_count": 414
         },
         {
-          "id": 1948,
+          "id": 1934,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -1070,7 +1070,7 @@
           "word_count": 113
         },
         {
-          "id": 1949,
+          "id": 1935,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -1085,7 +1085,7 @@
           "word_count": 131
         },
         {
-          "id": 1950,
+          "id": 1936,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -1111,9 +1111,9 @@
     }
   },
   "meta": {
-    "total_raw": 2008,
-    "dup": 611,
-    "nocontent": 122,
-    "noise": 5
+    "total_raw": 1994,
+    "dup": 603,
+    "nocontent": 121,
+    "noise": 6
   }
 }
