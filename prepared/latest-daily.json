@@ -35,7 +35,7 @@
           "word_count": 65
         },
         {
-          "id": 495,
+          "id": 88,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -50,7 +50,7 @@
           "word_count": 781
         },
         {
-          "id": 506,
+          "id": 99,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -110,7 +110,7 @@
           "word_count": 1200
         },
         {
-          "id": 481,
+          "id": 74,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -125,7 +125,7 @@
           "word_count": 100
         },
         {
-          "id": 516,
+          "id": 109,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -140,49 +140,49 @@
           "word_count": 1193
         },
         {
-          "id": 66,
-          "source": "arXiv cs.AI",
+          "id": 57,
+          "source": "Sequoia Capital",
           "section": "ai",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-          "link": "https://arxiv.org/abs/2612.15599",
-          "content": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experiment design from the social sciences, and decompose the evaluation designs in these papers into 46 distinct dimensions along which the studies exhibit considerable variation. We then run 762 counterfactual evaluations by combinatorially varying the evaluation design choices from these original papers to see how conclusions shift under the reasonable alternatives adopted in other papers. We find that results are remarkably fragile: a different design choice changes the conclusion from the reproduc",
-          "pub_date": "Sat, 12 Dec 2026 00:00:00 -0500",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem",
+          "link": "https://www.sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem",
+          "content": "Demis Hassabis, Max Jaderberg and their team are on a mission to improve human health by solving disease with AI.",
+          "pub_date": "Fri, 04 Dec 2026 00:00:00 -0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1200
+          "word_count": 113
         },
         {
-          "id": 68,
-          "source": "arXiv cs.AI",
+          "id": 18,
+          "source": "Microsoft AI Blog",
           "section": "ai",
           "tier": "T1",
-          "priority": 6,
-          "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-          "link": "https://arxiv.org/abs/2612.15631",
-          "content": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coeff",
-          "pub_date": "Sat, 12 Dec 2026 00:00:00 -0500",
+          "priority": 3,
+          "title": "Microsoft On The Issues",
+          "link": "https://blogs.microsoft.com/on-the-issues/",
+          "content": "News and perspectives on legal, public policy and citizenship topics",
+          "pub_date": "2026-12-08",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1200
+          "word_count": 68
         },
         {
-          "id": 70,
-          "source": "arXiv cs.AI",
+          "id": 21,
+          "source": "NVIDIA Blog",
           "section": "ai",
           "tier": "T1",
-          "priority": 6,
-          "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-          "link": "https://arxiv.org/abs/2612.15697",
-          "content": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of co-design at the architectural level. The harness dynamically programs specialized sub-models that turn arbitrary information into Activation Contexts: latent values written into the model as input-layer embeddings, hidden-layer residuals or directly ingested key-value (KV) pairs. Previously elided or summarized information can then be efficiently made visible to the model without overflowing its context window. We evaluate Activation Contexts on four workloads to show their ability to preserve information with fewer tokens. In all four, the model itself stays frozen; only its inputs are trained. In retrieval question answering, it matches or exceeds text accuracy with 9-19$\\times$ fewer to",
-          "pub_date": "Sat, 12 Dec 2026 00:00:00 -0500",
+          "priority": 3,
+          "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+          "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+          "content": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [&#8230;]",
+          "pub_date": "Mon, 07 Dec 2026 23:05:46 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1200
+          "word_count": 367
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 558,
-      "total_valid": 444,
+      "total_raw": 151,
+      "total_valid": 46,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 880,
+          "id": 470,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 878,
+          "id": 468,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1165
         },
         {
-          "id": 869,
+          "id": 459,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 1075
         },
         {
-          "id": 971,
+          "id": 561,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 213
         },
         {
-          "id": 792,
+          "id": 382,
           "source": "Nature Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 195
         },
         {
-          "id": 945,
+          "id": 535,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 407
         },
         {
-          "id": 962,
+          "id": 552,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 369
         },
         {
-          "id": 966,
+          "id": 556,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -317,22 +317,7 @@
           "word_count": 365
         },
         {
-          "id": 1030,
-          "source": "BioPharma Dive",
-          "section": "vaccine",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
-          "link": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
-          "content": "Voyager&rsquo;s &ldquo;VY7523,&rdquo; a tau-directed antibody, didn&rsquo;t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that&rsquo;s just entered human testing.",
-          "pub_date": "Thu, 10 Dec 2026 11:58:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 214
-        },
-        {
-          "id": 577,
+          "id": 159,
           "source": "FDA 审批动态",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +332,22 @@
           "word_count": 345
         },
         {
-          "id": 1043,
+          "id": 620,
+          "source": "BioPharma Dive",
+          "section": "vaccine",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+          "link": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+          "content": "Voyager&rsquo;s &ldquo;VY7523,&rdquo; a tau-directed antibody, didn&rsquo;t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that&rsquo;s just entered human testing.",
+          "pub_date": "Thu, 10 Dec 2026 11:58:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 214
+        },
+        {
+          "id": 633,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -362,64 +362,64 @@
           "word_count": 1200
         },
         {
-          "id": 1126,
+          "id": 714,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "呼吸道病毒免疫接种建议",
-          "link": "https://www.vaccine.vip/respiratory-virus-immunization-recommendations/",
-          "content": "Respiratory Virus Immunization Recommendations &#038;nb",
-          "pub_date": "Sat, 12 Dec 2026 14:04:59 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 55
-        },
-        {
-          "id": 1133,
-          "source": "疫苗网",
-          "section": "vaccine",
-          "tier": "T2",
-          "priority": 5,
-          "title": "疫苗情报报告：12月2日至8日",
-          "link": "https://www.vaccine.vip/the-vaccine-intelligence-report-december-2-8/",
-          "content": "The Vaccine Intelligence Report: December 2-8 疫苗情报",
-          "pub_date": "Sat, 12 Dec 2026 08:26:30 +0000",
+          "title": "美国儿科医生呼吁在麻疹疫情广泛爆发之际，为更多婴儿尽早接种麻疹疫苗",
+          "link": "https://www.vaccine.vip/us-pediatricians-urge-early-measles-shots-for-more-infants-amid-widespread-outbreaks/",
+          "content": "US Pediatricians Urge Early Measles Shots for More",
+          "pub_date": "Sun, 13 Dec 2026 08:35:00 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 1135,
+          "id": 717,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "欧洲药品管理局人用药品委员会通过积极意见，建议批准 Moderna 公司 mRNA 季节性流感疫苗 mFLUSIVA 上市。",
-          "link": "https://www.vaccine.vip/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine/",
-          "content": "European Medicines Agency&#8217;s Committee for Me",
-          "pub_date": "Sat, 12 Dec 2026 08:07:11 +0000",
+          "title": "我如何应对呼吸道疾病（和麻疹）季节",
+          "link": "https://www.vaccine.vip/how-i-navigate-the-respiratory-and-measles-season/",
+          "content": "How I navigate the respiratory (and measles) seaso",
+          "pub_date": "Sun, 13 Dec 2026 07:48:40 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 685,
-          "source": "The Lancet",
+          "id": 718,
+          "source": "疫苗网",
+          "section": "vaccine",
+          "tier": "T2",
+          "priority": 5,
+          "title": "尼日利亚北部登革热疫情激增",
+          "link": "https://www.vaccine.vip/dengue-spikes-in-northern-nigeria/",
+          "content": "Dengue spikes in northern Nigeria 10月份赞法拉州爆发登革热疫情，",
+          "pub_date": "Sun, 13 Dec 2026 07:10:07 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 50
+        },
+        {
+          "id": 670,
+          "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
           "priority": 2,
-          "title": "[Department of Error] Department of Error",
-          "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02470-0/fulltext?rss=yes",
-          "content": "Caskey FJ, Worthington J, Liu Y, et al. Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial. Lancet 2026; 408: 2540–52—In the Methods section of the Summary of this Article, the second sentence should read “Eligible patients had an estimated glomerular filtration rate below 15 mL/min per 1·73 m2, confirmed by at least one confirmatory reading in the 12 months preceding consent that was not due to acute kidney injury, and were either aged 80 years or older, or aged 65–79 years with a WHO performance status of at least 3 or a Davies comorbidity score of at least 2.” In figure 2, the upper limit of the adjusted mean difference in quality-adjusted life-years (95% CI) for estimated glomerular filtration rate decline greater than 5 mL/min per year should read 0·17.",
-          "pub_date": "2026-12-12",
+          "title": "High-dose HDM exposure promotes type 2 memory B-cell IgG4 production in allergic rhinitis tonsil organoids",
+          "link": "https://www.nature.com/articles/s41467-026-79946-z",
+          "content": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79946-z Intratonsillar immunotherapy (ITIT) has been shown to be a potential therapy for allergic rhinitis. In this study, the authors culture in vitro human tonsillar organoids with HDM allergen and analyse single-cell and B cell responses to show that therapeutically relevant high-dose HDM exposure induces a tolerogenic microenvironment and redirects type 2 memory B cells toward IgG4-producing plasmablasts, supporting local allergen desensitization.",
+          "pub_date": "2026-12-13",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 998
+          "word_count": 537
         }
       ],
       "quota": {
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 586,
-      "total_valid": 398,
+      "total_raw": 582,
+      "total_valid": 389,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1159,
+          "id": 748,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 54
         },
         {
-          "id": 1190,
+          "id": 779,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 223
         },
         {
-          "id": 1188,
+          "id": 777,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 200
         },
         {
-          "id": 1228,
+          "id": 817,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 193
         },
         {
-          "id": 1174,
+          "id": 763,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 55
         },
         {
-          "id": 1168,
+          "id": 757,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 54
         },
         {
-          "id": 1267,
+          "id": 856,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1269,
+          "id": 858,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 1270,
+          "id": 859,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 1200
         },
         {
-          "id": 1244,
+          "id": 833,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 1200
         },
         {
-          "id": 1245,
+          "id": 834,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 1200
         },
         {
-          "id": 1247,
+          "id": 836,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -626,7 +626,52 @@
     "cross": {
       "candidates": [
         {
-          "id": 1276,
+          "id": 666,
+          "source": "Nature Communications",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity",
+          "link": "https://www.nature.com/articles/s41467-026-80222-3",
+          "content": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80222-3 The authors developed a synthetic platform that enables rapid generation of tigilanol tiglate analogues through selective modification of its two acyl groups, producing a library of 100 compounds. Structure-activity relationship studies identified analogues with up to 9-fold higher anticancer activity and 6-fold greater HIV latency-reversing activity, highlighting the potential of this approach for terpenoid drug development.",
+          "pub_date": "2026-12-13",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 519
+        },
+        {
+          "id": 671,
+          "source": "Nature Communications",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Graph-based data-driven discovery of interpretable symbolic models for corona-induced noise and radio interference in high-voltage transmission lines",
+          "link": "https://www.nature.com/articles/s41467-026-80133-3",
+          "content": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80133-3 A graph-based model discovery framework with monotonicity constraints discovers compact formulas from experimental data, improving predictions of audible noise and radio interference from high-voltage transmission lines.",
+          "pub_date": "2026-12-13",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 310
+        },
+        {
+          "id": 669,
+          "source": "Nature Communications",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Adult restoration of Shank2 rescues sociability via synaptic phosphoproteomic remodeling and posterior parietal network recovery",
+          "link": "https://www.nature.com/articles/s41467-026-79715-y",
+          "content": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79715-y Yeo et al. show that restoring the autism-linked gene Shank2 in adult male mice rescues social behavior, accompanied by recovery of synaptic protein phosphorylation and brain-wide functional connectivity.",
+          "pub_date": "2026-12-13",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 294
+        },
+        {
+          "id": 865,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +686,7 @@
           "word_count": 1200
         },
         {
-          "id": 791,
+          "id": 381,
           "source": "Nature Medicine",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +701,7 @@
           "word_count": 213
         },
         {
-          "id": 1159,
+          "id": 748,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +716,7 @@
           "word_count": 54
         },
         {
-          "id": 696,
+          "id": 286,
           "source": "Cell",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +731,7 @@
           "word_count": 315
         },
         {
-          "id": 593,
+          "id": 175,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +746,7 @@
           "word_count": 240
         },
         {
-          "id": 597,
+          "id": 179,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +761,7 @@
           "word_count": 176
         },
         {
-          "id": 622,
+          "id": 204,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -729,51 +774,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 304
-        },
-        {
-          "id": 1366,
-          "source": "Nature Methods",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "When nothing really matters",
-          "link": "https://www.nature.com/articles/s41592-026-03419-w",
-          "content": "Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03419-w Zero can be the most important result in a biological experiment, yet a bar with no height or a bubble with no area disappears. How can we make such measurements visible in a data visualization?",
-          "pub_date": "2026-12-09",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 277
-        },
-        {
-          "id": 1367,
-          "source": "Nature Methods",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation",
-          "link": "https://www.nature.com/articles/s41592-026-03417-y",
-          "content": "Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03417-y AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation",
-          "pub_date": "2026-12-09",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 233
-        },
-        {
-          "id": 1294,
-          "source": "Nucleic Acids Research",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "UniOP: universal operon prediction for high-throughput prokaryotic (meta-)genomic data",
-          "link": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1324/9201564?rss=1",
-          "content": "Abstract The study of metagenomic and genomic sequences is challenging due to the severe lack of functional annotations. Predicting operons, groups of functionally related genes transcribed as single unit, is critical for bridging this gap. However, existing methods often rely on supervised training, comparative genomics, or external annotations, making them inapplicable to poorly characterized genomes, particularly phylogenetically distant and metagenome-assembled genomes (MAGs). Here, we present UniOP, a fully unsupervised Bayesian framework that infers operon structure directly from intergenic distance distributions within the target genome, requiring no external information or species-specific assumptions. UniOP consistently outperforms state-of-the-art methods on both complete genomes and fragmented MAGs, remaining robust performance across diverse prokaryotes and insensitive to genome fragmentation. Moreover, UniOP completes operon prediction for a typical genome (~5000 genes) in under 2 s. UniOP is thus an accurate, unbiased, and practical tool for operon prediction, well suited for large-scale and annotation-sparse genomic and metagenomic data.",
-          "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1170
         }
       ],
       "quota": {
@@ -781,52 +781,52 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 52,
-      "total_valid": 43,
+      "total_raw": 49,
+      "total_valid": 40,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1125,
+          "id": 714,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "医生希望患者了解的肺炎知识",
-          "link": "https://www.vaccine.vip/what-doctors-want-patients-to-know-about-pneumonia/",
-          "content": "What doctors want patients to know about pneumonia",
-          "pub_date": "Sat, 12 Dec 2026 14:09:36 +0000",
+          "title": "美国儿科医生呼吁在麻疹疫情广泛爆发之际，为更多婴儿尽早接种麻疹疫苗",
+          "link": "https://www.vaccine.vip/us-pediatricians-urge-early-measles-shots-for-more-infants-amid-widespread-outbreaks/",
+          "content": "US Pediatricians Urge Early Measles Shots for More",
+          "pub_date": "Sun, 13 Dec 2026 08:35:00 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 1126,
+          "id": 715,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "呼吸道病毒免疫接种建议",
-          "link": "https://www.vaccine.vip/respiratory-virus-immunization-recommendations/",
-          "content": "Respiratory Virus Immunization Recommendations &#038;nb",
-          "pub_date": "Sat, 12 Dec 2026 14:04:59 +0000",
+          "title": "疟疾疫苗（RTS,S和R21）",
+          "link": "https://www.vaccine.vip/malaria-vaccines-rtss-and-r21-9-december-2026/",
+          "content": "&#160; 2026年12月9日 &#124; 问答 疟疾情况如何？谁的风险最大？ 尽管取得了进展，但疟疾仍",
+          "pub_date": "Sun, 13 Dec 2026 08:27:53 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 55
         },
         {
-          "id": 1127,
+          "id": 717,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "维生素K针 对话实录",
-          "link": "https://www.vaccine.vip/the-vitamin-k-shot-conversation/",
-          "content": "@unbiasedscipod I @drhigginsmd I @funsizeimmuninja",
-          "pub_date": "Sat, 12 Dec 2026 13:45:59 +0000",
+          "title": "我如何应对呼吸道疾病（和麻疹）季节",
+          "link": "https://www.vaccine.vip/how-i-navigate-the-respiratory-and-measles-season/",
+          "content": "How I navigate the respiratory (and measles) seaso",
+          "pub_date": "Sun, 13 Dec 2026 07:48:40 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -845,7 +845,22 @@
     "payment": {
       "candidates": [
         {
-          "id": 1372,
+          "id": 964,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust",
+          "link": "https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "How are financial institutions combatting increasingly complex trade-based financial crime?",
+          "pub_date": "Tue, 19 Jan 2027 15:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 91
+        },
+        {
+          "id": 961,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +875,7 @@
           "word_count": 474
         },
         {
-          "id": 1374,
+          "id": 963,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -873,36 +888,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 447
-        },
-        {
-          "id": 1375,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Meta Boots $10 Billion Instinct From WhatsApp",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
-          "content": "Anyone who texts Instinct on WhatsApp to rebook a flight or find a dinner table will get no reply after Monday (Dec. 14). Meta is removing Instinct, a personal artificial intelligence agent that people text or call to handle bookings and other personal tasks, from WhatsApp in most markets that day. The AI agent stays [&#8230;] The post Meta Boots $10 Billion Instinct From WhatsApp appeared first on PYMNTS.com .",
-          "pub_date": "Fri, 11 Dec 2026 21:39:08 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 414
-        },
-        {
-          "id": 1376,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "November IT Outages Pushed Costco Members to Stockpile Emergency Supplies",
-          "link": "https://www.pymnts.com/earnings/2026/november-it-outages-pushed-costco-members-to-stockpile-emergency-supplies/",
-          "content": "Costco members stocking up on emergency items helped drive up the company’s comparable sales during the quarter ended Nov. 22, Chief Financial Officer Gary Millerchip said Thursday (Dec. 10) during an earnings call. Costco’s comparable sales for the quarter, excluding gas inflation, rose 7.7%, according to a supplemental information presentation released Thursday. Millerchip said during [&#8230;] The post November IT Outages Pushed Costco Members to Stockpile Emergency Supplies appeared first on PYMNTS.com .",
-          "pub_date": "Fri, 11 Dec 2026 20:56:46 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 513
         }
       ],
       "quota": {
@@ -910,15 +895,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 36,
-      "total_valid": 4,
-      "total_candidates": 4
+      "total_raw": 35,
+      "total_valid": 3,
+      "total_candidates": 3
     }
   },
   "meta": {
-    "total_raw": 1403,
-    "dup": 393,
-    "nocontent": 118,
+    "total_raw": 991,
+    "dup": 380,
+    "nocontent": 126,
     "noise": 6
   }
 }
