@@ -55,6 +55,21 @@
           "section": "ai",
           "tier": "T2",
           "priority": 5,
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "content": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+          "pub_date": "2026-12-13T23:45:15+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 549
+        },
+        {
+          "id": 89,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
           "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
           "content": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn't expose the exact version of t",
@@ -125,7 +140,7 @@
           "word_count": 69
         },
         {
-          "id": 89,
+          "id": 90,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -168,21 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 71
-        },
-        {
-          "id": 94,
-          "source": "Simon Willison",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Unpatched critical vulnerabilities in orjson",
-          "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-          "content": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. Tags: json , python , security",
-          "pub_date": "2026-12-11T08:30:19+00:00",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 686
         }
       ],
       "quota": {
@@ -190,8 +190,8 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 149,
-      "total_valid": 38,
+      "total_raw": 150,
+      "total_valid": 39,
       "total_candidates": 12
     },
     "vaccine": {
@@ -302,7 +302,7 @@
           "word_count": 346
         },
         {
-          "id": 150,
+          "id": 151,
           "source": "Endpoints News",
           "section": "vaccine",
           "tier": "T2",
@@ -427,8 +427,8 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 575,
-      "total_valid": 369,
+      "total_raw": 574,
+      "total_valid": 368,
       "total_candidates": 15
     },
     "synbio": {
@@ -800,7 +800,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 951,
+          "id": 956,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +815,7 @@
           "word_count": 171
         },
         {
-          "id": 947,
+          "id": 951,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +830,7 @@
           "word_count": 508
         },
         {
-          "id": 954,
+          "id": 959,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -850,6 +850,66 @@
           "section": "payment",
           "tier": "T2",
           "priority": 4,
+          "title": "OpenAI Revenue Goals Lag After Cool Reaction to Older Model",
+          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-revenue-goals-lag-after-cool-reaction-to-older-model/",
+          "content": "OpenAI’s revenue goals lagged across almost every segment of the company’s business in November. That’s according to a report Friday (Dec. 11) from The Wall Street Journal (WSJ), which said this indicates how much the artificial intelligence startup was hurt by the tepid reaction to one of its most recent models. The company fell short [&#8230;] The post OpenAI Revenue Goals Lag After Cool Reaction to Older Model appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 00:58:43 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 447
+        },
+        {
+          "id": 947,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "OpenAI Won’t Reveal Consumer Hardware Device Before 2027",
+          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wont-reveal-consumer-hardware-device-before-2027/",
+          "content": "OpenAI is postponing the unveiling of its consumer hardware device until 2027. Although sales of the device were not expected until next year, the company now says it no longer intends to offer any sort of preview of the product in 2026, the company confirmed for Fortune in a Friday (Dec. 11) report. The report [&#8230;] The post OpenAI Won&#8217;t Reveal Consumer Hardware Device Before 2027 appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 00:42:15 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 425
+        },
+        {
+          "id": 949,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Computer Prices Jump 10.5% Amid Rising AI Demand",
+          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/computer-prices-jump-10-5-percent-amid-rising-ai-demand/",
+          "content": "The artificial intelligence industry’s demand for memory chips has reportedly driven up personal computer prices at the fastest rate ever. An analysis published Sunday (Dec. 13) by the Financial Times (FT) showed computer prices in the U.S. jumping 10.5% in the year to November. The increase was even sharpened in Europe, up 13% in the [&#8230;] The post Computer Prices Jump 10.5% Amid Rising AI Demand appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 00:10:59 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 435
+        },
+        {
+          "id": 952,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
+          "link": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank.",
+          "pub_date": "Mon, 14 Dec 2026 00:01:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 149
+        },
+        {
+          "id": 950,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
           "title": "Indian FinTech Navi Aims to Rise $323 Million With IPO",
           "link": "https://www.pymnts.com/news/investment-tracker/ipo/2026/indian-fintech-navi-aims-to-rise-323-million-with-ipo/",
           "content": "Indian FinTech Navi has filed for an initial public offering to raise up to $323.7 million. That’s according to a report Friday (Dec. 11) by Reuters, citing draft papers issued the previous day. Those papers say Navi intends to invest 12 billion rupees ($129.8 million) from proceeds in its unit Navi Finserv to shore up [&#8230;] The post Indian FinTech Navi Aims to Rise $323 Million With IPO appeared first on PYMNTS.com .",
@@ -858,6 +918,21 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 425
+        },
+        {
+          "id": 948,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Visa Reports 15% Jump in Black Friday Fraud Attempts",
+          "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/visa-reports-15-percent-jump-in-black-friday-fraud-attempts/",
+          "content": "Artificial intelligence has allowed scammers to step up their efforts during this year’s holiday shopping season. As The New York Times (NYT) reported Sunday (Dec. 13), AI tools have allowed scammers to target much larger paydays than before, planning automated campaigns around high-profile sales days like Black Friday. The report cited figures from Visa showing [&#8230;] The post Visa Reports 15% Jump in Black Friday Fraud Attempts appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 00:29:12 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 467
         }
       ],
       "quota": {
@@ -865,13 +940,13 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 29,
-      "total_valid": 4,
-      "total_candidates": 4
+      "total_raw": 34,
+      "total_valid": 9,
+      "total_candidates": 9
     }
   },
   "meta": {
-    "total_raw": 974,
+    "total_raw": 979,
     "dup": 400,
     "nocontent": 124,
     "noise": 6
