@@ -50,7 +50,7 @@
           "word_count": 108
         },
         {
-          "id": 88,
+          "id": 975,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -65,7 +65,7 @@
           "word_count": 549
         },
         {
-          "id": 89,
+          "id": 976,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -80,14 +80,14 @@
           "word_count": 1200
         },
         {
-          "id": 35,
+          "id": 36,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
-          "link": "https://arxiv.org/abs/2612.18324",
-          "content": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the respons",
+          "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+          "link": "https://arxiv.org/abs/2612.18922",
+          "content": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and noise inconsistencies in locally manipulated images or structural and frequency irregularities in AI-generated images, making them difficult to extend to other forgery scenarios. To address this limitation, we propose TRACER, a generalizable image forgery detection framework for diverse forgery forms. Our key insight is that forgery processes introduce anomalous deviations from real-image distributions, which we aim to capture jointly from fine-grained and logical views. Accordingly, TRACER adopts a dual-stream architecture that models each evidence view with a dedicated stream. To promote their collaboration, Bidirectional Evidence Sharing facilitates information exchange between streams, while Hybrid Layer Interaction controls where such exchange occurs across feature depths. Progressive Evidence Training then gradually activates cross-stream interaction. Across benchmarks covering seve",
           "pub_date": "2026-12-10T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -95,94 +95,94 @@
           "word_count": 1200
         },
         {
-          "id": 46,
+          "id": 39,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "How to Train a Frontier LLM-based ASR Model",
-          "link": "https://arxiv.org/abs/2612.15931",
-          "content": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performance. To address this gap in the literature, we build one such system end to end: CTC pre-training of the acoustic encoder, SFT of an adapter and language model decoder, and RL post-training of the decoder with GRPO. At each stage, we ablate and sweep the design space, reporting which architecture and training choices improve or degrade word error rate. The resulting model achieves SoTA performance on English ASR among competing systems in the 1-billion-parameter class.",
-          "pub_date": "2026-12-09T19:00:00.000Z",
+          "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+          "link": "https://arxiv.org/abs/2612.18769",
+          "content": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound. We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts l",
+          "pub_date": "2026-12-10T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 973
+          "word_count": 1200
         },
         {
-          "id": 44,
+          "id": 42,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-          "link": "https://arxiv.org/abs/2612.17284",
-          "content": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.",
-          "pub_date": "2026-12-09T19:00:00.000Z",
+          "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+          "link": "https://arxiv.org/abs/2612.18226",
+          "content": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. A cold start teaches the world model diverse text and code forms. During joint training, the agent keeps or revises each action based on world-model predictions, so the task outcome selects those that help the agent succeed. Unlike prior joint training, where the world model still reproduces the environment and gains only more training data from the improving agent, CoWISE lets it adapt what it expresses as the agent's abilities change. Since both roles share one backbone, the agent in turn internalizes the world model's abilities: beyond anticipating action outcomes, it also learns to locate important world information in real observations. With only 7B and 9B backbones, CoWISE outperforms all baselines and many frontier API-called models on four benchmarks. Analyses confirm both effects:",
+          "pub_date": "2026-12-10T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 857
+          "word_count": 1200
         },
         {
-          "id": 66,
-          "source": "Interconnects",
+          "id": 60,
+          "source": "arXiv cs.CL",
           "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "My recent talks on the state of post-training & open models",
-          "link": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-          "content": "Some things I&#8217;ve spent a lot of time on in the last few months.",
-          "pub_date": "Mon, 30 Nov 2026 14:15:28 GMT",
+          "tier": "T1",
+          "priority": 6,
+          "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+          "link": "https://arxiv.org/abs/2612.17348",
+          "content": "arXiv:2612.17348v1 Announce Type: new Abstract: Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first of ten candidates; GPQA Diamond has been reported to fix its answer the same way (Xu et al., 2026). If the answer never moves, the benchmark cannot distinguish a model that reads the request from one that always names the first candidate. Either would score well. We tested this by moving the correct tool through every list position. Four open-weight models, Qwen3-0.6B to Qwen3-4B, were evaluated on the 200 English requests that have a correct tool, once under free decoding and once restricted to the listed answers. However, the models do not fail in this way. With the correct tool last, they name the first-listed tool at most 7.5% of the time. The effect runs the other way: accuracy is lowest when the correct tool comes first, and moving it off the top raises accuracy in 7 of 8 model and decoding combinations, by as much as 23.3 points (95% CI [17.9, 28.6]) for Qwen3-0.",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 69
+          "word_count": 1200
         },
         {
-          "id": 90,
-          "source": "Simon Willison",
+          "id": 61,
+          "source": "arXiv cs.CL",
           "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-          "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-          "content": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesky",
-          "pub_date": "2026-12-12T23:54:53+00:00",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+          "link": "https://arxiv.org/abs/2612.17349",
+          "content": "arXiv:2612.17349v1 Announce Type: new Abstract: Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We evaluate four instruction-tuned models (Qwen 2.5-7B, Mistral 7B, Llama 3.1-8B, Gemma-2-9B) across four NLG tasks (summarisation, dialogue, data-to-text, simplification) and five quantization conditions (4-bit AWQ/GPTQ/GGUF, 2-bit GGUF, 16-bit baseline), measuring lexical accuracy (ROUGE), syntactic well-formedness (grammar error rate), factual consistency (AlignScore), and discourse/instruction-following (GPT-4o-mini judge). Across 92 conditions ($\\approx$500 samples each): (1) Friedman tests reject uniform degradation in 84% of model-task-bit-width combinations ($p < 0.05$); (2) factual consistency is more stable than grammar at 4-bit across all architectures (AlignScore mean change: $-1.8\\%$, $d = -0.355$; grammar degrades more in 18/27 cells, Bonferroni-corrected); (3) grammar direction is architecture-dependent: Qwen degrades ($+19.0\\%$) while Llama improves ($-12.8\\%$); (4) grammar impr",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 601
+          "word_count": 1200
         },
         {
-          "id": 69,
-          "source": "Latent Space",
+          "id": 62,
+          "source": "arXiv cs.CL",
           "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-          "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-          "content": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-          "pub_date": "Sat, 12 Dec 2026 01:57:00 GMT",
+          "tier": "T1",
+          "priority": 6,
+          "title": "DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks",
+          "link": "https://arxiv.org/abs/2612.17467",
+          "content": "arXiv:2612.17467v1 Announce Type: new Abstract: Softmax attention never assigns an exact zero, so every token mixes with every earlier one and each layer pulls representations toward a common average. We measure this pull with the Dobrushin coefficient $\\rho$ of each attention matrix ($\\rho<1$ means the layer contracts): dense attention contracts in every model we trained, most in the deepest (mean $\\rho=0.766\\pm0.004$ over 48 layers). To reduce this overlap without losing the distant context, we propose DSALT (Dynamic Sparse Attention with Landmark Tokens): each token attends to a local window whose size it predicts, plus a few distant landmark tokens chosen by a norm-based score, at a cost per token of $O((w+k)d)$ instead of $O(Ld)$. Distant tokens overlap only on the landmarks, and DSALT keeps $\\rho\\ge0.955$ in every layer of every model. A high $\\rho$ alone proves little: a sliding window has $\\rho=1$ because it never looks far. We thus replace the distant context with unrelated text: DSALT's predictions change and the sliding window's do not. We compare dense attention, DSALT, a sliding window, and a fixed-stride sparse Transformer in models trained from scratch at 4096 tokens",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 124
+          "word_count": 1200
         },
         {
-          "id": 63,
-          "source": "Interconnects",
+          "id": 210,
+          "source": "arXiv cs.AI",
           "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Advice for new people in ML",
-          "link": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-          "content": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
-          "pub_date": "Fri, 11 Dec 2026 14:29:50 GMT",
+          "tier": "T1",
+          "priority": 6,
+          "title": "LLMs as Automated Trading Strategy Generators",
+          "link": "https://arxiv.org/abs/2612.17405",
+          "content": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-executable code, and explores the solution space through an iterative reflect--debug--retest loop. We instantiate this framework in ATSG (Algorithmic Trading Strategy Generator). Given an asset ticker, ATSG produces a natural-language strategy, corresponding Python code, and a reproducible backtest report. The LLM is used during strategy design/code generation, but not during trading-time execution. Auditability is enhanced by exposing the rules, implementation, and execution results for inspection. We evaluate ATSG on 19 assets spanning equities,",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 71
+          "word_count": 1200
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 149,
-      "total_valid": 40,
+      "total_raw": 1034,
+      "total_valid": 733,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 450,
+          "id": 1339,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 484
         },
         {
-          "id": 453,
+          "id": 1342,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 348
         },
         {
-          "id": 455,
+          "id": 1344,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 255
         },
         {
-          "id": 552,
+          "id": 1441,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 197
         },
         {
-          "id": 523,
+          "id": 1412,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 431
         },
         {
-          "id": 474,
+          "id": 1363,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 353
         },
         {
-          "id": 534,
+          "id": 1423,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,37 @@
           "word_count": 346
         },
         {
-          "id": 150,
+          "id": 1496,
+          "source": "BioPharma Dive",
+          "section": "vaccine",
+          "tier": "T2",
+          "priority": 4,
+          "title": "The expanding role of testing in clinical trial design",
+          "link": "https://www.biopharmadive.com/spons/the-expanding-role-of-testing-in-clinical-trial-design/876521/",
+          "content": "Clinical trials are evolving fast. Is your testing strategy keeping up?",
+          "pub_date": "Mon, 14 Dec 2026 05:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 71
+        },
+        {
+          "id": 1036,
+          "source": "STAT News",
+          "section": "vaccine",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+          "link": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+          "content": "“Let’s start arguing less about vaccines, and start innovating more for the benefit of human health,” writes Invivyd’s Marc Elia.",
+          "pub_date": "Mon, 14 Dec 2026 09:30:00 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 129
+        },
+        {
+          "id": 1035,
           "source": "Endpoints News",
           "section": "vaccine",
           "tier": "T2",
@@ -317,7 +347,7 @@
           "word_count": 223
         },
         {
-          "id": 653,
+          "id": 1547,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -332,37 +362,37 @@
           "word_count": 459
         },
         {
-          "id": 656,
+          "id": 1549,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
           "priority": 2,
-          "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps",
-          "link": "https://www.nature.com/articles/s41467-026-80297-y",
-          "content": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80297-y Telomere-to-telomere genome assemblies provide a comprehensive view of human genetic variation, but current approaches often require multiple sequencing technologies. Here, the authors develop a Nanopore-only workflow that generates near-complete diploid genome assemblies, phased methylomes and three-dimensional genome maps at population scale.",
+          "title": "Laterally differentiated polymorphs: a route to multifunctional nanostructures",
+          "link": "https://www.nature.com/articles/s41467-026-80282-5",
+          "content": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80282-5 Magnetoelectric composites combine the non-volatility of magnetic ordering with electrical control, but incorporation of garnets has been challenging. Here the authors demonstrate a new nanostructure fabrication method capable of integrating magnetic garnets and ferroelectric perovskites into a magnetoelectric system.",
           "pub_date": "2026-12-14",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 436
+          "word_count": 409
         },
         {
-          "id": 655,
+          "id": 1544,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
           "priority": 2,
-          "title": "SMAD7 contributes to T cell resistance to TGF-β and development of type 1 diabetes",
-          "link": "https://www.nature.com/articles/s41467-026-80139-x",
-          "content": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80139-x In type-1 diabetes, autoreactive T cells have been reported to show reduced sensitivity to regulatory T cell (Treg)- mediated suppression. In the present study, the authors demonstrate that this resistance implicates reduced responsiveness to TGF-β and overexpression of the negative regulator of TGF-β signaling, Smad7.",
+          "title": "Interface-directed charge regulation enables efficient quantum dots/organic hybrid tandem LEDs",
+          "link": "https://www.nature.com/articles/s41467-026-80665-8",
+          "content": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80665-8 Near-infrared emitters are promising for imaging and communications, but hybrid tandem devices suffer from mismatched charge transport. Wang et al. engineered carrier transport and the charge-generation interface, achieving 35% peak external quantum efficiency.",
           "pub_date": "2026-12-14",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 410
+          "word_count": 351
         },
         {
-          "id": 706,
+          "id": 1597,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -377,7 +407,7 @@
           "word_count": 50
         },
         {
-          "id": 714,
+          "id": 1605,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -390,36 +420,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 50
-        },
-        {
-          "id": 715,
-          "source": "疫苗网",
-          "section": "vaccine",
-          "tier": "T2",
-          "priority": 5,
-          "title": "登革热疫苗如何帮助应对日益严重的全球威胁",
-          "link": "https://www.vaccine.vip/how-dengue-vaccines-could-help-to-tackle-a-growing-global-threat/",
-          "content": "How dengue vaccines could help to tackle a growing",
-          "pub_date": "Sun, 13 Dec 2026 07:04:02 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 50
-        },
-        {
-          "id": 270,
-          "source": "The Lancet",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "[Department of Error] Department of Error",
-          "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02470-0/fulltext?rss=yes",
-          "content": "Caskey FJ, Worthington J, Liu Y, et al. Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial. Lancet 2026; 408: 2540–52—In the Methods section of the Summary of this Article, the second sentence should read “Eligible patients had an estimated glomerular filtration rate below 15 mL/min per 1·73 m2, confirmed by at least one confirmatory reading in the 12 months preceding consent that was not due to acute kidney injury, and were either aged 80 years or older, or aged 65–79 years with a WHO performance status of at least 3 or a Davies comorbidity score of at least 2.” In figure 2, the upper limit of the adjusted mean difference in quality-adjusted life-years (95% CI) for estimated glomerular filtration rate decline greater than 5 mL/min per year should read 0·17.",
-          "pub_date": "2026-12-12",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 998
         }
       ],
       "quota": {
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 572,
-      "total_valid": 367,
+      "total_raw": 578,
+      "total_valid": 372,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 770,
+          "id": 1661,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 320
         },
         {
-          "id": 772,
+          "id": 1663,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 253
         },
         {
-          "id": 812,
+          "id": 1703,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 243
         },
         {
-          "id": 850,
+          "id": 1741,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 852,
+          "id": 1743,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 847,
+          "id": 1738,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1199
         },
         {
-          "id": 819,
+          "id": 1710,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 820,
+          "id": 1711,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 828,
+          "id": 1719,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -581,7 +581,37 @@
     "cross": {
       "candidates": [
         {
-          "id": 523,
+          "id": 1548,
+          "source": "Nature Communications",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Bio-inspired compound eyes for autonomous multimodal endoscopic palpation",
+          "link": "https://www.nature.com/articles/s41467-026-80909-7",
+          "content": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80909-7 Characterizing abnormalities during minimally invasive surgery remains challenging. Here, the authors present a multimodal system that combines wide-angle imaging, 3D reconstruction and mechanical mapping to support autonomous surface inclusion detection",
+          "pub_date": "2026-12-14",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 344
+        },
+        {
+          "id": 1543,
+          "source": "Nature Communications",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Adaptive and regenerative myelination engage distinct clonal oligodendrocyte generation routes in the developing zebrafish central nervous system",
+          "link": "https://www.nature.com/articles/s41467-026-79875-x",
+          "content": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-79875-x Whether remyelination recapitulates developmental myelination remains unclear. Here, the authors show that regenerative myelination engages an additional, proliferation-independent route of OPC recruitment that is absent under healthy conditions.",
+          "pub_date": "2026-12-14",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 336
+        },
+        {
+          "id": 1412,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -596,7 +626,7 @@
           "word_count": 431
         },
         {
-          "id": 942,
+          "id": 1833,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -611,7 +641,7 @@
           "word_count": 277
         },
         {
-          "id": 183,
+          "id": 1071,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +656,7 @@
           "word_count": 254
         },
         {
-          "id": 943,
+          "id": 1834,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +671,7 @@
           "word_count": 233
         },
         {
-          "id": 221,
+          "id": 1109,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +686,7 @@
           "word_count": 231
         },
         {
-          "id": 177,
+          "id": 1065,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +701,7 @@
           "word_count": 193
         },
         {
-          "id": 873,
+          "id": 1764,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +716,7 @@
           "word_count": 1170
         },
         {
-          "id": 863,
+          "id": 1754,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -699,36 +729,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1120
-        },
-        {
-          "id": 357,
-          "source": "JAMA",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Idiosyncratic Drug-Induced Liver Injury",
-          "link": "https://jamanetwork.com/journals/jama/fullarticle/2856289",
-          "content": "This JAMA Insights examines idiosyncratic drug-induced liver injury, liver damage caused by medications or supplements, including its causative agents, risk factors, and treatment.",
-          "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 180
-        },
-        {
-          "id": 620,
-          "source": "Derek Lowe In the Pipeline",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Vintage Mistakes",
-          "link": "https://www.science.org/content/blog-post/vintage-mistakes",
-          "content": "This Nature article dives into a topic that’s always been divisive and is becoming more so all the time: what happens when a paper gets retracted? Does its full text still stay up on the journal website and other archives? Is it still searchable (and still fodder for AI/ML mining)? Can it still be cited? OK, now let’s go a step further. What if that paper has been in the literature for years when it turns out to be invalid? You have all those questions, and you can add some more: what about the citations that it has accumulated? The times it has been mentioned in review articles? Or how such publications and their faked data and conclusions can resurface using modern database searches? As many will have had cause to appreciate, just getting current bullshit retracted is already hard enough - now imagine trying to so something about it when everyone involved is dead. The article mentions the specific example of Vishwa Jit Gupta, who published hundreds of fraudulent papers about Himalayan fossils and geology in the 1960s, 70s, and 80s. Collections sites he mentioned repeated simply don’t exist, and fossils supposedly collected there (whose photographs appear in the papers) were often",
-          "pub_date": "2026-11-18T03:29:57Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         }
       ],
       "quota": {
@@ -736,14 +736,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 39,
-      "total_valid": 30,
+      "total_raw": 46,
+      "total_valid": 37,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 702,
+          "id": 1593,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 703,
+          "id": 1594,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 705,
+          "id": 1596,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -800,22 +800,97 @@
     "payment": {
       "candidates": [
         {
-          "id": 951,
+          "id": 1850,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Who controls payment initiation? The battle for the future of payments",
+          "link": "https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?",
+          "pub_date": "Tue, 26 Jan 2027 15:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 171
+        },
+        {
+          "id": 1845,
+          "source": "PaymentsDive",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Stop treating the payments page as the bottom of the funnel",
+          "link": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
+          "content": "Stop viewing checkout as the bottom of the funnel &mdash; it&rsquo;s where your best new customers are won.",
+          "pub_date": "Mon, 14 Dec 2026 05:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 107
+        },
+        {
+          "id": 1837,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
           "priority": 4,
-          "title": "Equifax Finalizes $825 Million Mexican Credit Bureau Purchase",
-          "link": "https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/",
-          "content": "Equifax is expanding its Latin American footprint by acquiring Mexico’s Círculo de Crédito. The $825 million deal, which became final Dec. 7, gives Equifax ownership of Mexico’s fastest growing credit bureau, while offering Círculo de Crédito customers access to things like Equifax’s decision and analytics capabilities, and identity protection/fraud prevention offerings. “Círculo de Crédito is [&#8230;] The post Equifax Finalizes $825 Million Mexican Credit Bureau Purchase appeared first on PYMNTS.com .",
-          "pub_date": "Sun, 13 Dec 2026 22:12:56 +0000",
+          "title": "Utilities Pay the Price for Bills Customers Don’t Understand",
+          "link": "https://www.pymnts.com/consumer-insights/2026/utilities-pay-the-price-for-bills-customers-dont-understand/",
+          "content": "A utility company can deliver electricity without interruption, retain a customer for decades and still create unnecessary uncertainty around its monthly cash flow. The problem may be the document it sends asking to get paid. Data shared in “The Service Commerce Performance Gap: The Utilities Playbook,” a PYMNTS Intelligence and Paymentus collaboration, reveals that utilities [&#8230;] The post Utilities Pay the Price for Bills Customers Don’t Understand appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 09:01:12 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 508
+          "word_count": 489
         },
         {
-          "id": 952,
+          "id": 1838,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "How Supplier Balance Sheets Are Powering B2B’s Next Payments Network",
+          "link": "https://www.pymnts.com/news/b2b-payments/2026/how-supplier-balance-sheets-are-powering-b2bs-next-payments-network/",
+          "content": "Watch more: Monday Conversation With Sid Malladi of Nuvo There’s one hidden cost of growing a business that business owners typically don’t find out until after they’ve started down the growth path. And it’s the expense of doing business with more businesses. “There’s always been a trade-off around whether increasing the number of connections to [&#8230;] The post How Supplier Balance Sheets Are Powering B2B’s Next Payments Network appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 09:00:55 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 466
+        },
+        {
+          "id": 1839,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Apple, Chase and Google Vie to Shape Payment Decisions",
+          "link": "https://www.pymnts.com/big-tech/2026/apple-chase-and-google-vie-to-shape-payment-decisions/",
+          "content": "A shopper can tap Apple Pay before deciding how to finance a purchase. A Chase cardholder can ask an AI agent to shop, though getting the agent to use the card adds a step. And a business that receives a supplier invoice in Gmail may soon be able to put an agent to work on [&#8230;] The post Apple, Chase and Google Vie to Shape Payment Decisions appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 09:00:48 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 378
+        },
+        {
+          "id": 1841,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Only 4 in 10 Commerce Companies Automatically Retry Declined Payments",
+          "link": "https://www.pymnts.com/commerce/2026/only-4-in-10-commerce-companies-automatically-retry-declined-payments/",
+          "content": "Most commerce companies know almost immediately when a customer’s payment fails, but fewer than half use software to give that sale a second chance. That’s one of the findings of “How These Industries Are Turning Payments Failures Into Recovers,” the latest installment of “The Orchestration Advantage,” a PYMNTS Intelligence report produced in collaboration with Spreedly. [&#8230;] The post Only 4 in 10 Commerce Companies Automatically Retry Declined Payments appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 09:00:25 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 493
+        },
+        {
+          "id": 1854,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -830,79 +905,154 @@
           "word_count": 526
         },
         {
-          "id": 944,
-          "source": "PYMNTS.com",
+          "id": 291,
+          "source": "arXiv cs.AI",
           "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Banks Lobby to Prevent 10% Cap on Credit Card Interest",
-          "link": "https://www.pymnts.com/credit-cards/2026/banks-lobby-to-prevent-10-percent-cap-on-credit-card-interest/",
-          "content": "American banks are reportedly banding to block a government cap on credit card interest rates. That’s because of the possibility of a bipartisan agreement between congressional Democrats and the Republican White House next year to impose at least a temporary cap, The Associated Press (AP) reported Sunday (Dec. 13). Against this backdrop, the banking sector [&#8230;] The post Banks Lobby to Prevent 10% Cap on Credit Card Interest appeared first on PYMNTS.com .",
-          "pub_date": "Mon, 14 Dec 2026 01:36:00 +0000",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Learning Monitorable Specifications for Early Failure Detection via Robustness-Guided Memetic Search",
+          "link": "https://arxiv.org/abs/2612.18518",
+          "content": "arXiv:2612.18518v1 Announce Type: new Abstract: Early failure detection aims at identifying precursors of system failures early enough to enable corrective intervention. One promising approach is to learn interpretable temporal logic specifications from historical system traces and use them as formal runtime monitors that detect such precursors during system execution, issuing irrevocable verdicts. Existing learning methods, however, treat the formula space as an unstructured combinatorial search problem, often ignoring its formal semantic structure. To address this limitation, we focus on pure-past Signal Temporal Logic and show that its formulas are naturally organized by relations of generalization and restriction induced by its quantitative semantics, i.e., robustness. We identify a set of structural rewriting rules that transform a formula into a more general or more restrictive one, and prove that these rewritings are sound with respect to these relations. We leverage this theoretical result to develop a memetic formula-learning algorithm that combines evolutionary search with robustness-guided structural refinement, and optimization of numerical thresholds and temporal bound",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 463
+          "word_count": 1200
         },
         {
-          "id": 945,
-          "source": "PYMNTS.com",
+          "id": 647,
+          "source": "arXiv cs.LG",
           "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Apple Eyes Mass Product Launch to Mark iPhone’s 20th Birthday",
-          "link": "https://www.pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday/",
-          "content": "After marking the 10th anniversary of the iPhone with a slate of product rollouts, Apple is reportedly poised to go even bigger for the 20th birthday of its flagship device. That’s according to a report Sunday (Dec. 13) from Bloomberg News’ Mark Gurman, which says 2027 could bring what he calls “the biggest product frenzy [&#8230;] The post Apple Eyes Mass Product Launch to Mark iPhone&#8217;s 20th Birthday appeared first on PYMNTS.com .",
-          "pub_date": "Mon, 14 Dec 2026 01:15:44 +0000",
+          "tier": "T1",
+          "priority": 6,
+          "title": "A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis",
+          "link": "https://arxiv.org/abs/2612.18241",
+          "content": "arXiv:2612.18241v1 Announce Type: new Abstract: With the advancement of industrial technology, intelligent fault diagnosis methods have been increasingly adopted for condition-based maintenance (CBM). However, these methods typically rely on large-scale training datasets, while in practice, acquiring sufficient fault samples is often infeasible due to the rarity and unpredictability of fault occurrences. Therefore, this situation leads to the issue of fault diagnosis with limited data, which significantly impacts the diagnostic accuracy and reliability. To solve the mentioned problem, a novel fault diagnosis model CycleML-AC based on Cycle-GAN is proposed in this study. Within the model agnostic meta learning (MAML) framework, this method constructs multiple different training subsets based on different tasks, which can be defined as different transformation between normal samples and different fault samples. After that, the training subsets are utilized to train the base learner based on Cycle-GAN. To address the issue of insufficient learning, an auxiliary classifier has been introduced into the model as another base learner, which imposes a domain-consistent constraint on the ge",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 441
+          "word_count": 1200
         },
         {
-          "id": 946,
-          "source": "PYMNTS.com",
+          "id": 654,
+          "source": "arXiv cs.LG",
           "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "OpenAI Revenue Goals Lag After Cool Reaction to Older Model",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-revenue-goals-lag-after-cool-reaction-to-older-model/",
-          "content": "OpenAI’s revenue goals lagged across almost every segment of the company’s business in November. That’s according to a report Friday (Dec. 11) from The Wall Street Journal (WSJ), which said this indicates how much the artificial intelligence startup was hurt by the tepid reaction to one of its most recent models. The company fell short [&#8230;] The post OpenAI Revenue Goals Lag After Cool Reaction to Older Model appeared first on PYMNTS.com .",
-          "pub_date": "Mon, 14 Dec 2026 00:58:43 +0000",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting",
+          "link": "https://arxiv.org/abs/2612.18347",
+          "content": "arXiv:2612.18347v1 Announce Type: new Abstract: Spatiotemporal graph neural networks (STGNNs) for traffic forecasting have concentrated architectural effort on the spatial operator while treating the temporal module as interchangeable. We test whether that allocation is justified by what these models learn. A $2 \\times 2$ factorial grid exchanges a spatial slot (GCN or GAT) and a temporal slot (BiLSTM or Transformer) against an otherwise identical template, with 13 positionally matched probes measuring representational change via centered kernel alignment calibrated against random-initialisation variance. Across five road networks in three countries and 100 trained models, the gap between the lowest and highest MAE averages about 1% across datasets and forecast horizons, yet exchanging the temporal operator moves the learned representation by 3.4 to 8.0 times the initialisation noise floor, while exchanging the spatial operator barely clears it. Gradient measurements rule out the natural explanation: the spatial slot receives at least as much optimisation pressure as the temporal slot, so the two spatial operators converge rather than being neglected. Dirichlet energy increases wit",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 447
+          "word_count": 1200
         },
         {
-          "id": 947,
-          "source": "PYMNTS.com",
+          "id": 867,
+          "source": "arXiv cs.LG",
           "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "OpenAI Won’t Reveal Consumer Hardware Device Before 2027",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wont-reveal-consumer-hardware-device-before-2027/",
-          "content": "OpenAI is postponing the unveiling of its consumer hardware device until 2027. Although sales of the device were not expected until next year, the company now says it no longer intends to offer any sort of preview of the product in 2026, the company confirmed for Fortune in a Friday (Dec. 11) report. The report [&#8230;] The post OpenAI Won&#8217;t Reveal Consumer Hardware Device Before 2027 appeared first on PYMNTS.com .",
-          "pub_date": "Mon, 14 Dec 2026 00:42:15 +0000",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Volatility-Aware Extreme Event Detection in High-Frequency Cryptocurrency Markets: A Leakage-Free Evaluation",
+          "link": "https://arxiv.org/abs/2607.17555",
+          "content": "arXiv:2607.17555v3 Announce Type: replace Abstract: Redefining the prediction target is a common way to reduce class imbalance in extreme-event detection, but such targets are rarely checked for leakage. We study a popular volatility-aware target that labels an observation as extreme if the future return is large or current volatility is high. On one-minute Coinbase limit order book data for Bitcoin, Ethereum and Cardano, 81-85% of its positive labels are determined at prediction time, and ranking observations by current volatility, with no learning, reaches a precision-recall area under the curve (PR-AUC) of about 0.80, above that of gradient boosting (XGBoost). We reformulate the task without leakage as detecting high realised volatility over the next 20 minutes, using fixed and regime-adaptive thresholds, purged expanding-window cross-validation, generalised autoregressive conditional heteroskedasticity (GARCH) and heterogeneous autoregressive (HAR) baselines, and paired block-bootstrap tests. On the 12-day order book sample, no learned model beats GARCH(1,1) or a persistence rule, and order-book depth adds no detectable information. On two years of Binance one-minute data, ever",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 425
+          "word_count": 1200
         },
         {
-          "id": 949,
+          "id": 330,
+          "source": "arXiv cs.AI",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "PPAGE: A Predator-Prey Gridworld as an Undergraduate On-Ramp to Multi-Agent Reinforcement Learning",
+          "link": "https://arxiv.org/abs/2612.17371",
+          "content": "arXiv:2612.17371v1 Announce Type: cross Abstract: Multi-agent reinforcement learning (MARL) is taught almost exclusively at graduate level. Single-agent RL has a genuine undergraduate on-ramp; however, it terminates at the multi-agent step. The reason generalizes past MARL: tools that call themselves accessible to newcomers assume a preparation floor they do not explicitly state, because the audience they were built for has already achieved it. PPAGE (Predator--Prey Archetype Gridworld Environment) is built for the undergraduate who has not, and tests one key claim: an enforced extension contract lowers the preparation a contribution needs, because a contributor satisfies one interface rather than understanding the system. It is an open-source gridworld: a protected physics core, typed plugins, and eight example learning baselines behind one two-method interface, spanning tabular Q-learning to asynchronous actor--critic. A fixed seed reproduces construction and rollouts bit-for-bit; parameter-level determinism excludes the asynchronous baseline. This is an experience report on supervised undergraduate research, not a controlled study. Across a year, five undergraduate contributors",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1199
+        },
+        {
+          "id": 474,
+          "source": "arXiv cs.AI",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+          "link": "https://arxiv.org/abs/2612.19031",
+          "content": "arXiv:2612.19031v1 Announce Type: cross Abstract: Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn. The critic internalised the norm under individual, peer and hybrid sanctions.",
+          "pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1003
+        },
+        {
+          "id": 1852,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce",
+          "link": "https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?",
+          "pub_date": "Tue, 02 Feb 2027 15:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 86
+        },
+        {
+          "id": 1835,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
           "priority": 4,
-          "title": "Computer Prices Jump 10.5% Amid Rising AI Demand",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/computer-prices-jump-10-5-percent-amid-rising-ai-demand/",
-          "content": "The artificial intelligence industry’s demand for memory chips has reportedly driven up personal computer prices at the fastest rate ever. An analysis published Sunday (Dec. 13) by the Financial Times (FT) showed computer prices in the U.S. jumping 10.5% in the year to November. The increase was even sharpened in Europe, up 13% in the [&#8230;] The post Computer Prices Jump 10.5% Amid Rising AI Demand appeared first on PYMNTS.com .",
-          "pub_date": "Mon, 14 Dec 2026 00:10:59 +0000",
+          "title": "Flat Payrolls Hide a Divide Over Who’s Looking for Work",
+          "link": "https://www.pymnts.com/consumer-insights/2026/flat-payrolls-hide-a-divide-over-whos-looking-for-work/",
+          "content": "The Bureau of Labor Statistics reported Dec. 4 that payrolls were essentially unchanged in November (down 6,000). It revised September’s gain to 3,000 and October’s to 144,000. The unemployment rate was 4.0%, compared with 4.1% in October. Its Dec. 1 report showed employers hired at a rate of 3.4% in October, the same as in [&#8230;] The post Flat Payrolls Hide a Divide Over Who’s Looking for Work appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 09:03:13 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 435
+          "word_count": 431
+        },
+        {
+          "id": 1840,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Healthcare Bills Expose a Different Side of the Pay Later Market",
+          "link": "https://www.pymnts.com/healthcare/2026/healthcare-bills-expose-a-different-side-of-the-pay-later-market/",
+          "content": "In healthcare, the company offering a patient a way to pay for treatment is often not the one financing it, creating a growing contest among providers, banks and FinTechs to own the patient financing relationship. Three-quarters of consumers who use both buy now, pay later (BNPL) and credit card installment plans and have healthcare expenses [&#8230;] The post Healthcare Bills Expose a Different Side of the Pay Later Market appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 09:00:38 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 458
+        },
+        {
+          "id": 1846,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
+          "link": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank.",
+          "pub_date": "Mon, 14 Dec 2026 00:01:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 149
         }
       ],
       "quota": {
@@ -910,14 +1060,14 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 29,
-      "total_valid": 9,
-      "total_candidates": 7
+      "total_raw": 45,
+      "total_valid": 21,
+      "total_candidates": 17
     }
   },
   "meta": {
-    "total_raw": 972,
-    "dup": 392,
+    "total_raw": 1873,
+    "dup": 588,
     "nocontent": 124,
     "noise": 6
   }
