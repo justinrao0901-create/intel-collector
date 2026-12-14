@@ -80,22 +80,22 @@
           "word_count": 1200
         },
         {
-          "id": 48,
+          "id": 35,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
-          "link": "https://arxiv.org/abs/2612.16118",
-          "content": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented framework that enhances semantic grounding and asymmetric change perception for trustworthy change captioning. Specifically, TrustCC mines scene-level semantic priors from bi-temporal images via a vision-language foundation model (VLM) and grounds them into visual features to alleviate semantic ambiguity. It further introduces a semantic-guided asymmetric change perception operator that decomposes temporal differences into \"addition\" and \"removal\" streams for more explicit transition modeling. A visual-semantic fusion decoder then adaptively integrates cross-modal contexts for caption generation. Crucially, we adapt Caption Hallucination Assessment with Image Relevance (CHAIR) to the RSICC",
-          "pub_date": "2026-12-09T19:00:00.000Z",
+          "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+          "link": "https://arxiv.org/abs/2612.18324",
+          "content": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the respons",
+          "pub_date": "2026-12-10T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1199
+          "word_count": 1200
         },
         {
-          "id": 40,
+          "id": 46,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -110,7 +110,7 @@
           "word_count": 973
         },
         {
-          "id": 38,
+          "id": 44,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 150,
-      "total_valid": 39,
+      "total_raw": 149,
+      "total_valid": 40,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 453,
+          "id": 450,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 484
         },
         {
-          "id": 456,
+          "id": 453,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 348
         },
         {
-          "id": 458,
+          "id": 455,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 255
         },
         {
-          "id": 555,
+          "id": 552,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 197
         },
         {
-          "id": 526,
+          "id": 523,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 431
         },
         {
-          "id": 477,
+          "id": 474,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 353
         },
         {
-          "id": 537,
+          "id": 534,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 346
         },
         {
-          "id": 151,
+          "id": 150,
           "source": "Endpoints News",
           "section": "vaccine",
           "tier": "T2",
@@ -317,7 +317,52 @@
           "word_count": 223
         },
         {
-          "id": 709,
+          "id": 653,
+          "source": "Nature Communications",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Wafer-scale complementary integrated LiNbO<sub>3</sub>/Bi<sub>2</sub>Se<sub>3</sub> heterostructures for intelligent optoelectronics",
+          "link": "https://www.nature.com/articles/s41467-026-80842-9",
+          "content": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80842-9 Heterogeneous integration of 2D materials with LiNbO3 could promote the development of high-performance optoelectronics, but the scalability of these structures is normally limited. Here the authors report the fabrication of wafer-scale broadband photodetector arrays based on LiNbO3/Bi2Se3 heterostructures, showing in sensor logic operations and imaging applications.",
+          "pub_date": "2026-12-14",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 459
+        },
+        {
+          "id": 656,
+          "source": "Nature Communications",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps",
+          "link": "https://www.nature.com/articles/s41467-026-80297-y",
+          "content": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80297-y Telomere-to-telomere genome assemblies provide a comprehensive view of human genetic variation, but current approaches often require multiple sequencing technologies. Here, the authors develop a Nanopore-only workflow that generates near-complete diploid genome assemblies, phased methylomes and three-dimensional genome maps at population scale.",
+          "pub_date": "2026-12-14",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 436
+        },
+        {
+          "id": 655,
+          "source": "Nature Communications",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "SMAD7 contributes to T cell resistance to TGF-β and development of type 1 diabetes",
+          "link": "https://www.nature.com/articles/s41467-026-80139-x",
+          "content": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80139-x In type-1 diabetes, autoreactive T cells have been reported to show reduced sensitivity to regulatory T cell (Treg)- mediated suppression. In the present study, the authors demonstrate that this resistance implicates reduced responsiveness to TGF-β and overexpression of the negative regulator of TGF-β signaling, Smad7.",
+          "pub_date": "2026-12-14",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 410
+        },
+        {
+          "id": 706,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -332,7 +377,7 @@
           "word_count": 50
         },
         {
-          "id": 717,
+          "id": 714,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -347,7 +392,7 @@
           "word_count": 50
         },
         {
-          "id": 718,
+          "id": 715,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -362,52 +407,7 @@
           "word_count": 50
         },
         {
-          "id": 658,
-          "source": "Nature Communications",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Tuning the interaction of a ParA-type ATPase with its partner protein separates bacterial organelle positioning from partitioning",
-          "link": "https://www.nature.com/articles/s41467-026-80323-z",
-          "content": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80323-z Interactions between two proteins organize the formation of carboxysomes and their equal inheritance during cell division in some bacteria. Here, Byrne et al. shows that changing the strength or frequency of the interactions can separately modulate the positioning and distribution of carboxysomes.",
-          "pub_date": "2026-12-13",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 388
-        },
-        {
-          "id": 661,
-          "source": "Nature Communications",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Stereoselective methyl-swapping demonstrates target specificity of the cognitive enhancer ISRIB",
-          "link": "https://www.nature.com/articles/s41467-026-80130-6",
-          "content": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80130-6 The small molecule ISRIB reverses cognitive deficits by inhibiting the integrated stress response. Here, authors use an allele-specific ISRIB analog (mISRIB) in mice, confirming on-target memory benefits in mice and establishing a chemical-genetic system for pan-ISR manipulation.",
-          "pub_date": "2026-12-13",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 370
-        },
-        {
-          "id": 656,
-          "source": "Nature Communications",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Diversified cropping systems substantially increase staple crop yields with context-dependent benefits: a global meta-analysis",
-          "link": "https://www.nature.com/articles/s41467-026-80236-x",
-          "content": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80236-x Diversified cropping systems can boost yields, but their global benefits remain unclear. A meta-analysis of 5,822 comparisons suggests that locally tailored intercropping and crop rotation increase yields by 18–38% across more than 96% of global cropland.",
-          "pub_date": "2026-12-13",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 345
-        },
-        {
-          "id": 273,
+          "id": 270,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 574,
-      "total_valid": 368,
+      "total_raw": 572,
+      "total_valid": 367,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 773,
+          "id": 770,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 320
         },
         {
-          "id": 775,
+          "id": 772,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 253
         },
         {
-          "id": 815,
+          "id": 812,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 243
         },
         {
-          "id": 852,
+          "id": 850,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 854,
+          "id": 852,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 849,
+          "id": 847,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,22 @@
           "word_count": 1199
         },
         {
-          "id": 822,
+          "id": 819,
+          "source": "bioRxiv SynBio",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 6,
+          "title": "A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays",
+          "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.773358v1?rss=1",
+          "content": "We describe a programmable workflow for rapid generation and preliminary evaluation of CRISPR-crRNA detection assays. Based on measured durations of individual workflow components, the sequence-to-detection process is projected to be achievable within approximately one week. The pipeline integrates a target agnostic guide design tool (CasCADE), benchtop synthesis of long RNAs from which crRNAs are excised, and a bead based capture chemistry (ICECAP-Q) that quantifies bound nucleic acid with a fluorescent dye readout. We implemented both RNase H mediated and hammerhead ribozyme self cleavage strategies for crRNA release and evaluated activity with Cas12 (DNA) and Cas13 (RNA) assays. Proof of concept studies detected synthetic marker DNA (PhiX), Modified Vaccinia Ankara RNA, and two simulated emerging biothreat targets with limited detectable signal in negative or off target controls. While the overall one week turnaround reflects a best case integration of individual steps, dominated by oligosynthesis kit provisioning, the laboratory steps complete within two days. This capture based detection mode provides a practical alternative to collateral cleavage CRISPR diagnostics and can be",
+          "pub_date": "2026-12-13",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 820,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 830,
+          "id": 828,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -552,21 +567,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 831,
-          "source": "bioRxiv SynBio",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Peptide Nucleic Acid-Based Biomolecular Condensates Enable Enzyme-Resistant Cargo Retention",
-          "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.770542v1?rss=1",
-          "content": "Biomolecular condensates are membraneless liquid compartments, which concentrate and sequester key molecules to regulate biochemical activity in the cell. Sequence-programmable, highly-modular synthetic condensates can be designed using the principles of molecular programming to mimic cellular condensate functions for recruiting, organizing and protecting unstable reactants. However, these synthetic nucleic acid-based condensates are limited by their susceptibility to nuclease degradation and instability under harsh conditions, obstacles which limit the field of DNA nanotechnology at large. Peptide nucleic acids (PNAs), synthetic DNA analogs with pseudopeptide backbones instead of phosphodiester backbones, are highly stable even in the absence of counterions, enzyme-resistant, and easily conjugated with peptides, giving them the potential to overcome these stability challenges while retaining the self-assembly capabilities of canonical nucleic acids. In this work, we design and construct the first {gamma}PNA-based programmable condensates. We demonstrate that the incorporation of {gamma}PNA into DNA nanostar scaffolds confers nuclease resistance to otherwise degradable DNA componen",
-          "pub_date": "2026-12-09",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         }
       ],
       "quota": {
@@ -574,29 +574,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 210,
-      "total_valid": 38,
+      "total_raw": 211,
+      "total_valid": 39,
       "total_candidates": 9
     },
     "cross": {
       "candidates": [
         {
-          "id": 658,
-          "source": "Nature Communications",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Tuning the interaction of a ParA-type ATPase with its partner protein separates bacterial organelle positioning from partitioning",
-          "link": "https://www.nature.com/articles/s41467-026-80323-z",
-          "content": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80323-z Interactions between two proteins organize the formation of carboxysomes and their equal inheritance during cell division in some bacteria. Here, Byrne et al. shows that changing the strength or frequency of the interactions can separately modulate the positioning and distribution of carboxysomes.",
-          "pub_date": "2026-12-13",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 388
-        },
-        {
-          "id": 526,
+          "id": 523,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -611,7 +596,7 @@
           "word_count": 431
         },
         {
-          "id": 944,
+          "id": 942,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +611,7 @@
           "word_count": 277
         },
         {
-          "id": 186,
+          "id": 183,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +626,7 @@
           "word_count": 254
         },
         {
-          "id": 945,
+          "id": 943,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +641,7 @@
           "word_count": 233
         },
         {
-          "id": 224,
+          "id": 221,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +656,7 @@
           "word_count": 231
         },
         {
-          "id": 180,
+          "id": 177,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +671,7 @@
           "word_count": 193
         },
         {
-          "id": 875,
+          "id": 873,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +686,7 @@
           "word_count": 1170
         },
         {
-          "id": 865,
+          "id": 863,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +701,7 @@
           "word_count": 1120
         },
         {
-          "id": 360,
+          "id": 357,
           "source": "JAMA",
           "section": "cross",
           "tier": "T1",
@@ -729,6 +714,21 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 180
+        },
+        {
+          "id": 620,
+          "source": "Derek Lowe In the Pipeline",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Vintage Mistakes",
+          "link": "https://www.science.org/content/blog-post/vintage-mistakes",
+          "content": "This Nature article dives into a topic that’s always been divisive and is becoming more so all the time: what happens when a paper gets retracted? Does its full text still stay up on the journal website and other archives? Is it still searchable (and still fodder for AI/ML mining)? Can it still be cited? OK, now let’s go a step further. What if that paper has been in the literature for years when it turns out to be invalid? You have all those questions, and you can add some more: what about the citations that it has accumulated? The times it has been mentioned in review articles? Or how such publications and their faked data and conclusions can resurface using modern database searches? As many will have had cause to appreciate, just getting current bullshit retracted is already hard enough - now imagine trying to so something about it when everyone involved is dead. The article mentions the specific example of Vishwa Jit Gupta, who published hundreds of fraudulent papers about Himalayan fossils and geology in the 1960s, 70s, and 80s. Collections sites he mentioned repeated simply don’t exist, and fossils supposedly collected there (whose photographs appear in the papers) were often",
+          "pub_date": "2026-11-18T03:29:57Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
         }
       ],
       "quota": {
@@ -736,14 +736,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 40,
-      "total_valid": 31,
+      "total_raw": 39,
+      "total_valid": 30,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 705,
+          "id": 702,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 706,
+          "id": 703,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 708,
+          "id": 705,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,6 +845,36 @@
           "word_count": 526
         },
         {
+          "id": 944,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Banks Lobby to Prevent 10% Cap on Credit Card Interest",
+          "link": "https://www.pymnts.com/credit-cards/2026/banks-lobby-to-prevent-10-percent-cap-on-credit-card-interest/",
+          "content": "American banks are reportedly banding to block a government cap on credit card interest rates. That’s because of the possibility of a bipartisan agreement between congressional Democrats and the Republican White House next year to impose at least a temporary cap, The Associated Press (AP) reported Sunday (Dec. 13). Against this backdrop, the banking sector [&#8230;] The post Banks Lobby to Prevent 10% Cap on Credit Card Interest appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 01:36:00 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 463
+        },
+        {
+          "id": 945,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Apple Eyes Mass Product Launch to Mark iPhone’s 20th Birthday",
+          "link": "https://www.pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday/",
+          "content": "After marking the 10th anniversary of the iPhone with a slate of product rollouts, Apple is reportedly poised to go even bigger for the 20th birthday of its flagship device. That’s according to a report Sunday (Dec. 13) from Bloomberg News’ Mark Gurman, which says 2027 could bring what he calls “the biggest product frenzy [&#8230;] The post Apple Eyes Mass Product Launch to Mark iPhone&#8217;s 20th Birthday appeared first on PYMNTS.com .",
+          "pub_date": "Mon, 14 Dec 2026 01:15:44 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 441
+        },
+        {
           "id": 946,
           "source": "PYMNTS.com",
           "section": "payment",
@@ -903,36 +933,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 149
-        },
-        {
-          "id": 950,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Indian FinTech Navi Aims to Rise $323 Million With IPO",
-          "link": "https://www.pymnts.com/news/investment-tracker/ipo/2026/indian-fintech-navi-aims-to-rise-323-million-with-ipo/",
-          "content": "Indian FinTech Navi has filed for an initial public offering to raise up to $323.7 million. That’s according to a report Friday (Dec. 11) by Reuters, citing draft papers issued the previous day. Those papers say Navi intends to invest 12 billion rupees ($129.8 million) from proceeds in its unit Navi Finserv to shore up [&#8230;] The post Indian FinTech Navi Aims to Rise $323 Million With IPO appeared first on PYMNTS.com .",
-          "pub_date": "Sun, 13 Dec 2026 22:31:06 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 425
-        },
-        {
-          "id": 948,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Visa Reports 15% Jump in Black Friday Fraud Attempts",
-          "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/visa-reports-15-percent-jump-in-black-friday-fraud-attempts/",
-          "content": "Artificial intelligence has allowed scammers to step up their efforts during this year’s holiday shopping season. As The New York Times (NYT) reported Sunday (Dec. 13), AI tools have allowed scammers to target much larger paydays than before, planning automated campaigns around high-profile sales days like Black Friday. The report cited figures from Visa showing [&#8230;] The post Visa Reports 15% Jump in Black Friday Fraud Attempts appeared first on PYMNTS.com .",
-          "pub_date": "Mon, 14 Dec 2026 00:29:12 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 467
         }
       ],
       "quota": {
@@ -940,14 +940,14 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 34,
-      "total_valid": 9,
+      "total_raw": 36,
+      "total_valid": 11,
       "total_candidates": 9
     }
   },
   "meta": {
     "total_raw": 979,
-    "dup": 400,
+    "dup": 397,
     "nocontent": 124,
     "noise": 6
   }
