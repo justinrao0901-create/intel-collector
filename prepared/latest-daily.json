@@ -35,7 +35,7 @@
           "word_count": 145
         },
         {
-          "id": 24,
+          "id": 26,
           "source": "NVIDIA Blog",
           "section": "ai",
           "tier": "T1",
@@ -65,7 +65,22 @@
           "word_count": 130
         },
         {
-          "id": 54,
+          "id": 55,
+          "source": "TechCrunch AI",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "content": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+          "pub_date": "Tue, 15 Dec 2026 00:46:47 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 110
+        },
+        {
+          "id": 57,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +95,7 @@
           "word_count": 84
         },
         {
-          "id": 55,
+          "id": 58,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -95,22 +110,7 @@
           "word_count": 133
         },
         {
-          "id": 57,
-          "source": "TechCrunch AI",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Google’s new Gemini agent takes on Muse and Instinct",
-          "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-          "content": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-          "pub_date": "Mon, 14 Dec 2026 17:00:00 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 105
-        },
-        {
-          "id": 984,
+          "id": 987,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -125,7 +125,22 @@
           "word_count": 551
         },
         {
-          "id": 1038,
+          "id": 988,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "sqlite-utils 4.4",
+          "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+          "content": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+          "pub_date": "2026-12-14T22:41:58+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 425
+        },
+        {
+          "id": 1042,
           "source": "Amazon Science",
           "section": "ai",
           "tier": "T2",
@@ -140,7 +155,7 @@
           "word_count": 182
         },
         {
-          "id": 1039,
+          "id": 1043,
           "source": "Amazon Science",
           "section": "ai",
           "tier": "T2",
@@ -155,7 +170,7 @@
           "word_count": 170
         },
         {
-          "id": 958,
+          "id": 961,
           "source": "Interconnects",
           "section": "ai",
           "tier": "T2",
@@ -168,21 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 99
-        },
-        {
-          "id": 41,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
-          "link": "https://arxiv.org/abs/2612.18451",
-          "content": "Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-conditioned low-rank adapters, while heuristic model expansion methods rely on rigid, architecture-specific transformations. We propose Config2Weights, a generative initialization framework that learns from a collection of pretrained LLM weights to initialize new architectures conditioned on their architectural configuration, together with a task embedding when task information is available. Config2Weights comprises two complementary variants: a direct configuration-to-weight mapping, and a conditional latent flow that operates in the latent space of a pretrained conditional variational autoencoder over model weights. We evaluate Config2Weights on LoRA adapters and full-model weights in both in-distribution and out-of-distribution settings, including unseen architectures and configurations. On held-out Llama models, adapters generated by Config2Weights improve final HellaSwag accuracy ove",
-          "pub_date": "2026-12-10T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1043,
-      "total_valid": 732,
+      "total_raw": 1047,
+      "total_valid": 736,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1320,
+          "id": 1324,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 1325,
+          "id": 1329,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 1333,
+          "id": 1337,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 1200
         },
         {
-          "id": 1428,
+          "id": 1432,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 212
         },
         {
-          "id": 1531,
+          "id": 1536,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 208
         },
         {
-          "id": 1082,
+          "id": 1086,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 194
         },
         {
-          "id": 1274,
+          "id": 1278,
           "source": "Nature Immunology",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 178
         },
         {
-          "id": 1365,
+          "id": 1369,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 341
         },
         {
-          "id": 1406,
+          "id": 1410,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 328
         },
         {
-          "id": 1414,
+          "id": 1418,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 327
         },
         {
-          "id": 1055,
+          "id": 1059,
           "source": "STAT News",
           "section": "vaccine",
           "tier": "T2",
@@ -362,7 +362,7 @@
           "word_count": 137
         },
         {
-          "id": 1047,
+          "id": 1051,
           "source": "Endpoints News",
           "section": "vaccine",
           "tier": "T2",
@@ -377,7 +377,7 @@
           "word_count": 243
         },
         {
-          "id": 1059,
+          "id": 1063,
           "source": "STAT News",
           "section": "vaccine",
           "tier": "T2",
@@ -392,7 +392,7 @@
           "word_count": 133
         },
         {
-          "id": 1060,
+          "id": 1064,
           "source": "STAT News",
           "section": "vaccine",
           "tier": "T2",
@@ -407,19 +407,19 @@
           "word_count": 136
         },
         {
-          "id": 1487,
-          "source": "Derek Lowe In the Pipeline",
+          "id": 1533,
+          "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
           "priority": 2,
-          "title": "The Central Nervous System Minefield",
-          "link": "https://www.science.org/content/blog-post/central-nervous-system-minefield",
-          "content": "Here’s a new paper that extensively demonstrates just how exhausting CNS drug discovery can be. The team of authors (from Vanderbilt) have reported over the last few years on a program to discover “positive allosteric modulator” (PAM) compounds or the mGlu1 (metabotropic glutamate receptor). These could be quite interesting, and they have shown compounds that seem to have beneficial cognitive and antipsychotic effects in rodent models. Here’s a 2024 paper on VU6024578, an earlier compound that grew out of a much weaker and less selective HTS hit and made it up into rodent models (blocking amphetamine-induced hyperlocomotion and blocking MK801-induced disruption of object recognition). These are pretty disorienting models, and if you’re able to attenuate such effects you obviously have some pretty potent brain activity going on. Perhaps too potent: when this compound made it into dogs they displayed adverse events (salivation and overall rigidity) within minutes after an IV dose of 0.5 mg/kg. Coming back around, the team developed another compound in this series, with alterations both to the core of the structure and to the pendant heterocycle. This one, VU6033685, was also very sel",
-          "pub_date": "2026-12-14T02:49:57Z",
+          "title": "Light and interception capacity shape ecosystem light use efficiency globally",
+          "link": "https://www.nature.com/articles/s41467-026-80386-y",
+          "content": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80386-y Light-use efficiency represents the capacity of plants to convert light into organic matter, yet its global variation remains unclear. Using data from 510 flux sites, this study suggests that light interception capacity drives much of the large global variation in light-use efficiency.",
+          "pub_date": "2026-12-15",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1200
+          "word_count": 376
         }
       ],
       "quota": {
@@ -428,13 +428,13 @@
         "max": 7
       },
       "total_raw": 555,
-      "total_valid": 355,
+      "total_valid": 356,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1614,
+          "id": 1618,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 54
         },
         {
-          "id": 1662,
+          "id": 1666,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 313
         },
         {
-          "id": 1689,
+          "id": 1693,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 207
         },
         {
-          "id": 1633,
+          "id": 1637,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 173
         },
         {
-          "id": 1691,
+          "id": 1695,
           "source": "Cell Systems",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 388
         },
         {
-          "id": 1607,
+          "id": 1611,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 361
         },
         {
-          "id": 1608,
+          "id": 1612,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 340
         },
         {
-          "id": 1727,
+          "id": 1731,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1199
         },
         {
-          "id": 1732,
+          "id": 1736,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 1199
         },
         {
-          "id": 1742,
+          "id": 1746,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 1200
         },
         {
-          "id": 1698,
+          "id": 1702,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 1200
         },
         {
-          "id": 1709,
+          "id": 1713,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -626,7 +626,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 1329,
+          "id": 1333,
           "source": "ClinicalTrials.gov",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 849
         },
         {
-          "id": 1487,
+          "id": 1491,
           "source": "Derek Lowe In the Pipeline",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 1691,
+          "id": 1695,
           "source": "Cell Systems",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 388
         },
         {
-          "id": 1530,
+          "id": 1535,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 379
         },
         {
-          "id": 1608,
+          "id": 1612,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 340
         },
         {
-          "id": 1079,
+          "id": 1083,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 186
         },
         {
-          "id": 1076,
+          "id": 1080,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +731,7 @@
           "word_count": 127
         },
         {
-          "id": 1614,
+          "id": 1618,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +746,7 @@
           "word_count": 54
         },
         {
-          "id": 1106,
+          "id": 1110,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -761,12 +761,12 @@
           "word_count": 193
         },
         {
-          "id": 1481,
+          "id": 1485,
           "source": "BioPharma Dive",
           "section": "cross",
           "tier": "T2",
           "priority": 4,
-          "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+          "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
           "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
           "content": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion.",
           "pub_date": "Mon, 14 Dec 2026 15:05:00 -0500",
@@ -788,7 +788,7 @@
     "china": {
       "candidates": [
         {
-          "id": 1579,
+          "id": 1583,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 1584,
+          "id": 1588,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 1585,
+          "id": 1589,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,22 @@
     "payment": {
       "candidates": [
         {
-          "id": 1866,
+          "id": 1822,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Stablecoin Rules Are Falling Into Place. Now Comes the CFO Test.",
+          "link": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-rules-are-falling-into-place-now-comes-the-cfo-test/",
+          "content": "For much of 2026, the biggest question surrounding stablecoins was whether they could operate within the regulated financial system. In 2027, the more consequential question may be whether they deserve a place on corporate balance sheets. On Dec. 10, the Federal Deposit Insurance Corporation (FDIC) approved its final rule implementing the GENIUS Act, joining the [&#8230;] The post Stablecoin Rules Are Falling Into Place. Now Comes the CFO Test. appeared first on PYMNTS.com .",
+          "pub_date": "Tue, 15 Dec 2026 00:27:22 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 479
+        },
+        {
+          "id": 1871,
           "source": "Stripe Blog",
           "section": "payment",
           "tier": "T1",
@@ -860,7 +875,7 @@
           "word_count": 1199
         },
         {
-          "id": 1817,
+          "id": 1823,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -875,22 +890,22 @@
           "word_count": 470
         },
         {
-          "id": 1826,
-          "source": "PYMNTS.com",
+          "id": 1869,
+          "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
           "priority": 4,
-          "title": "Amazon and Santander Bring BNPL Partnership to Ireland",
-          "link": "https://www.pymnts.com/bnpl/2026/amazon-santander-bring-bnpl-partnership-ireland/",
-          "content": "Amazon and Santander teamed up to offer flexible payment options to customers in Ireland, according to a Monday (Dec. 14) press release. The partnership is offered through Santander’s digital consumer finance platform Openbank Pay and lets Amazon.ie customers finance their purchases over a series of installments, per the release. “The launch of Openbank Pay in [&#8230;] The post Amazon and Santander Bring BNPL Partnership to Ireland appeared first on PYMNTS.com .",
-          "pub_date": "Mon, 14 Dec 2026 20:15:55 +0000",
+          "title": "SBI confirms collaboration with Korea’s Kbank for stablecoin cross border payments",
+          "link": "https://www.ledgerinsights.com/sbi-confirms-collaboration-with-koreas-kbank-for-stablecoin-cross-border-payments/",
+          "content": "Japan&#8217;s SBI Holdings agreed to collaborate with Korean online bank Kbank for cross border payments using stablecoins. Stablecoin legislation has not yet been passed in Korea, but the Financial Services Commission (FSC) published proposals in November and Kbank is reportedly eyeing a domestic launch once the law passes. SBI Shinsei Bank and Kbank will run [&#8230;] The post SBI confirms collaboration with Korea&#8217;s Kbank for stablecoin cross border payments appeared first on Ledger Insights - blockchain for enterprise .",
+          "pub_date": "Mon, 14 Dec 2026 19:45:00 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 467
+          "word_count": 534
         },
         {
-          "id": 1846,
+          "id": 1851,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +920,7 @@
           "word_count": 108
         },
         {
-          "id": 1861,
+          "id": 1866,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +935,7 @@
           "word_count": 341
         },
         {
-          "id": 1862,
+          "id": 1867,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +950,7 @@
           "word_count": 335
         },
         {
-          "id": 1863,
+          "id": 1868,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -950,22 +965,7 @@
           "word_count": 360
         },
         {
-          "id": 1864,
-          "source": "Ledger Insights",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "UK Commons committee to probe stablecoins, tokenization, Britcoin ahead of 2027 regime",
-          "link": "https://www.ledgerinsights.com/uk-commons-committee-to-probe-stablecoins-tokenization-britcoin-ahead-of-2027-regime/",
-          "content": "Britain&#8217;s House of Commons Treasury Committee has launched an inquiry into stablecoins, tokenization and the digital pound, requesting written evidence by 25 January. It comes after the Bank of England and FCA published the UK Tokenisation Roadmap last week, with a new cryptoasset regulatory regime expected in 2027. Notably, this is the same committee that [&#8230;] The post UK Commons committee to probe stablecoins, tokenization, Britcoin ahead of 2027 regime appeared first on Ledger Insights - blockchain for enterprise .",
-          "pub_date": "Mon, 14 Dec 2026 16:50:06 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 534
-        },
-        {
-          "id": 1827,
+          "id": 1831,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +980,7 @@
           "word_count": 138
         },
         {
-          "id": 1828,
+          "id": 1832,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +995,7 @@
           "word_count": 146
         },
         {
-          "id": 1831,
+          "id": 1836,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +1010,7 @@
           "word_count": 168
         },
         {
-          "id": 1841,
+          "id": 1846,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1025,7 +1025,7 @@
           "word_count": 179
         },
         {
-          "id": 1836,
+          "id": 1841,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1040,7 +1040,7 @@
           "word_count": 337
         },
         {
-          "id": 513,
+          "id": 516,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1055,7 +1055,37 @@
           "word_count": 1200
         },
         {
-          "id": 1818,
+          "id": 1821,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "ClickHouse Raises $500 Million to Help Enterprises Cut AI Costs",
+          "link": "https://www.pymnts.com/news/investment-tracker/2026/clickhouse-raises-500-million-to-help-enterprises-cut-ai-costs/",
+          "content": "ClickHouse raised $500 million in a Series E funding round to continue growing its data platform for artificial intelligence (AI), the company said in a Monday (Dec. 14) press release. The round valued ClickHouse at $25 billion, up from the $15 billion valuation it secured in its Series D in January, according to the release. [&#8230;] The post ClickHouse Raises $500 Million to Help Enterprises Cut AI Costs appeared first on PYMNTS.com .",
+          "pub_date": "Tue, 15 Dec 2026 00:58:27 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 441
+        },
+        {
+          "id": 1834,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "UK fintech hiring growth slows in 2026",
+          "link": "https://www.finextra.com/newsarticle/48896/uk-fintech-hiring-growth-slows-in-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "UK fintech vacancies are forecast to rise by just six per cent in 2026, a slowdown from growth of 28% in 2025, according to a report from Morgan McKinley and Vacancysoft Fintech.",
+          "pub_date": "Tue, 15 Dec 2026 00:01:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 178
+        },
+        {
+          "id": 1824,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1070,7 +1100,7 @@
           "word_count": 430
         },
         {
-          "id": 1819,
+          "id": 1825,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1085,37 +1115,22 @@
           "word_count": 466
         },
         {
-          "id": 1820,
+          "id": 1826,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
           "priority": 4,
-          "title": "OpenAI Launches Skydive to Let Users Direct ChatGPT by Voice in Real Time",
+          "title": "OpenAI to Let Users Direct ChatGPT by Voice in Real Time",
           "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-launches-skydive-let-users-direct-chatgpt-voice-real-time/",
-          "content": "OpenAI now enables some users of ChatGPT to control the artificial intelligence model by voice and see it work in real time, the company said in a Monday (Dec. 14) press release. OpenAI began rolling out this new feature, Skydive, in the ChatGPT desktop app for macOS to Pro users outside of the European Economic [&#8230;] The post OpenAI Launches Skydive to Let Users Direct ChatGPT by Voice in Real Time appeared first on PYMNTS.com .",
+          "content": "OpenAI now enables some users of ChatGPT to control the artificial intelligence model by voice and see it work in real time, the company said in a Monday (Dec. 14) press release. OpenAI began rolling out this new feature, Skydive, in the ChatGPT desktop app for macOS to Pro users outside of the European Economic [&#8230;] The post OpenAI to Let Users Direct ChatGPT by Voice in Real Time appeared first on PYMNTS.com .",
           "pub_date": "Mon, 14 Dec 2026 22:29:54 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 437
+          "word_count": 420
         },
         {
-          "id": 1821,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Retail’s $38 Billion Discount Dilemma Starts With Loyal Shoppers",
-          "link": "https://www.pymnts.com/news/retail/2026/retails-38-billion-discount-dilemma-starts-with-loyal-shoppers/",
-          "content": "For manufacturers financing retail promotions, there’s a financial distinction between persuading consumers to buy their merchandise in the first place and giving them a better price on something they had already intended to purchase. Case in point: The largest group of consumers identified in PYMNTS Intelligence’s research into shopping discounts had already made up their [&#8230;] The post Retail’s $38 Billion Discount Dilemma Starts With Loyal Shoppers appeared first on PYMNTS.com .",
-          "pub_date": "Mon, 14 Dec 2026 21:18:09 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 490
-        },
-        {
-          "id": 1830,
+          "id": 1835,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1128,21 +1143,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 156
-        },
-        {
-          "id": 1847,
-          "source": "Finextra",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "JPMorganChase and Infleqtion test logical qubits on a mortgage pooling problem",
-          "link": "https://www.finextra.com/pressarticle/111964/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "content": "Infleqtion (NYSE: INFQ), a global leader in quantum computing, and JPMorganChase used Infleqtion’s Sqale quantum computer to group simulated home loans into mortgage pools.",
-          "pub_date": "Mon, 14 Dec 2026 19:41:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 172
         }
       ],
       "quota": {
@@ -1150,14 +1150,14 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 70,
-      "total_valid": 37,
+      "total_raw": 71,
+      "total_valid": 38,
       "total_candidates": 20
     }
   },
   "meta": {
-    "total_raw": 1885,
-    "dup": 601,
+    "total_raw": 1890,
+    "dup": 600,
     "nocontent": 129,
     "noise": 6
   }
