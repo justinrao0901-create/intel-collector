@@ -125,6 +125,51 @@
           "word_count": 166
         },
         {
+          "id": 2033,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+          "content": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction. Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don't do sponsored content. Tags: sandboxing , datasette , fly , datasette-agent",
+          "pub_date": "2026-12-15T23:54:07+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 833
+        },
+        {
+          "id": 2034,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "datasette-agent-sandbox-sprites 0.1a0",
+          "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+          "content": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+          "pub_date": "2026-12-15T22:58:14+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 259
+        },
+        {
+          "id": 2035,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "datasette-agent-sandbox 0.1a0",
+          "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+          "content": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+          "pub_date": "2026-12-15T22:50:58+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 172
+        },
+        {
           "id": 2013,
           "source": "Latent Space",
           "section": "ai",
@@ -138,51 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 195
-        },
-        {
-          "id": 2007,
-          "source": "Interconnects",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Can you trust Hugging Face downloads as a metric of success?",
-          "link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-          "content": "+ a constant acceleration in local model adoption across 2026.",
-          "pub_date": "Tue, 15 Dec 2026 12:02:51 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 62
-        },
-        {
-          "id": 2014,
-          "source": "Latent Space",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-          "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-          "content": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
-          "pub_date": "Tue, 15 Dec 2026 07:03:53 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 94
-        },
-        {
-          "id": 2077,
-          "source": "Artificial Analysis",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "NVIDIA&#x27;s Nemotron 3.5 Decision lands on the open weights Decision Index frontier",
-          "link": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision",
-          "content": "NVIDIA&#x27;s Nemotron 3.5 Decision lands on the open weights Decision Index frontier | Artificial Analysis Artificial Analysis K All articles December 15, 2026 NVIDIA&#x27;s Nemotron 3.5 Decision scores 66 on the Artificial Analysis Decision Index, tying for #1 among open weights decision models under 10B parameters See model page Key Takeaways: ➤ Leading open weights model under 10B parameters: Nemotron 3.5 Decision scores 66, level with Base Labs&#x27; Elephant 9B (66) and ahead of Perplexity&#x27;s Decider Flash v1.3 (64) ➤ Fourth fastest model on the Decision Index: Nemotron 3.5 Decision averages 98ms per task, less than half the median of 206ms across all decision models we&#x27;ve tested ➤ In line with proprietary decision models: Nemotron 3.5 Decision scores alongside TypeSafe&#x27;s Jev 1.14 (66) and Google&#x27;s Gemini Decision 1 (66), and ahead of OpenAI&#x27;s GPT-6 Luna (Decisions) (60) Nemotron 3.5 Decision details: Context window: 128k tokens Parameters: 8B Weights: Open, OpenMDW 1.1 Licence At 8B parameters, Nemotron 3.5 Decision sits on the open weights frontier of Decision Index vs. total parameters, sitting between Elephant 9B and Decider Flash v1.3 Measured on",
-          "pub_date": "2026-12-15",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1199
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 2091,
-      "total_valid": 1570,
+      "total_raw": 2095,
+      "total_valid": 1574,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 2390,
+          "id": 2394,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 2392,
+          "id": 2396,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 2394,
+          "id": 2398,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 1200
         },
         {
-          "id": 2292,
+          "id": 2296,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 840
         },
         {
-          "id": 2237,
+          "id": 2241,
           "source": "Cell Host Microbe",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 399
         },
         {
-          "id": 2240,
+          "id": 2244,
           "source": "Immunity",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 383
         },
         {
-          "id": 2313,
+          "id": 2317,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -302,22 +302,7 @@
           "word_count": 341
         },
         {
-          "id": 2601,
-          "source": "Nature Communications",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "First detected incursions of avian influenza H5N1 clade 2.3.4.4b into mainland Australia from the Southern Ocean",
-          "link": "https://www.nature.com/articles/s41467-026-80521-9",
-          "content": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80521-9 In this study, the authors report the genomic analysis of mainland Australia’s first avian influenza H5N1 clade 2.3.4.4b detections in seabirds revealing independent incursions from the Southern Ocean.",
-          "pub_date": "2026-12-15",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 291
-        },
-        {
-          "id": 2293,
+          "id": 2297,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +317,7 @@
           "word_count": 288
         },
         {
-          "id": 2502,
+          "id": 2506,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +332,7 @@
           "word_count": 189
         },
         {
-          "id": 2516,
+          "id": 2520,
           "source": "Nature Rev Drug Discovery",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +347,7 @@
           "word_count": 171
         },
         {
-          "id": 2138,
+          "id": 2142,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +362,7 @@
           "word_count": 140
         },
         {
-          "id": 2491,
+          "id": 2495,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +377,7 @@
           "word_count": 322
         },
         {
-          "id": 2416,
+          "id": 2420,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +392,7 @@
           "word_count": 304
         },
         {
-          "id": 2438,
+          "id": 2442,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -420,6 +405,21 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 290
+        },
+        {
+          "id": 2096,
+          "source": "Endpoints News",
+          "section": "vaccine",
+          "tier": "T2",
+          "priority": 4,
+          "title": "How a top FDA official talks about CDER's new trials modernization office",
+          "link": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/",
+          "content": "A senior FDA official provided the first glimpse of how a new clinical trial modernization office will operate and what will constitute success, as the agency broadly pushes for reforms to speed up trials. The ...",
+          "pub_date": "Wed, 16 Dec 2026 00:07:24 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 213
         }
       ],
       "quota": {
@@ -434,7 +434,7 @@
     "synbio": {
       "candidates": [
         {
-          "id": 2776,
+          "id": 2780,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 1200
         },
         {
-          "id": 2781,
+          "id": 2785,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 1200
         },
         {
-          "id": 2778,
+          "id": 2782,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 1199
         },
         {
-          "id": 2746,
+          "id": 2750,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 284
         },
         {
-          "id": 2726,
+          "id": 2730,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 217
         },
         {
-          "id": 2749,
+          "id": 2753,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 217
         },
         {
-          "id": 2687,
+          "id": 2691,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 54
         },
         {
-          "id": 2833,
+          "id": 2837,
           "source": "Nature Reviews Bioengineering",
           "section": "synbio",
           "tier": "T1",
@@ -566,7 +566,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 2398,
+          "id": 2402,
           "source": "ClinicalTrials.gov",
           "section": "cross",
           "tier": "T1",
@@ -581,7 +581,7 @@
           "word_count": 1200
         },
         {
-          "id": 2408,
+          "id": 2412,
           "source": "ClinicalTrials.gov",
           "section": "cross",
           "tier": "T1",
@@ -596,7 +596,7 @@
           "word_count": 1200
         },
         {
-          "id": 2410,
+          "id": 2414,
           "source": "ClinicalTrials.gov",
           "section": "cross",
           "tier": "T1",
@@ -611,7 +611,7 @@
           "word_count": 837
         },
         {
-          "id": 2551,
+          "id": 2555,
           "source": "Derek Lowe In the Pipeline",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +626,7 @@
           "word_count": 1200
         },
         {
-          "id": 2317,
+          "id": 2321,
           "source": "JAMA",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 2777,
+          "id": 2781,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 2295,
+          "id": 2299,
           "source": "JAMA",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 1199
         },
         {
-          "id": 2292,
+          "id": 2296,
           "source": "JAMA",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 840
         },
         {
-          "id": 2871,
+          "id": 2875,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 366
         },
         {
-          "id": 2597,
+          "id": 2602,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -721,14 +721,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 69,
-      "total_valid": 61,
+      "total_raw": 70,
+      "total_valid": 62,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 2644,
+          "id": 2648,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -743,7 +743,7 @@
           "word_count": 50
         },
         {
-          "id": 2658,
+          "id": 2662,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 2659,
+          "id": 2663,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -785,7 +785,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 2934,
+          "id": 2939,
           "source": "Stripe Blog",
           "section": "payment",
           "tier": "T1",
@@ -800,7 +800,22 @@
           "word_count": 1200
         },
         {
-          "id": 2880,
+          "id": 2884,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Synapse Settlement Exposes a Blind Spot in FinTech Finance",
+          "link": "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/",
+          "content": "A federal court hearing scheduled for Jan. 7 will put a dollar figure under consideration for one of the more difficult expenses banks encounter in their dealings with FinTechs. More than two years after the bankruptcy of banking technology provider Synapse Financial Technologies, Evolve Bank &#38; Trust and its parent, Evolve Bancorp, have agreed to [&#8230;] The post Synapse Settlement Exposes a Blind Spot in FinTech Finance appeared first on PYMNTS.com .",
+          "pub_date": "Wed, 16 Dec 2026 00:09:12 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 461
+        },
+        {
+          "id": 2886,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +830,7 @@
           "word_count": 493
         },
         {
-          "id": 2882,
+          "id": 2888,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,22 +845,7 @@
           "word_count": 478
         },
         {
-          "id": 2888,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Visa and GIDX Team to Improve Telehealth Checkout",
-          "link": "https://www.pymnts.com/partnerships/2026/visa-and-gidx-team-to-improve-telehealth-checkout/",
-          "content": "Visa has teamed with compliance/payments orchestration platform GIDX to offer payment, risk, security, and dispute-management capabilities to providers in emerging telehealth markets. With this partnership, merchants in emerging telehealth markets connected to GIDX can activate supported Visa capabilities through one connection, with no need for separate technical integrations for each service, the companies announced Tuesday (Dec. 15). “Telehealth has grown [&#8230;] The post Visa and GIDX Team to Improve Telehealth Checkout appeared first on PYMNTS.com .",
-          "pub_date": "Tue, 15 Dec 2026 20:26:54 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 562
-        },
-        {
-          "id": 2890,
+          "id": 2894,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +860,7 @@
           "word_count": 145
         },
         {
-          "id": 2917,
+          "id": 2922,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +875,7 @@
           "word_count": 161
         },
         {
-          "id": 2916,
+          "id": 2921,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +890,7 @@
           "word_count": 333
         },
         {
-          "id": 2892,
+          "id": 2896,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +905,7 @@
           "word_count": 187
         },
         {
-          "id": 2915,
+          "id": 2920,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +920,7 @@
           "word_count": 208
         },
         {
-          "id": 2911,
+          "id": 2916,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +935,7 @@
           "word_count": 287
         },
         {
-          "id": 2910,
+          "id": 2915,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +950,7 @@
           "word_count": 177
         },
         {
-          "id": 2899,
+          "id": 2904,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +965,7 @@
           "word_count": 186
         },
         {
-          "id": 2889,
+          "id": 2893,
           "source": "PYMNTS Cross-Border",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +980,7 @@
           "word_count": 427
         },
         {
-          "id": 2939,
+          "id": 2944,
           "source": "Checkout.com Blog",
           "section": "payment",
           "tier": "T1",
@@ -995,7 +995,7 @@
           "word_count": 1199
         },
         {
-          "id": 2083,
+          "id": 2087,
           "source": "Sakana AI",
           "section": "payment",
           "tier": "T2",
@@ -1090,13 +1090,13 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 95,
-      "total_valid": 57,
+      "total_raw": 96,
+      "total_valid": 58,
       "total_candidates": 20
     }
   },
   "meta": {
-    "total_raw": 2954,
+    "total_raw": 2959,
     "dup": 801,
     "nocontent": 133,
     "noise": 6
