@@ -5,7 +5,7 @@
     "ai": {
       "candidates": [
         {
-          "id": 57,
+          "id": 55,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -20,7 +20,7 @@
           "word_count": 134
         },
         {
-          "id": 58,
+          "id": 56,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -35,7 +35,7 @@
           "word_count": 58
         },
         {
-          "id": 60,
+          "id": 58,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -50,7 +50,22 @@
           "word_count": 116
         },
         {
-          "id": 83,
+          "id": 41,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+          "link": "https://arxiv.org/abs/2612.30215",
+          "content": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capabilities to support interaction with both the physical and digital worlds. We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation. Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-",
+          "pub_date": "2026-12-17T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 81,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -65,22 +80,7 @@
           "word_count": 253
         },
         {
-          "id": 54,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Joint Discrete Diffusion",
-          "link": "https://arxiv.org/abs/2612.29437",
-          "content": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single sim100k-parameter head outperforms native decoding in half the steps (1.9times throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer",
-          "pub_date": "2026-12-17T13:59:35.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 46,
+          "id": 47,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -95,22 +95,22 @@
           "word_count": 1176
         },
         {
-          "id": 55,
+          "id": 54,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
-          "link": "https://arxiv.org/abs/2612.28870",
-          "content": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must both perceive and forecast well. We test five pretrained encoders, frozen and finetuned, on synthetic and real robot data. We find that good perception does not imply good forecasting, and that 4D supervision, not RGB reconstruction, makes a better latent. From a single RGB frame, PhyState matches PointWorld-L, which takes 3D points as input, on 3D point prediction. It also beats a video generation baseline on real-world rope manipulation with model-predictive control. Project page: https://phystate.github.io/.",
-          "pub_date": "2026-12-17T10:03:22.000Z",
+          "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+          "link": "https://arxiv.org/abs/2612.28817",
+          "content": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state r",
+          "pub_date": "2026-12-17T09:40:56.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1014
+          "word_count": 1200
         },
         {
-          "id": 84,
+          "id": 82,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -125,7 +125,7 @@
           "word_count": 126
         },
         {
-          "id": 111,
+          "id": 109,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -140,7 +140,7 @@
           "word_count": 492
         },
         {
-          "id": 147,
+          "id": 145,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -155,7 +155,7 @@
           "word_count": 1200
         },
         {
-          "id": 151,
+          "id": 149,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -170,7 +170,7 @@
           "word_count": 1200
         },
         {
-          "id": 152,
+          "id": 150,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 163,
+      "total_raw": 161,
       "total_valid": 58,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 447,
+          "id": 445,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 541
         },
         {
-          "id": 435,
+          "id": 433,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 507
         },
         {
-          "id": 443,
+          "id": 441,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,22 @@
           "word_count": 427
         },
         {
-          "id": 648,
+          "id": 643,
+          "source": "Nature Communications",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Human adaptation to climate change drives increased pathogen spillover risk",
+          "link": "https://www.nature.com/articles/s41467-026-80482-z",
+          "content": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80482-z Human adaptation to climate change can have unexpected consequences for zoonotic disease risk. In Kenyan pastoralist communities, a shift from cattle to camels has increased livestock longevity and appears to have amplified pathogen spillover.",
+          "pub_date": "2026-12-21",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 333
+        },
+        {
+          "id": 647,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +272,7 @@
           "word_count": 397
         },
         {
-          "id": 488,
+          "id": 486,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +287,7 @@
           "word_count": 410
         },
         {
-          "id": 509,
+          "id": 507,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +302,7 @@
           "word_count": 393
         },
         {
-          "id": 522,
+          "id": 520,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +362,7 @@
           "word_count": 50
         },
         {
-          "id": 647,
+          "id": 646,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -362,22 +377,7 @@
           "word_count": 470
         },
         {
-          "id": 649,
-          "source": "Nature Communications",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Polymeric electron donor-acceptor complex-catalysis",
-          "link": "https://www.nature.com/articles/s41467-026-80604-7",
-          "content": "Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80604-7 Electron donor–acceptor complexes offer a photocatalyst-free route to radical chemistry but are often limited by weak substrate dependent interactions. Here, the authors report a polymer-based EDA catalyst that enables visible light aromatic nitration with broad functional-group tolerance and late-stage functionalization.",
-          "pub_date": "2026-12-20",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 413
-        },
-        {
-          "id": 271,
+          "id": 269,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 388
         },
         {
-          "id": 268,
+          "id": 266,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 346
         },
         {
-          "id": 269,
+          "id": 267,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -434,7 +434,7 @@
     "synbio": {
       "candidates": [
         {
-          "id": 800,
+          "id": 798,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 234
         },
         {
-          "id": 759,
+          "id": 757,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 224
         },
         {
-          "id": 764,
+          "id": 762,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 173
         },
         {
-          "id": 740,
+          "id": 738,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -494,22 +494,7 @@
           "word_count": 54
         },
         {
-          "id": 741,
-          "source": "ACS Synthetic Biology",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 2,
-          "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A",
-          "link": "https://doi.org/10.1021/acssynbio.6c00660",
-          "content": "ACS Synthetic Biology | DOI: 10.1021/acssynbio.6c00660",
-          "pub_date": "2026-12-05",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 54
-        },
-        {
-          "id": 747,
+          "id": 745,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +509,7 @@
           "word_count": 54
         },
         {
-          "id": 848,
+          "id": 846,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +524,7 @@
           "word_count": 1168
         },
         {
-          "id": 853,
+          "id": 851,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +539,7 @@
           "word_count": 979
         },
         {
-          "id": 858,
+          "id": 856,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 815,
+          "id": 813,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +569,7 @@
           "word_count": 1200
         },
         {
-          "id": 827,
+          "id": 825,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +584,7 @@
           "word_count": 961
         },
         {
-          "id": 816,
+          "id": 814,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -620,13 +605,13 @@
         "max": 5
       },
       "total_raw": 215,
-      "total_valid": 40,
-      "total_candidates": 12
+      "total_valid": 39,
+      "total_candidates": 11
     },
     "cross": {
       "candidates": [
         {
-          "id": 937,
+          "id": 935,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +626,7 @@
           "word_count": 446
         },
         {
-          "id": 650,
+          "id": 649,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +641,7 @@
           "word_count": 363
         },
         {
-          "id": 645,
+          "id": 644,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -671,22 +656,7 @@
           "word_count": 325
         },
         {
-          "id": 652,
-          "source": "Nature Communications",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink",
-          "link": "https://www.nature.com/articles/s41467-026-80697-0",
-          "content": "Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80697-0 Using AI-based protein structure modeling and experiments, researchers uncovered the molecular features that help bat coronaviruses infect mink and identified a single mutation that could enhance their ability to infect human cells.",
-          "pub_date": "2026-12-20",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 322
-        },
-        {
-          "id": 511,
+          "id": 509,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +671,7 @@
           "word_count": 213
         },
         {
-          "id": 519,
+          "id": 517,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +686,7 @@
           "word_count": 192
         },
         {
-          "id": 510,
+          "id": 508,
           "source": "Vaccine (journal)",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +701,7 @@
           "word_count": 112
         },
         {
-          "id": 941,
+          "id": 939,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +716,7 @@
           "word_count": 308
         },
         {
-          "id": 943,
+          "id": 941,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -761,7 +731,7 @@
           "word_count": 276
         },
         {
-          "id": 189,
+          "id": 187,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -774,6 +744,21 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 197
+        },
+        {
+          "id": 595,
+          "source": "Cell Reports Medicine",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Longitudinal analysis reveals microbiome-associated metabolic recovery after sleeve gastrectomy",
+          "link": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00643-9?rss=yes",
+          "content": "Wang et al. show that sleeve gastrectomy is accompanied by sustained clinical improvement and progressive remodeling of the gut microbiome and metabolome. These findings link microbial and metabolic changes to postoperative recovery and suggest that baseline microbial and metabolic profiles may help identify distinct weight-loss trajectories.",
+          "pub_date": "2026-12-16",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 344
         }
       ],
       "quota": {
@@ -781,8 +766,8 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 44,
-      "total_valid": 34,
+      "total_raw": 43,
+      "total_valid": 33,
       "total_candidates": 10
     },
     "china": {
@@ -845,7 +830,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 959,
+          "id": 957,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +845,7 @@
           "word_count": 361
         },
         {
-          "id": 960,
+          "id": 958,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +860,7 @@
           "word_count": 345
         },
         {
-          "id": 961,
+          "id": 959,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +875,7 @@
           "word_count": 395
         },
         {
-          "id": 956,
+          "id": 954,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +890,7 @@
           "word_count": 97
         },
         {
-          "id": 944,
+          "id": 942,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +905,7 @@
           "word_count": 456
         },
         {
-          "id": 945,
+          "id": 943,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +920,7 @@
           "word_count": 446
         },
         {
-          "id": 946,
+          "id": 944,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +935,7 @@
           "word_count": 470
         },
         {
-          "id": 947,
+          "id": 945,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +950,7 @@
           "word_count": 478
         },
         {
-          "id": 948,
+          "id": 946,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +965,7 @@
           "word_count": 468
         },
         {
-          "id": 949,
+          "id": 947,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1006,9 +991,9 @@
     }
   },
   "meta": {
-    "total_raw": 980,
-    "dup": 409,
-    "nocontent": 117,
+    "total_raw": 978,
+    "dup": 406,
+    "nocontent": 119,
     "noise": 7
   }
 }
