@@ -4,7 +4,7 @@
     "OpenAI News": {
       "section": "ai",
       "method": "rss",
-      "count": 19,
+      "count": 20,
       "ok": true,
       "latest_pub": "2026-12-21"
     },
@@ -205,7 +205,7 @@
     "NEJM": {
       "section": "vaccine",
       "method": "rss",
-      "count": 14,
+      "count": 12,
       "ok": true,
       "latest_pub": "2026-12-16"
     },
@@ -566,7 +566,8 @@
       "section": "payment",
       "method": "scrape",
       "count": 0,
-      "ok": false
+      "ok": true,
+      "latest_pub": "2026-11-12"
     },
     "Stripe Blog": {
       "section": "payment",
@@ -592,7 +593,6 @@
   },
   "alarms": {
     "fail": [
-      "Chainalysis Blog",
       "Fierce Biotech",
       "Fierce Pharma",
       "Thunes"
@@ -600,6 +600,7 @@
     "sudden_drop": [],
     "persistent_zero": [
       "Andrej Karpathy",
+      "Chainalysis Blog",
       "Lancet Infect Dis",
       "Lilian Weng",
       "WHO News"
