@@ -50,7 +50,7 @@
           "word_count": 144
         },
         {
-          "id": 22,
+          "id": 20,
           "source": "Anthropic Blog",
           "section": "ai",
           "tier": "T1",
@@ -65,7 +65,7 @@
           "word_count": 1199
         },
         {
-          "id": 55,
+          "id": 52,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +80,7 @@
           "word_count": 121
         },
         {
-          "id": 56,
+          "id": 53,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -95,7 +95,7 @@
           "word_count": 134
         },
         {
-          "id": 57,
+          "id": 54,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -110,7 +110,37 @@
           "word_count": 125
         },
         {
-          "id": 2365,
+          "id": 2381,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "datasette-export-database 0.3a3",
+          "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+          "content": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+          "pub_date": "2026-12-22T23:57:20+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 223
+        },
+        {
+          "id": 2382,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "llm-anthropic 0.32",
+          "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+          "content": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+          "pub_date": "2026-12-22T23:53:09+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 114
+        },
+        {
+          "id": 2361,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -125,7 +155,7 @@
           "word_count": 129
         },
         {
-          "id": 2385,
+          "id": 2384,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -140,22 +170,7 @@
           "word_count": 550
         },
         {
-          "id": 2386,
-          "source": "Simon Willison",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-          "content": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own res",
-          "pub_date": "2026-12-21T23:47:39+00:00",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 2366,
+          "id": 2362,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -168,21 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 119
-        },
-        {
-          "id": 2441,
-          "source": "Amazon Science",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Extremely sparse supervision in LLM post-training",
-          "link": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
-          "content": "In on-policy distillation of reasoning models, keeping the teacher&apos;s feedback on just one or two tokens per trajectory can match or beat feedback on every token.",
-          "pub_date": "Mon, 21 Dec 2026 19:08:37 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 166
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 2448,
-      "total_valid": 1807,
+      "total_raw": 2445,
+      "total_valid": 1809,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 2768,
+          "id": 2727,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 2771,
+          "id": 2730,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 2777,
+          "id": 2736,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 1200
         },
         {
-          "id": 2689,
+          "id": 2651,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 1133
         },
         {
-          "id": 2678,
+          "id": 2640,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 1101
         },
         {
-          "id": 2695,
+          "id": 2657,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 374
         },
         {
-          "id": 2991,
+          "id": 2950,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 311
         },
         {
-          "id": 2893,
+          "id": 2852,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 215
         },
         {
-          "id": 2892,
+          "id": 2851,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 199
         },
         {
-          "id": 2927,
+          "id": 2886,
           "source": "Cell Reports Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 158
         },
         {
-          "id": 2891,
+          "id": 2850,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 155
         },
         {
-          "id": 2842,
+          "id": 2801,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 401
         },
         {
-          "id": 2824,
+          "id": 2783,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 292
         },
         {
-          "id": 2790,
+          "id": 2749,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 247
         },
         {
-          "id": 2474,
+          "id": 2470,
           "source": "STAT News",
           "section": "vaccine",
           "tier": "T2",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 609,
-      "total_valid": 426,
+      "total_raw": 571,
+      "total_valid": 391,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 3136,
+          "id": 3094,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 221
         },
         {
-          "id": 3123,
+          "id": 3081,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 199
         },
         {
-          "id": 3124,
+          "id": 3082,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 191
         },
         {
-          "id": 3082,
+          "id": 3040,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 54
         },
         {
-          "id": 3089,
+          "id": 3047,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 54
         },
         {
-          "id": 3184,
+          "id": 3139,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 3185,
+          "id": 3140,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 3186,
+          "id": 3141,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 3068,
+          "id": 3026,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +569,7 @@
           "word_count": 441
         },
         {
-          "id": 3176,
+          "id": 3131,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +584,7 @@
           "word_count": 334
         },
         {
-          "id": 3177,
+          "id": 3132,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -599,7 +599,7 @@
           "word_count": 329
         },
         {
-          "id": 3066,
+          "id": 3024,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -619,14 +619,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 209,
+      "total_raw": 200,
       "total_valid": 41,
       "total_candidates": 12
     },
     "cross": {
       "candidates": [
         {
-          "id": 2678,
+          "id": 2640,
           "source": "JAMA",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 1101
         },
         {
-          "id": 3068,
+          "id": 3026,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 441
         },
         {
-          "id": 2694,
+          "id": 2656,
           "source": "JAMA",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 352
         },
         {
-          "id": 3276,
+          "id": 3226,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 337
         },
         {
-          "id": 3066,
+          "id": 3024,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 328
         },
         {
-          "id": 2991,
+          "id": 2950,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 311
         },
         {
-          "id": 2990,
+          "id": 2949,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +731,7 @@
           "word_count": 303
         },
         {
-          "id": 3275,
+          "id": 3225,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +746,7 @@
           "word_count": 294
         },
         {
-          "id": 3067,
+          "id": 3025,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -761,7 +761,7 @@
           "word_count": 285
         },
         {
-          "id": 2674,
+          "id": 2636,
           "source": "JAMA",
           "section": "cross",
           "tier": "T1",
@@ -781,14 +781,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 57,
-      "total_valid": 49,
+      "total_raw": 53,
+      "total_valid": 45,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 3041,
+          "id": 3000,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 3042,
+          "id": 3001,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -818,7 +818,7 @@
           "word_count": 50
         },
         {
-          "id": 3043,
+          "id": 3002,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -845,7 +845,22 @@
     "payment": {
       "candidates": [
         {
-          "id": 3286,
+          "id": 3254,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "How SMEs can simplify cross-border money movement while reducing costs and complexity",
+          "link": "https://www.finextra.com/event-info/641/how-smes-can-simplify-cross-border-money-movement-while-reducing-costs-and-complexity?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "How can financial institutions build trust through payment certainty, transparent pricing, and consistent execution?",
+          "pub_date": "Wed, 20 Jan 2027 15:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 116
+        },
+        {
+          "id": 3236,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +875,7 @@
           "word_count": 450
         },
         {
-          "id": 3288,
+          "id": 3238,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +890,7 @@
           "word_count": 442
         },
         {
-          "id": 3290,
+          "id": 3240,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +905,7 @@
           "word_count": 547
         },
         {
-          "id": 3291,
+          "id": 3241,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +920,7 @@
           "word_count": 501
         },
         {
-          "id": 3302,
+          "id": 3268,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +935,22 @@
           "word_count": 514
         },
         {
-          "id": 3292,
+          "id": 3251,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Checkout.com and Twin partner to power agentic commerce in Europe",
+          "link": "https://www.finextra.com/pressarticle/112011/checkoutcom-and-twin-partner-to-power-agentic-commerce-in-europe?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "Checkout.com, a leading global fintech, today announced it is powering payments for Twin, the European personal AI assistant that helps people get everyday tasks done through a conversation.",
+          "pub_date": "Tue, 22 Dec 2026 16:45:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 190
+        },
+        {
+          "id": 3243,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +965,7 @@
           "word_count": 149
         },
         {
-          "id": 3293,
+          "id": 3244,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +980,22 @@
           "word_count": 143
         },
         {
-          "id": 156,
+          "id": 3250,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
+          "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, has announced MoonPay Cards, adding card programs to its stablecoin products for businesses.",
+          "pub_date": "Tue, 22 Dec 2026 09:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 204
+        },
+        {
+          "id": 152,
           "source": "arXiv cs.CL",
           "section": "payment",
           "tier": "T1",
@@ -965,7 +1010,7 @@
           "word_count": 1200
         },
         {
-          "id": 230,
+          "id": 226,
           "source": "arXiv cs.CL",
           "section": "payment",
           "tier": "T1",
@@ -980,7 +1025,7 @@
           "word_count": 1200
         },
         {
-          "id": 390,
+          "id": 386,
           "source": "arXiv cs.CL",
           "section": "payment",
           "tier": "T1",
@@ -995,7 +1040,7 @@
           "word_count": 1200
         },
         {
-          "id": 512,
+          "id": 508,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1010,7 +1055,7 @@
           "word_count": 1200
         },
         {
-          "id": 718,
+          "id": 714,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1025,7 +1070,7 @@
           "word_count": 1200
         },
         {
-          "id": 1087,
+          "id": 1083,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1040,7 +1085,7 @@
           "word_count": 1200
         },
         {
-          "id": 1090,
+          "id": 1086,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1055,7 +1100,7 @@
           "word_count": 1200
         },
         {
-          "id": 1147,
+          "id": 1143,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1070,7 +1115,7 @@
           "word_count": 1200
         },
         {
-          "id": 1192,
+          "id": 1188,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -1085,7 +1130,7 @@
           "word_count": 1200
         },
         {
-          "id": 1601,
+          "id": 1597,
           "source": "arXiv cs.LG",
           "section": "payment",
           "tier": "T1",
@@ -1098,51 +1143,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 2079,
-          "source": "arXiv cs.LG",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 6,
-          "title": "CEDAR: Controlled and Event-Driven Demand Forecasting via Residual Decomposition",
-          "link": "https://arxiv.org/abs/2608.25871",
-          "content": "arXiv:2608.25871v2 Announce Type: replace Abstract: Forecasting in large-scale e-commerce marketplaces is increasingly required to support planning: merchants need to evaluate sales outcomes under future action sequences such as budget schedules, rather than passively predicting what happens next. However, most existing time series forecasting (TSF) approaches remain inherently passive. Even when incorporating operational decisions as auxiliary covariates, they typically optimize for correlation-based extrapolation under historical policies. This design suffers from autoregressive inertia and conflates endogenous market evolution with decision-induced transitions, leading to policy-insensitive rollouts and unreliable counterfactual analysis. To bridge this gap, we propose CEDAR (Controlled and Event-Driven Demand forecasting via Action-aware Residual decomposition), a two-stage framework for robust decision-conditioned simulation. In Stage I, an Action-Interleaved Transformer learns controllable action-conditioned state transitions for rollout under planned interventions. In Stage II, a Residual Correction Module leverages external event signals and LLM-assisted text representation",
-          "pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 3282,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Fraud and Insurance Costs Raise the Price of Innovation for CFOs",
-          "link": "https://www.pymnts.com/cybersecurity/risk-management/2026/fraud-and-insurance-costs-raise-the-price-of-innovation-for-cfos/",
-          "content": "The next question CFOs ask about artificial intelligence may have less to do with what the technology can save their businesses than what it will cost to insure them against what the technology can do. And as 2027 nears, savvy CFOs are already asking just that. Throughout 2026, businesses acquired new capabilities that also introduced [&#8230;] The post Fraud and Insurance Costs Raise the Price of Innovation for CFOs appeared first on PYMNTS.com .",
-          "pub_date": "Tue, 22 Dec 2026 22:25:52 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 451
-        },
-        {
-          "id": 3283,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "The Conference Board Says Market Losses Wipe Out November’s Consumer Confidence Gains",
-          "link": "https://www.pymnts.com/economy/2026/conference-board-says-market-losses-wipe-out-november-consumer-confidence-gains/",
-          "content": "Consumer confidence declined in December, nearly erasing the gains it made the previous month, The Conference Board said in a Tuesday (Dec. 22) press release. During December, The Conference Board’s Consumer Confidence Index declined by 10.2 points to 92.2, according to the release. There were declines both in consumers’ assessment of current business and labor [&#8230;] The post The Conference Board Says Market Losses Wipe Out November’s Consumer Confidence Gains appeared first on PYMNTS.com .",
-          "pub_date": "Tue, 22 Dec 2026 22:08:43 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 499
         }
       ],
       "quota": {
@@ -1150,15 +1150,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 55,
-      "total_valid": 30,
+      "total_raw": 69,
+      "total_valid": 37,
       "total_candidates": 20
     }
   },
   "meta": {
-    "total_raw": 3321,
-    "dup": 915,
-    "nocontent": 112,
+    "total_raw": 3285,
+    "dup": 906,
+    "nocontent": 110,
     "noise": 7
   }
 }
