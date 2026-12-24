@@ -5,6 +5,21 @@
     "ai": {
       "candidates": [
         {
+          "id": 2,
+          "source": "OpenAI News",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 3,
+          "title": "A Sonnet for Another Machine",
+          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "content": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "pub_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 139
+        },
+        {
           "id": 1,
           "source": "OpenAI News",
           "section": "ai",
@@ -20,7 +35,7 @@
           "word_count": 90
         },
         {
-          "id": 8,
+          "id": 10,
           "source": "OpenAI News",
           "section": "ai",
           "tier": "T1",
@@ -35,22 +50,7 @@
           "word_count": 154
         },
         {
-          "id": 9,
-          "source": "OpenAI News",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 3,
-          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-          "content": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-          "pub_date": "Mon, 21 Dec 2026 00:00:00 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 123
-        },
-        {
-          "id": 49,
+          "id": 50,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -65,7 +65,7 @@
           "word_count": 89
         },
         {
-          "id": 50,
+          "id": 51,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +80,7 @@
           "word_count": 232
         },
         {
-          "id": 51,
+          "id": 52,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -140,6 +140,21 @@
           "word_count": 776
         },
         {
+          "id": 37,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+          "link": "https://arxiv.org/abs/2612.38500",
+          "content": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six bench",
+          "pub_date": "2026-12-22T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
           "id": 1237,
           "source": "Simon Willison",
           "section": "ai",
@@ -168,21 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 119
-        },
-        {
-          "id": 1285,
-          "source": "Amazon Science",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 5,
-          "title": "Extremely sparse supervision in LLM post-training",
-          "link": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
-          "content": "In on-policy distillation of reasoning models, keeping the teacher&apos;s feedback on just one or two tokens per trajectory can match or beat feedback on every token.",
-          "pub_date": "Mon, 21 Dec 2026 19:08:37 GMT",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 166
         }
       ],
       "quota": {
@@ -191,13 +191,13 @@
         "max": 7
       },
       "total_raw": 1292,
-      "total_valid": 939,
+      "total_valid": 942,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1555,
+          "id": 1552,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1199
         },
         {
-          "id": 1543,
+          "id": 1540,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1178
         },
         {
-          "id": 1550,
+          "id": 1547,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 991
         },
         {
-          "id": 1675,
+          "id": 1672,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 69
         },
         {
-          "id": 1676,
+          "id": 1673,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 69
         },
         {
-          "id": 1678,
+          "id": 1675,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 69
         },
         {
-          "id": 1326,
+          "id": 1323,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 456
         },
         {
-          "id": 1413,
+          "id": 1410,
           "source": "Cell",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 303
         },
         {
-          "id": 1350,
+          "id": 1347,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 270
         },
         {
-          "id": 1415,
+          "id": 1412,
           "source": "Cell",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 269
         },
         {
-          "id": 1414,
+          "id": 1411,
           "source": "Cell",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 231
         },
         {
-          "id": 1339,
+          "id": 1336,
           "source": "Nature",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 155
         },
         {
-          "id": 1485,
+          "id": 1482,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 302
         },
         {
-          "id": 1501,
+          "id": 1498,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 259
         },
         {
-          "id": 1474,
+          "id": 1471,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 545,
-      "total_valid": 360,
+      "total_raw": 541,
+      "total_valid": 356,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1964,
+          "id": 1948,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 1200
         },
         {
-          "id": 1844,
+          "id": 1840,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 336
         },
         {
-          "id": 1900,
+          "id": 1896,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 173
         },
         {
-          "id": 1898,
+          "id": 1894,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 172
         },
         {
-          "id": 1894,
+          "id": 1890,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 168
         },
         {
-          "id": 1958,
+          "id": 1942,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1959,
+          "id": 1943,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1932,
+          "id": 1928,
           "source": "Cell Systems",
           "section": "synbio",
           "tier": "T1",
@@ -552,51 +552,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 293
-        },
-        {
-          "id": 1938,
-          "source": "bioRxiv SynBio",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Engineering Human XIST-Derived RNA-RBP Architectures in Yeast Reveals Combinatorial Design Rules for RNA-Guided Repression",
-          "link": "https://www.biorxiv.org/content/10.64898/2026.12.19.775515v1?rss=1",
-          "content": "Long noncoding RNAs (lncRNAs) can organize chromatin-associated proteins to regulate gene expression, but how lncRNA sequence, architecture, and protein recruitment combine to encode regulatory activity remains poorly understood. Here, we describe the development of a two-component synthetic system in Saccharomyces cerevisiae to reconstruct these interactions in an orthogonal context, and couple them to yeast growth. Using a MS2 RNA/MCP protein system we first show that co-expression of a nascent MS2 transcript and an MCP-Sir2 histone deacetylase fusion is sufficient to induce URA3 reporter gene silencing and growth delay, supporting a minimal model for lncRNA-mediated regulation. We then reconstructed regulatory features of human XIST by pairing synthetic repeat motif arrays with cognate RNA-binding proteins fused to Sir2. A-motif arrays containing eight repeats, consistent with the endogenous XIST repeat number, supported stronger growth delay than four or twelve motifs. Combinatorial screening, wherein we rearrange XIST repeat domains, results in altered silencing, suggesting that linear RNA architecture contributes to regulatory function. Together, these findings support a mode",
-          "pub_date": "2026-12-22",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 1939,
-          "source": "bioRxiv SynBio",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Exploring sugar signaling dynamics in industrial yeast strains with enhanced xylose metabolism",
-          "link": "https://www.biorxiv.org/content/10.64898/2026.12.19.775447v1?rss=1",
-          "content": "Lignocellulosic biomass is a promising renewable feedstock for biochemical production, but its hemicellulose fraction contains substantial levels of xylose which Saccharomyces cerevisiae does not naturally ferment. Although genetically engineered strains capable of xylose consumption have been developed, the utilization of xylose remains inefficient compared to glucose. A complex regulatory network dictates the phenotypical responses of the cell through the sensing of extracellular and intracellular sugars. Sensing of xylose may be a key bottleneck, as the yeast's sugar signaling pathways primarily respond to glucose and do not sense the pentose as a fermentable carbon sugar. Here, we investigated whether mutations that enhance xylose consumption impact sugar signaling by employing fluorescent biosensors to monitor the in vivo sugar signalome of xylose-consuming strains derived from the industrial PE-2 strain. Biosensor validation in industrial strains with different xylose assimilation pathways confirmed functional glucose signaling in the PE-2 background. However, while xylose isomerase-based strains demonstrated the previously reported xylose-induced activation of the SUC2p and",
-          "pub_date": "2026-12-21",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1199
-        },
-        {
-          "id": 1940,
-          "source": "bioRxiv SynBio",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Genetic code refactoring enables selective genetic communication in the gut microbiome",
-          "link": "https://www.biorxiv.org/content/10.64898/2026.12.19.775473v1?rss=1",
-          "content": "The gut microbiome is composed of hundreds of species, with this dynamic community sharing genetic material across distinct taxa. Enabled by the universality of the genetic code, horizontal gene transfer is critical for long-term bacterial evolution but detrimental for in situ investigation of the microbiome, compromising the efficacy and biosecurity of biotherapeutics. Synthetic bacteria with reprogrammed genetic codes provide a route toward controlling gene transfer but were limited to plasmid-based systems in vitro. Here, we evolve a recoded E. coli strain, Syn61, to increase survival in competitive conditions. We refactor the genetic code throughout the genome, enabling the antibiotic-free maintenance of orthogonality within complex microbial communities. This reinforces biocontainment, preventing the leakage of synthetic genes into environmental organisms. In the mouse gut, we selectively transfer a refactored gene to a target synthetic strain, therefore demonstrating selective genetic communication as a new-to-nature property in a real-world environment.",
-          "pub_date": "2026-12-21",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1076
         }
       ],
       "quota": {
@@ -604,14 +559,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 205,
-      "total_valid": 41,
-      "total_candidates": 11
+      "total_raw": 193,
+      "total_valid": 33,
+      "total_candidates": 8
     },
     "cross": {
       "candidates": [
         {
-          "id": 1676,
+          "id": 1673,
           "source": "Sci Transl Med",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +581,7 @@
           "word_count": 69
         },
         {
-          "id": 1680,
+          "id": 1677,
           "source": "Sci Transl Med",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +596,7 @@
           "word_count": 69
         },
         {
-          "id": 1338,
+          "id": 1335,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +611,7 @@
           "word_count": 447
         },
         {
-          "id": 1330,
+          "id": 1327,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +626,7 @@
           "word_count": 371
         },
         {
-          "id": 1844,
+          "id": 1840,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +641,7 @@
           "word_count": 336
         },
         {
-          "id": 1345,
+          "id": 1342,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +656,7 @@
           "word_count": 333
         },
         {
-          "id": 2051,
+          "id": 2035,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +671,7 @@
           "word_count": 314
         },
         {
-          "id": 1413,
+          "id": 1410,
           "source": "Cell",
           "section": "cross",
           "tier": "T1",
@@ -731,7 +686,7 @@
           "word_count": 303
         },
         {
-          "id": 1932,
+          "id": 1928,
           "source": "Cell Systems",
           "section": "cross",
           "tier": "T1",
@@ -746,7 +701,7 @@
           "word_count": 293
         },
         {
-          "id": 2052,
+          "id": 2036,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -766,14 +721,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 57,
-      "total_valid": 48,
+      "total_raw": 55,
+      "total_valid": 46,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1825,
+          "id": 1821,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -788,7 +743,7 @@
           "word_count": 50
         },
         {
-          "id": 1826,
+          "id": 1822,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -803,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 1827,
+          "id": 1823,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -830,7 +785,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 2060,
+          "id": 2044,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +800,7 @@
           "word_count": 463
         },
         {
-          "id": 2063,
+          "id": 2047,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +815,7 @@
           "word_count": 494
         },
         {
-          "id": 2073,
+          "id": 2056,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +830,7 @@
           "word_count": 113
         },
         {
-          "id": 2090,
+          "id": 2073,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +845,7 @@
           "word_count": 531
         },
         {
-          "id": 2087,
+          "id": 2070,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +860,7 @@
           "word_count": 387
         },
         {
-          "id": 2088,
+          "id": 2071,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -920,7 +875,7 @@
           "word_count": 434
         },
         {
-          "id": 2089,
+          "id": 2072,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +890,7 @@
           "word_count": 375
         },
         {
-          "id": 2077,
+          "id": 2060,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +905,7 @@
           "word_count": 276
         },
         {
-          "id": 2076,
+          "id": 2059,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1070,7 +1025,7 @@
           "word_count": 1200
         },
         {
-          "id": 2058,
+          "id": 2042,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1085,7 +1040,7 @@
           "word_count": 452
         },
         {
-          "id": 2059,
+          "id": 2043,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1100,7 +1055,7 @@
           "word_count": 470
         },
         {
-          "id": 2072,
+          "id": 2055,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1115,7 +1070,7 @@
           "word_count": 158
         },
         {
-          "id": 2061,
+          "id": 2045,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1135,14 +1090,14 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 54,
+      "total_raw": 53,
       "total_valid": 28,
       "total_candidates": 20
     }
   },
   "meta": {
-    "total_raw": 2104,
-    "dup": 633,
+    "total_raw": 2087,
+    "dup": 625,
     "nocontent": 104,
     "noise": 8
   }
