@@ -178,7 +178,7 @@
     "STAT News": {
       "section": "vaccine",
       "method": "rss",
-      "count": 17,
+      "count": 15,
       "ok": true,
       "latest_pub": "2026-12-23"
     },
@@ -186,8 +186,7 @@
       "section": "vaccine",
       "method": "rss",
       "count": 0,
-      "ok": true,
-      "latest_pub": "2026-10-10"
+      "ok": false
     },
     "FDA 审批动态": {
       "section": "vaccine",
@@ -434,7 +433,7 @@
     "ACS Synthetic Biology": {
       "section": "synbio",
       "method": "api",
-      "count": 24,
+      "count": 25,
       "ok": true,
       "latest_pub": "2026-12-22"
     },
@@ -454,9 +453,8 @@
     "bioRxiv SynBio": {
       "section": "synbio",
       "method": "rss",
-      "count": 12,
-      "ok": true,
-      "latest_pub": "2026-12-22"
+      "count": 0,
+      "ok": false
     },
     "Nature Chemical Biology": {
       "section": "synbio",
@@ -595,7 +593,9 @@
     "fail": [
       "Fierce Biotech",
       "Fierce Pharma",
-      "Thunes"
+      "Thunes",
+      "WHO News",
+      "bioRxiv SynBio"
     ],
     "sudden_drop": [],
     "persistent_zero": [
@@ -603,8 +603,7 @@
       "Chainalysis Blog",
       "Lancet Infect Dis",
       "Lilian Weng",
-      "Nature Reviews Bioengineering",
-      "WHO News"
+      "Nature Reviews Bioengineering"
     ]
   }
 }
