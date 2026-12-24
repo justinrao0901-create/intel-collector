@@ -197,7 +197,7 @@
     "vaccine": {
       "candidates": [
         {
-          "id": 1585,
+          "id": 1555,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1199
         },
         {
-          "id": 1573,
+          "id": 1543,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1178
         },
         {
-          "id": 1580,
+          "id": 1550,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 991
         },
         {
-          "id": 1705,
+          "id": 1675,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 69
         },
         {
-          "id": 1706,
+          "id": 1676,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 69
         },
         {
-          "id": 1708,
+          "id": 1678,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 575,
-      "total_valid": 390,
+      "total_raw": 545,
+      "total_valid": 360,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1982,
+          "id": 1964,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 1200
         },
         {
-          "id": 1874,
+          "id": 1844,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 336
         },
         {
-          "id": 1930,
+          "id": 1900,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 173
         },
         {
-          "id": 1928,
+          "id": 1898,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 172
         },
         {
-          "id": 1924,
+          "id": 1894,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 168
         },
         {
-          "id": 1976,
+          "id": 1958,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1977,
+          "id": 1959,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1962,
+          "id": 1932,
           "source": "Cell Systems",
           "section": "synbio",
           "tier": "T1",
@@ -552,6 +552,51 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 293
+        },
+        {
+          "id": 1938,
+          "source": "bioRxiv SynBio",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Engineering Human XIST-Derived RNA-RBP Architectures in Yeast Reveals Combinatorial Design Rules for RNA-Guided Repression",
+          "link": "https://www.biorxiv.org/content/10.64898/2026.12.19.775515v1?rss=1",
+          "content": "Long noncoding RNAs (lncRNAs) can organize chromatin-associated proteins to regulate gene expression, but how lncRNA sequence, architecture, and protein recruitment combine to encode regulatory activity remains poorly understood. Here, we describe the development of a two-component synthetic system in Saccharomyces cerevisiae to reconstruct these interactions in an orthogonal context, and couple them to yeast growth. Using a MS2 RNA/MCP protein system we first show that co-expression of a nascent MS2 transcript and an MCP-Sir2 histone deacetylase fusion is sufficient to induce URA3 reporter gene silencing and growth delay, supporting a minimal model for lncRNA-mediated regulation. We then reconstructed regulatory features of human XIST by pairing synthetic repeat motif arrays with cognate RNA-binding proteins fused to Sir2. A-motif arrays containing eight repeats, consistent with the endogenous XIST repeat number, supported stronger growth delay than four or twelve motifs. Combinatorial screening, wherein we rearrange XIST repeat domains, results in altered silencing, suggesting that linear RNA architecture contributes to regulatory function. Together, these findings support a mode",
+          "pub_date": "2026-12-22",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 1939,
+          "source": "bioRxiv SynBio",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Exploring sugar signaling dynamics in industrial yeast strains with enhanced xylose metabolism",
+          "link": "https://www.biorxiv.org/content/10.64898/2026.12.19.775447v1?rss=1",
+          "content": "Lignocellulosic biomass is a promising renewable feedstock for biochemical production, but its hemicellulose fraction contains substantial levels of xylose which Saccharomyces cerevisiae does not naturally ferment. Although genetically engineered strains capable of xylose consumption have been developed, the utilization of xylose remains inefficient compared to glucose. A complex regulatory network dictates the phenotypical responses of the cell through the sensing of extracellular and intracellular sugars. Sensing of xylose may be a key bottleneck, as the yeast's sugar signaling pathways primarily respond to glucose and do not sense the pentose as a fermentable carbon sugar. Here, we investigated whether mutations that enhance xylose consumption impact sugar signaling by employing fluorescent biosensors to monitor the in vivo sugar signalome of xylose-consuming strains derived from the industrial PE-2 strain. Biosensor validation in industrial strains with different xylose assimilation pathways confirmed functional glucose signaling in the PE-2 background. However, while xylose isomerase-based strains demonstrated the previously reported xylose-induced activation of the SUC2p and",
+          "pub_date": "2026-12-21",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1199
+        },
+        {
+          "id": 1940,
+          "source": "bioRxiv SynBio",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Genetic code refactoring enables selective genetic communication in the gut microbiome",
+          "link": "https://www.biorxiv.org/content/10.64898/2026.12.19.775473v1?rss=1",
+          "content": "The gut microbiome is composed of hundreds of species, with this dynamic community sharing genetic material across distinct taxa. Enabled by the universality of the genetic code, horizontal gene transfer is critical for long-term bacterial evolution but detrimental for in situ investigation of the microbiome, compromising the efficacy and biosecurity of biotherapeutics. Synthetic bacteria with reprogrammed genetic codes provide a route toward controlling gene transfer but were limited to plasmid-based systems in vitro. Here, we evolve a recoded E. coli strain, Syn61, to increase survival in competitive conditions. We refactor the genetic code throughout the genome, enabling the antibiotic-free maintenance of orthogonality within complex microbial communities. This reinforces biocontainment, preventing the leakage of synthetic genes into environmental organisms. In the mouse gut, we selectively transfer a refactored gene to a target synthetic strain, therefore demonstrating selective genetic communication as a new-to-nature property in a real-world environment.",
+          "pub_date": "2026-12-21",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1076
         }
       ],
       "quota": {
@@ -559,14 +604,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 193,
-      "total_valid": 33,
-      "total_candidates": 8
+      "total_raw": 205,
+      "total_valid": 41,
+      "total_candidates": 11
     },
     "cross": {
       "candidates": [
         {
-          "id": 1706,
+          "id": 1676,
           "source": "Sci Transl Med",
           "section": "cross",
           "tier": "T1",
@@ -581,7 +626,7 @@
           "word_count": 69
         },
         {
-          "id": 1710,
+          "id": 1680,
           "source": "Sci Transl Med",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +671,7 @@
           "word_count": 371
         },
         {
-          "id": 1874,
+          "id": 1844,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +701,7 @@
           "word_count": 333
         },
         {
-          "id": 2069,
+          "id": 2051,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +731,7 @@
           "word_count": 303
         },
         {
-          "id": 1962,
+          "id": 1932,
           "source": "Cell Systems",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +746,7 @@
           "word_count": 293
         },
         {
-          "id": 2070,
+          "id": 2052,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -721,14 +766,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 61,
-      "total_valid": 52,
+      "total_raw": 57,
+      "total_valid": 48,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1855,
+          "id": 1825,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -743,7 +788,7 @@
           "word_count": 50
         },
         {
-          "id": 1856,
+          "id": 1826,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 1857,
+          "id": 1827,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -785,7 +830,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 2078,
+          "id": 2060,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -800,7 +845,7 @@
           "word_count": 463
         },
         {
-          "id": 2081,
+          "id": 2063,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +860,7 @@
           "word_count": 494
         },
         {
-          "id": 2091,
+          "id": 2073,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +875,7 @@
           "word_count": 113
         },
         {
-          "id": 2108,
+          "id": 2090,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +890,7 @@
           "word_count": 531
         },
         {
-          "id": 2105,
+          "id": 2087,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +905,7 @@
           "word_count": 387
         },
         {
-          "id": 2106,
+          "id": 2088,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +920,7 @@
           "word_count": 434
         },
         {
-          "id": 2107,
+          "id": 2089,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +935,7 @@
           "word_count": 375
         },
         {
-          "id": 2095,
+          "id": 2077,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +950,7 @@
           "word_count": 276
         },
         {
-          "id": 2094,
+          "id": 2076,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1025,7 +1070,7 @@
           "word_count": 1200
         },
         {
-          "id": 2076,
+          "id": 2058,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1040,7 +1085,7 @@
           "word_count": 452
         },
         {
-          "id": 2077,
+          "id": 2059,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1055,7 +1100,7 @@
           "word_count": 470
         },
         {
-          "id": 2090,
+          "id": 2072,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1070,7 +1115,7 @@
           "word_count": 158
         },
         {
-          "id": 2079,
+          "id": 2061,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1096,8 +1141,8 @@
     }
   },
   "meta": {
-    "total_raw": 2122,
-    "dup": 629,
+    "total_raw": 2104,
+    "dup": 633,
     "nocontent": 104,
     "noise": 8
   }
