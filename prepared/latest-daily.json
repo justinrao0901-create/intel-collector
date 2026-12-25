@@ -160,9 +160,9 @@
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-          "link": "https://arxiv.org/abs/2612.39594",
-          "content": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing W_{max} yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight W_{max} settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by 1.80--2.15times, reduces 300-step wall-clock time by 1.70--2.11times, and accelerates time to target AIME accuracy by 1.47--2.24times at comparable or higher final accuracy, with staleness near 2-",
+          "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+          "link": "https://arxiv.org/abs/2612.39578",
+          "content": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for s",
           "pub_date": "2026-12-22T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -175,9 +175,9 @@
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Polyphase Looped Language Models",
-          "link": "https://arxiv.org/abs/2612.39608",
-          "content": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the loop of its own. A polyphase looped language model instead parameterizes a neighborhood of the state that its loop has reached with a sinusoidal embedding of a phase, and computes K states in this neighborhood side by side in one forward pass. It predicts with the average of their next-token distributions and is trained on the negative log-likelihood of this average. From 140M to 1.3B parameters, p",
+          "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+          "link": "https://arxiv.org/abs/2612.39741",
+          "content": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by this observation, we propose DESA (Delivered-Energy Spectral Allocation), a spectral merging method that explicitly reallocates expert-level delivered energy while preserving a shared spectral frame. DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose capabilities are sensitive to reduced budget. Across both lan",
           "pub_date": "2026-12-22T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -191,13 +191,13 @@
         "max": 7
       },
       "total_raw": 1229,
-      "total_valid": 872,
+      "total_valid": 873,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1477,
+          "id": 1474,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 884
         },
         {
-          "id": 1487,
+          "id": 1484,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 861
         },
         {
-          "id": 1472,
+          "id": 1469,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 848
         },
         {
-          "id": 1349,
+          "id": 1346,
           "source": "Science",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 64
         },
         {
-          "id": 1360,
+          "id": 1357,
           "source": "Science",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 64
         },
         {
-          "id": 1641,
+          "id": 1638,
           "source": "PLoS Pathogens",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 1200
         },
         {
-          "id": 1597,
+          "id": 1594,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 69
         },
         {
-          "id": 1314,
+          "id": 1311,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 699
         },
         {
-          "id": 1490,
+          "id": 1487,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 373
         },
         {
-          "id": 1491,
+          "id": 1488,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 337
         },
         {
-          "id": 1492,
+          "id": 1489,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 276
         },
         {
-          "id": 1317,
+          "id": 1314,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 171
         },
         {
-          "id": 1318,
+          "id": 1315,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 114
         },
         {
-          "id": 1379,
+          "id": 1376,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 502,
-      "total_valid": 327,
+      "total_raw": 499,
+      "total_valid": 324,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1830,
+          "id": 1827,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 1098
         },
         {
-          "id": 1834,
+          "id": 1831,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 1042
         },
         {
-          "id": 1762,
+          "id": 1759,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 192
         },
         {
-          "id": 1816,
+          "id": 1813,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 192
         },
         {
-          "id": 1820,
+          "id": 1817,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 183
         },
         {
-          "id": 1831,
+          "id": 1828,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1826,
+          "id": 1823,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1827,
+          "id": 1824,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1199
         },
         {
-          "id": 1828,
+          "id": 1825,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -581,7 +581,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 1341,
+          "id": 1338,
           "source": "Science",
           "section": "cross",
           "tier": "T1",
@@ -596,7 +596,7 @@
           "word_count": 64
         },
         {
-          "id": 1357,
+          "id": 1354,
           "source": "Science",
           "section": "cross",
           "tier": "T1",
@@ -611,7 +611,7 @@
           "word_count": 64
         },
         {
-          "id": 1359,
+          "id": 1356,
           "source": "Science",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +626,7 @@
           "word_count": 64
         },
         {
-          "id": 1832,
+          "id": 1829,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 1835,
+          "id": 1832,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 1273,
+          "id": 1270,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 280
         },
         {
-          "id": 1266,
+          "id": 1263,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 247
         },
         {
-          "id": 1258,
+          "id": 1255,
           "source": "Nature",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 243
         },
         {
-          "id": 1927,
+          "id": 1924,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 147
         },
         {
-          "id": 1762,
+          "id": 1759,
           "source": "Metabolic Engineering",
           "section": "cross",
           "tier": "T1",
@@ -743,7 +743,7 @@
     "china": {
       "candidates": [
         {
-          "id": 1712,
+          "id": 1709,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 1713,
+          "id": 1710,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 1724,
+          "id": 1721,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -800,7 +800,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1935,
+          "id": 1932,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +815,7 @@
           "word_count": 489
         },
         {
-          "id": 1940,
+          "id": 1937,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +830,7 @@
           "word_count": 489
         },
         {
-          "id": 1942,
+          "id": 1939,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +845,7 @@
           "word_count": 509
         },
         {
-          "id": 1950,
+          "id": 1947,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +860,7 @@
           "word_count": 190
         },
         {
-          "id": 1949,
+          "id": 1946,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +875,7 @@
           "word_count": 177
         },
         {
-          "id": 1964,
+          "id": 1961,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -890,7 +890,7 @@
           "word_count": 146
         },
         {
-          "id": 1965,
+          "id": 1962,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -905,7 +905,7 @@
           "word_count": 130
         },
         {
-          "id": 34,
+          "id": 37,
           "source": "HuggingFace Daily Papers",
           "section": "payment",
           "tier": "T1",
@@ -980,7 +980,7 @@
           "word_count": 1199
         },
         {
-          "id": 1936,
+          "id": 1933,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +995,7 @@
           "word_count": 438
         },
         {
-          "id": 1937,
+          "id": 1934,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +1010,7 @@
           "word_count": 485
         },
         {
-          "id": 1939,
+          "id": 1936,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1025,7 +1025,7 @@
           "word_count": 472
         },
         {
-          "id": 1946,
+          "id": 1943,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1040,7 +1040,7 @@
           "word_count": 151
         },
         {
-          "id": 1966,
+          "id": 1963,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1055,7 +1055,7 @@
           "word_count": 507
         },
         {
-          "id": 1945,
+          "id": 1942,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -1070,7 +1070,7 @@
           "word_count": 151
         },
         {
-          "id": 1963,
+          "id": 1960,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -1096,8 +1096,8 @@
     }
   },
   "meta": {
-    "total_raw": 1980,
-    "dup": 628,
+    "total_raw": 1977,
+    "dup": 627,
     "nocontent": 91,
     "noise": 8
   }
