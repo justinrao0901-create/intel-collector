@@ -155,15 +155,15 @@
           "word_count": 1200
         },
         {
-          "id": 28,
+          "id": 26,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-          "link": "https://arxiv.org/abs/2612.38897",
-          "content": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During streaming inference, fork-and-commit duplex inference architecture allows the parent stream to continuously process incoming frames while a forked decoder generates a response, which is then committed to the parent stream's memory. With codec-based tokenization, OV2.5-9B outperforms Qwen3.5-9B with uniform frame sampling on 22 of 23 offline video benchmarks. On 10 benchmarks, it matches or exceeds Qw",
-          "pub_date": "2026-12-22T19:00:00.000Z",
+          "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+          "link": "https://arxiv.org/abs/2612.31967",
+          "content": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective",
+          "pub_date": "2026-12-23T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -175,9 +175,9 @@
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-          "link": "https://arxiv.org/abs/2612.39578",
-          "content": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for s",
+          "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+          "link": "https://arxiv.org/abs/2612.38897",
+          "content": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During streaming inference, fork-and-commit duplex inference architecture allows the parent stream to continuously process incoming frames while a forked decoder generates a response, which is then committed to the parent stream's memory. With codec-based tokenization, OV2.5-9B outperforms Qwen3.5-9B with uniform frame sampling on 22 of 23 offline video benchmarks. On 10 benchmarks, it matches or exceeds Qw",
           "pub_date": "2026-12-22T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -197,7 +197,7 @@
     "vaccine": {
       "candidates": [
         {
-          "id": 1478,
+          "id": 1472,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 884
         },
         {
-          "id": 1488,
+          "id": 1482,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 861
         },
         {
-          "id": 1473,
+          "id": 1467,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -272,37 +272,7 @@
           "word_count": 64
         },
         {
-          "id": 1670,
-          "source": "Nature Communications",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Prioritizing healthcare workers for Lassa fever vaccination in Nigeria",
-          "link": "https://www.nature.com/articles/s41467-026-80922-w",
-          "content": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80922-w This work estimates the burden of Lassa fever in Nigerian healthcare workers. Per-dose benefits of a hypothetical vaccine are predicted to be three times greater when targeting healthcare workers relative to other population groups in the community.",
-          "pub_date": "2026-12-24",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 339
-        },
-        {
-          "id": 1671,
-          "source": "Nature Communications",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Cross-sectional study of highly pathogenic avian influenza H5 virus exposure among goats and sheep in Pakistan",
-          "link": "https://www.nature.com/articles/s41467-026-80927-5",
-          "content": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80927-5 Authors show serological evidence of exposure in goats and sheep to highly pathogenic avian influenza H5N1 in Pakistan. This highlights that small ruminants are overlooked hosts and broader influenza surveillance is needed for pandemic preparedness.",
-          "pub_date": "2026-12-24",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 339
-        },
-        {
-          "id": 1639,
+          "id": 1633,
           "source": "PLoS Pathogens",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +287,7 @@
           "word_count": 1200
         },
         {
-          "id": 1598,
+          "id": 1592,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +317,7 @@
           "word_count": 699
         },
         {
-          "id": 1491,
+          "id": 1485,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +332,7 @@
           "word_count": 373
         },
         {
-          "id": 1492,
+          "id": 1486,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +347,7 @@
           "word_count": 337
         },
         {
-          "id": 1493,
+          "id": 1487,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -420,6 +390,36 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 114
+        },
+        {
+          "id": 1376,
+          "source": "JAMA",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "FDA Approves Weekly Insulin for Pediatric Type 2 Diabetes",
+          "link": "https://jamanetwork.com/journals/jama/fullarticle/2857201",
+          "content": "The US Food and Drug Administration (FDA) approved the first once-weekly insulin for pediatric patients aged 10 years or older with type 2 diabetes. The injection was approved for adults earlier this year.",
+          "pub_date": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 205
+        },
+        {
+          "id": 1230,
+          "source": "Endpoints News",
+          "section": "vaccine",
+          "tier": "T2",
+          "priority": 4,
+          "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+          "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+          "content": "Ionis Pharmaceuticals has spelled out the terms on which it is walking away from Wainua, the gene-silencing rare disease drug it developed and sold together with AstraZeneca, and which suffered a nasty clinical trial failure ...",
+          "pub_date": "Thu, 24 Dec 2026 11:42:29 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 228
         }
       ],
       "quota": {
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 508,
-      "total_valid": 332,
+      "total_raw": 494,
+      "total_valid": 319,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1836,
+          "id": 1822,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 1098
         },
         {
-          "id": 1840,
+          "id": 1826,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 1042
         },
         {
-          "id": 1760,
+          "id": 1746,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 192
         },
         {
-          "id": 1814,
+          "id": 1800,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 192
         },
         {
-          "id": 1818,
+          "id": 1804,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 183
         },
         {
-          "id": 1837,
+          "id": 1823,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1835,
+          "id": 1821,
           "source": "Nature Chemical Biology",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,22 @@
           "word_count": 125
         },
         {
-          "id": 1824,
+          "id": 1879,
+          "source": "Nature Reviews Bioengineering",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Beyond CAR design",
+          "link": "https://www.nature.com/articles/s44222-026-00517-4",
+          "content": "Nature Reviews Bioengineering, Published online: 09 December 2026; doi:10.1038/s44222-026-00517-4 Chimeric antigen receptor engineering is moving beyond receptor design. As therapeutic applications expand, cell identity, tissue context, manufacturing and delivery become inseparable design choices. This Focus issue examines how these choices can be matched to disease, and why progress requires more appropriate and controlled comparisons across increasingly diverse platforms rather than simply more elaborate engineering.",
+          "pub_date": "2026-12-09",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 524
+        },
+        {
+          "id": 1810,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +569,7 @@
           "word_count": 1200
         },
         {
-          "id": 1825,
+          "id": 1811,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +584,7 @@
           "word_count": 1199
         },
         {
-          "id": 1826,
+          "id": 1812,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -589,9 +604,9 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 185,
-      "total_valid": 39,
-      "total_candidates": 10
+      "total_raw": 189,
+      "total_valid": 40,
+      "total_candidates": 11
     },
     "cross": {
       "candidates": [
@@ -641,7 +656,7 @@
           "word_count": 64
         },
         {
-          "id": 1838,
+          "id": 1824,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +671,7 @@
           "word_count": 1200
         },
         {
-          "id": 1841,
+          "id": 1827,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -669,21 +684,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 1673,
-          "source": "Nature Communications",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Feeding-mode-defined microbial communities modulate prebiotic responses and alter colonic motility in early life",
-          "link": "https://www.nature.com/articles/s41467-026-80857-2",
-          "content": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80857-2 Here, using donor-derived infant faecal fermentations, the authors show that prebiotics modulate microbial communities differently depending on whether infants are breastfed or formula-fed, and in an experimental gut model, identify substances produced by gut bacteria that influence intestinal movement.",
-          "pub_date": "2026-12-24",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 394
         },
         {
           "id": 1270,
@@ -731,7 +731,22 @@
           "word_count": 243
         },
         {
-          "id": 1760,
+          "id": 1923,
+          "source": "Nature Methods",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "How is the dynamic between human scientists and AI agents unfolding?",
+          "link": "https://www.nature.com/articles/s41592-026-03408-z",
+          "content": "Nature Methods, Published online: 23 December 2026; doi:10.1038/s41592-026-03408-z A question for Stanford University computer scientist James Zou.",
+          "pub_date": "2026-12-23",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 147
+        },
+        {
+          "id": 1746,
           "source": "Metabolic Engineering",
           "section": "cross",
           "tier": "T1",
@@ -751,14 +766,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 51,
-      "total_valid": 42,
+      "total_raw": 58,
+      "total_valid": 44,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1718,
+          "id": 1704,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +788,7 @@
           "word_count": 50
         },
         {
-          "id": 1719,
+          "id": 1705,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -788,7 +803,7 @@
           "word_count": 50
         },
         {
-          "id": 1730,
+          "id": 1716,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -815,7 +830,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1933,
+          "id": 1931,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +845,7 @@
           "word_count": 489
         },
         {
-          "id": 1938,
+          "id": 1936,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +860,7 @@
           "word_count": 489
         },
         {
-          "id": 1940,
+          "id": 1938,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +875,7 @@
           "word_count": 509
         },
         {
-          "id": 1948,
+          "id": 1946,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +890,7 @@
           "word_count": 190
         },
         {
-          "id": 1947,
+          "id": 1945,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +905,7 @@
           "word_count": 177
         },
         {
-          "id": 1962,
+          "id": 1960,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -905,7 +920,7 @@
           "word_count": 146
         },
         {
-          "id": 1963,
+          "id": 1961,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -918,21 +933,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 130
-        },
-        {
-          "id": 40,
-          "source": "HuggingFace Daily Papers",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
-          "link": "https://arxiv.org/abs/2612.37769",
-          "content": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, each described by what he usually does and how well: a few statistics and ratings from his club seasons before the tournament. We test this on broadcast tracking of the 2022 FIFA World Cup. At every action on the ball we forecast the type of action, and for a pass the intended receiver, the height and the end point; for a carry, its end point. First, the network reads the scene: where every player is and how he moves, but not who he is. Then the descriptors are added, and each forecast gets its own set of them. In cross-validation over 44 matches and on ten held-out test matches, the descriptors improve the forecast of the action and of the receiver, and both improve even for players the mode",
-          "pub_date": "2026-12-21T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         },
         {
           "id": 54,
@@ -995,7 +995,7 @@
           "word_count": 1199
         },
         {
-          "id": 1934,
+          "id": 1932,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +1010,7 @@
           "word_count": 438
         },
         {
-          "id": 1935,
+          "id": 1933,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1025,7 +1025,7 @@
           "word_count": 485
         },
         {
-          "id": 1937,
+          "id": 1935,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1040,7 +1040,7 @@
           "word_count": 472
         },
         {
-          "id": 1944,
+          "id": 1942,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1055,7 +1055,7 @@
           "word_count": 151
         },
         {
-          "id": 1964,
+          "id": 1962,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1070,7 +1070,7 @@
           "word_count": 507
         },
         {
-          "id": 1943,
+          "id": 1941,
           "source": "PaymentsDive",
           "section": "payment",
           "tier": "T2",
@@ -1085,7 +1085,7 @@
           "word_count": 151
         },
         {
-          "id": 1961,
+          "id": 1959,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -1105,14 +1105,14 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 51,
-      "total_valid": 23,
-      "total_candidates": 19
+      "total_raw": 50,
+      "total_valid": 22,
+      "total_candidates": 18
     }
   },
   "meta": {
-    "total_raw": 1978,
-    "dup": 621,
+    "total_raw": 1976,
+    "dup": 628,
     "nocontent": 91,
     "noise": 8
   }
