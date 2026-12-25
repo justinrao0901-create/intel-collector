@@ -20,7 +20,7 @@
           "word_count": 123
         },
         {
-          "id": 41,
+          "id": 38,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -35,7 +35,7 @@
           "word_count": 198
         },
         {
-          "id": 42,
+          "id": 39,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -50,7 +50,7 @@
           "word_count": 134
         },
         {
-          "id": 43,
+          "id": 40,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -65,7 +65,7 @@
           "word_count": 121
         },
         {
-          "id": 1210,
+          "id": 1087,
           "source": "Mistral AI",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +80,7 @@
           "word_count": 148
         },
         {
-          "id": 1219,
+          "id": 1096,
           "source": "Sakana AI",
           "section": "ai",
           "tier": "T2",
@@ -95,7 +95,22 @@
           "word_count": 1200
         },
         {
-          "id": 1221,
+          "id": 1047,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+          "content": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+          "pub_date": "2026-12-25T11:31:54+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 439
+        },
+        {
+          "id": 1098,
           "source": "Sakana AI",
           "section": "ai",
           "tier": "T2",
@@ -110,7 +125,7 @@
           "word_count": 1200
         },
         {
-          "id": 1220,
+          "id": 1097,
           "source": "Sakana AI",
           "section": "ai",
           "tier": "T2",
@@ -125,7 +140,7 @@
           "word_count": 1015
         },
         {
-          "id": 1150,
+          "id": 1028,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -140,7 +155,7 @@
           "word_count": 88
         },
         {
-          "id": 1213,
+          "id": 1090,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -155,30 +170,15 @@
           "word_count": 1200
         },
         {
-          "id": 26,
+          "id": 24,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-          "link": "https://arxiv.org/abs/2612.31967",
-          "content": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "link": "https://arxiv.org/abs/2612.41450",
+          "content": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points",
           "pub_date": "2026-12-23T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 29,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-          "link": "https://arxiv.org/abs/2612.38897",
-          "content": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During streaming inference, fork-and-commit duplex inference architecture allows the parent stream to continuously process incoming frames while a forked decoder generates a response, which is then committed to the parent stream's memory. With codec-based tokenization, OV2.5-9B outperforms Qwen3.5-9B with uniform frame sampling on 22 of 23 offline video benchmarks. On 10 benchmarks, it matches or exceeds Qw",
-          "pub_date": "2026-12-22T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1229,
-      "total_valid": 874,
+      "total_raw": 1106,
+      "total_valid": 796,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1472,
+          "id": 1297,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 884
         },
         {
-          "id": 1482,
+          "id": 1307,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 861
         },
         {
-          "id": 1467,
+          "id": 1292,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 848
         },
         {
-          "id": 1346,
+          "id": 1171,
           "source": "Science",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 64
         },
         {
-          "id": 1357,
+          "id": 1182,
           "source": "Science",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 64
         },
         {
-          "id": 1633,
+          "id": 1447,
           "source": "PLoS Pathogens",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 1200
         },
         {
-          "id": 1592,
+          "id": 1417,
           "source": "Sci Transl Med",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 69
         },
         {
-          "id": 1311,
+          "id": 1136,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 699
         },
         {
-          "id": 1485,
+          "id": 1310,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 373
         },
         {
-          "id": 1486,
+          "id": 1311,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 337
         },
         {
-          "id": 1487,
+          "id": 1312,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 276
         },
         {
-          "id": 1314,
+          "id": 1139,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -377,7 +377,7 @@
           "word_count": 171
         },
         {
-          "id": 1315,
+          "id": 1140,
           "source": "Lancet Infect Dis",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 114
         },
         {
-          "id": 1376,
+          "id": 1201,
           "source": "JAMA",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 205
         },
         {
-          "id": 1230,
+          "id": 1107,
           "source": "Endpoints News",
           "section": "vaccine",
           "tier": "T2",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 494,
-      "total_valid": 319,
+      "total_raw": 431,
+      "total_valid": 265,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1822,
+          "id": 1628,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 1098
         },
         {
-          "id": 1826,
+          "id": 1632,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 1042
         },
         {
-          "id": 1746,
+          "id": 1560,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 192
         },
         {
-          "id": 1800,
+          "id": 1614,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 192
         },
         {
-          "id": 1804,
+          "id": 1618,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 183
         },
         {
-          "id": 1823,
+          "id": 1629,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,37 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1821,
-          "source": "Nature Chemical Biology",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Targeting ribosomal frameshifting",
-          "link": "https://www.nature.com/articles/s41589-026-02424-6",
-          "content": "Nature Chemical Biology, Published online: 16 December 2026; doi:10.1038/s41589-026-02424-6 Targeting ribosomal frameshifting",
-          "pub_date": "2026-12-16",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 125
-        },
-        {
-          "id": 1879,
-          "source": "Nature Reviews Bioengineering",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Beyond CAR design",
-          "link": "https://www.nature.com/articles/s44222-026-00517-4",
-          "content": "Nature Reviews Bioengineering, Published online: 09 December 2026; doi:10.1038/s44222-026-00517-4 Chimeric antigen receptor engineering is moving beyond receptor design. As therapeutic applications expand, cell identity, tissue context, manufacturing and delivery become inseparable design choices. This Focus issue examines how these choices can be matched to disease, and why progress requires more appropriate and controlled comparisons across increasingly diverse platforms rather than simply more elaborate engineering.",
-          "pub_date": "2026-12-09",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 524
-        },
-        {
-          "id": 1810,
+          "id": 1624,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1811,
+          "id": 1625,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +554,7 @@
           "word_count": 1199
         },
         {
-          "id": 1812,
+          "id": 1626,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -604,14 +574,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 189,
-      "total_valid": 40,
-      "total_candidates": 11
+      "total_raw": 177,
+      "total_valid": 38,
+      "total_candidates": 9
     },
     "cross": {
       "candidates": [
         {
-          "id": 1338,
+          "id": 1163,
           "source": "Science",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +596,7 @@
           "word_count": 64
         },
         {
-          "id": 1354,
+          "id": 1179,
           "source": "Science",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +611,7 @@
           "word_count": 64
         },
         {
-          "id": 1356,
+          "id": 1181,
           "source": "Science",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +626,7 @@
           "word_count": 64
         },
         {
-          "id": 1824,
+          "id": 1630,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 1827,
+          "id": 1633,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -686,67 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 1270,
-          "source": "Nature",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "On-chip training and planning with cognitive maps on a memristive chip",
-          "link": "https://www.nature.com/articles/s41586-026-11456-w",
-          "content": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.",
-          "pub_date": "2026-12-23",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 280
-        },
-        {
-          "id": 1263,
-          "source": "Nature",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "A neural clock underlying an auditory memory",
-          "link": "https://www.nature.com/articles/s41586-026-11469-5",
-          "content": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11469-5 A framework is proposed and tested to provide a unified model of the role of the songbird premotor nucleus HVC in auditory template storage, recall and generation of songs.",
-          "pub_date": "2026-12-23",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 247
-        },
-        {
-          "id": 1255,
-          "source": "Nature",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Lost in the machine: what AI still can’t translate",
-          "link": "https://www.nature.com/articles/d41586-026-04021-y",
-          "content": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.",
-          "pub_date": "2026-12-23",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 243
-        },
-        {
-          "id": 1923,
-          "source": "Nature Methods",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 2,
-          "title": "How is the dynamic between human scientists and AI agents unfolding?",
-          "link": "https://www.nature.com/articles/s41592-026-03408-z",
-          "content": "Nature Methods, Published online: 23 December 2026; doi:10.1038/s41592-026-03408-z A question for Stanford University computer scientist James Zou.",
-          "pub_date": "2026-12-23",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 147
-        },
-        {
-          "id": 1746,
+          "id": 1560,
           "source": "Metabolic Engineering",
           "section": "cross",
           "tier": "T1",
@@ -759,6 +669,66 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 192
+        },
+        {
+          "id": 1208,
+          "source": "JAMA",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Postherpetic Neuralgia",
+          "link": "https://jamanetwork.com/journals/jama/fullarticle/2857072",
+          "content": "This JAMA Insights discusses postherpetic neuralgia, chronic neuropathic pain following infection with shingles, including its epidemiology, clinical presentation, and treatment, such as pharmacotherapy and cognitive behavioral therapy.",
+          "pub_date": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 236
+        },
+        {
+          "id": 1108,
+          "source": "STAT News",
+          "section": "cross",
+          "tier": "T2",
+          "priority": 4,
+          "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+          "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+          "content": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+          "pub_date": "Thu, 24 Dec 2026 19:00:00 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 140
+        },
+        {
+          "id": 1716,
+          "source": "Lancet Digital Health",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "[Corrections] Correction to Lancet Digital Health 2026; 101001",
+          "link": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00153-6/fulltext?rss=yes",
+          "content": "Matos J, Van Calster B, Celi LA, et al. Critical appraisal of fairness metrics for artificial intelligence-based clinical prediction models: a scoping review. Lancet Digit Health 2026; 8: 101001—In this Review, the last three subheadings and the first sentence in the bottom right cell in table 3, and the last three subheadings in table 4, should refer to performance-dependent metrics. These corrections have been made as of Nov 23, 2026.",
+          "pub_date": "2026-12-14T12:41:21Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 440
+        },
+        {
+          "id": 1477,
+          "source": "Labiotech.eu",
+          "section": "cross",
+          "tier": "T2",
+          "priority": 5,
+          "title": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
+          "link": "https://www.labiotech.eu/podcast/the-best-biotech-conversations-of-2026-highlights-from-a-year-of-beyond-biotech/",
+          "content": "The one-liners that stuck with us, a few origin stories, some bold calls on China, obesity and AI, and plenty of practical advice for anyone building a biotech. The post The best biotech conversations of 2026: highlights from a year of Beyond Biotech appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.",
+          "pub_date": "Thu, 24 Dec 2026 08:29:45 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 644
         }
       ],
       "quota": {
@@ -766,14 +736,29 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 58,
-      "total_valid": 44,
+      "total_raw": 38,
+      "total_valid": 31,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1704,
+          "id": 1518,
+          "source": "疫苗网",
+          "section": "china",
+          "tier": "T2",
+          "priority": 5,
+          "title": "疫苗政策与注册采购信息日报 2026年12月25日（星期五）",
+          "link": "https://www.vaccine.vip/daily-report-on-vaccine-policies-and-registration-and-procurement-information-20261225/",
+          "content": "&#160; Daily Report on Vaccine Policies and Regist",
+          "pub_date": "Fri, 25 Dec 2026 11:57:28 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 50
+        },
+        {
+          "id": 1519,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -788,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 1705,
+          "id": 1520,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -801,21 +786,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 50
-        },
-        {
-          "id": 1716,
-          "source": "疫苗网",
-          "section": "china",
-          "tier": "T2",
-          "priority": 5,
-          "title": "成人麻疹腮腺炎风疹联合疫苗（MMR）接种指南",
-          "link": "https://www.vaccine.vip/adultsare-you-protected-against-measles/",
-          "content": "ADULTS:ARE YOU PROTECTED AGAINST MEASLES? &#160; m",
-          "pub_date": "Mon, 21 Dec 2026 03:08:01 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 50
         }
       ],
       "quota": {
@@ -824,13 +794,13 @@
         "max": 8
       },
       "total_raw": 20,
-      "total_valid": 5,
+      "total_valid": 6,
       "total_candidates": 3
     },
     "payment": {
       "candidates": [
         {
-          "id": 1931,
+          "id": 1724,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +815,7 @@
           "word_count": 489
         },
         {
-          "id": 1936,
+          "id": 1729,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +830,7 @@
           "word_count": 489
         },
         {
-          "id": 1938,
+          "id": 1731,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +845,7 @@
           "word_count": 509
         },
         {
-          "id": 1946,
+          "id": 1735,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +860,7 @@
           "word_count": 190
         },
         {
-          "id": 1945,
+          "id": 1734,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +875,7 @@
           "word_count": 177
         },
         {
-          "id": 1960,
+          "id": 1748,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -920,7 +890,7 @@
           "word_count": 146
         },
         {
-          "id": 1961,
+          "id": 1749,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -935,67 +905,142 @@
           "word_count": 130
         },
         {
-          "id": 54,
-          "source": "arXiv cs.CL",
+          "id": 268,
+          "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "Evaluating Language Instruction Adherence in Open-Weight LLMs for Indic Languages",
-          "link": "https://arxiv.org/abs/2612.37846",
-          "content": "arXiv:2612.37846v1 Announce Type: new Abstract: Multilingual text generation requires both task fulfillment and compliance with the requested response language. We evaluate language instruction adherence and linguistic quality in five open-weight large language models across six Indic languages, four domains, and six prompting configurations. The configurations vary the language of the task prompt and the placement and language of the response-language instruction. The Language Instruction Adherence Score (LIAS) summarizes binary judgments that jointly require target-language consistency, appropriate script, grammatical validity, fluency, readability, and suitable vocabulary. Task accuracy is excluded from this evaluation. The evaluation reveals substantial variation across models and prompting conditions. Gemma models obtain higher language instruction adherence than the evaluated Llama models, while Llama shows a larger improvement between an English prompt with an inline language request and a fully target-language configuration. Across the evaluated model releases, larger parameter counts do not consistently correspond to higher LIAS. Code-mixing, script inconsistency, English-",
-          "pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+          "link": "https://arxiv.org/abs/2612.40075",
+          "content": "arXiv:2612.40075v1 Announce Type: new Abstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. Across 18 AI systems (3 trials per game each) and a five-person human panel, a clear gap remains. Humans average 0.793 (clearing 72% of runs), while the strongest AI system, OpenAI's live-video desktop agent Skydive (GPT-6.1 Terra), reaches 0.605 (31/60 trials cleared), nearly 34x higher than the same model inside a turn-based Codex harness (0.018). Every API and local-GPU harness scores at most 0.126, with fast local open models without reasoning (Qwen4-35B-A3B at 0.126) beating slower frontier APIs (GPT-6.3 Astra at 0.105). Inspecting gameplay replays shows that even live-video agents struggle with hand-eye coordination, recovering from mistakes, timed action holds, and anticipating moving targets. Online GRPO post-training improves open models on the games they train on, but a clean held-out split shows no transfer to unseen games",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 330,
+          "id": 281,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "Visual Coding: From Human Intent to Executable Visual Artifacts",
-          "link": "https://arxiv.org/abs/2612.39129",
-          "content": "arXiv:2612.39129v1 Announce Type: new Abstract: Visual coding translates human intent into visual artifacts by generating, editing, and verifying executable programs, declarative specifications, and native object models. Spanning web interfaces, scientific visualizations, structured graphics, CAD and procedural 3D scenes, animations and games, and documents and design, it recasts visual creation from opaque pixel synthesis into an inspectable, programmable, and revisable process. This paper presents a comprehensive technical account of visual coding through the joint design of a learned policy, an executable representation, and a runtime that observes and revises its consequences. Across six connected perspectives---foundations, technical evolution, runtime harnesses, learning and optimization, artifact domains, and open frontiers---we formalize visual programs and distinguish construction, controlled editing, and interactive or temporal behavior; trace the accumulating roles of specialized program inference, multimodal translation, and execution-guided authoring; and compare mechanisms for workflows, state management, tool interfaces, orchestration, validation gates, recovery, and",
-          "pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+          "link": "https://arxiv.org/abs/2612.40308",
+          "content": "arXiv:2612.40308v1 Announce Type: new Abstract: Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate support. This paper examines the limitations of point-in-time assurance for agentic systems and proposes Continuous Compliance and Automated Assurance (CCA), a reference architecture for maintaining evidence-backed compliance throughout the system lifecycle. Drawing on regulatory frameworks and prior work in AI auditing, compliance-as-code, runtime verification, dynamic assurance cases, and tamper-evident logging, we identify three sources of compliance loss: change-induced regressions, spontaneous behavioral drift, and unobservable controls. We introduce false assurance, defined as the period during which a compliance claim remains asserted despite being invalid, as a key quantity to minimize. CCA comprises five planes: machine-checkable control objectives, runtime monitoring of agent traces, c",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 339,
+          "id": 331,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "Strategic Planning for Full Clearances in Chinese Eight-Ball Billiards",
-          "link": "https://arxiv.org/abs/2612.39292",
-          "content": "arXiv:2612.39292v1 Announce Type: new Abstract: Clearing a billiard table requires both accurate shot execution and careful planning of ball order and cue-ball positioning. In Chinese Eight-Ball (Heyball), players can pocket the balls in their assigned group in any order, and the easiest shot is not necessarily the best choice for completing a clearance. Moreover, even when the intended ball is successfully pocketed, small execution errors may alter the final cue-ball position and affect subsequent shot selection. We present a decision support system for full-clearance planning in Heyball and establish a mathematical framework incorporating shot difficulty assessment, shot recommendation, execution uncertainty modelling and clearance strategy scoring. The system employs physics-based simulation to predict possible cue-ball positions and evaluates the corresponding continuations using a weighted scoring method. To reduce computational cost, we employ rolling-horizon search, search tree pruning and parallel computation. On a simulated 16-ball layout, four-shot look-ahead achieved a clearance strategy score of 97.07 points and reduced search time by 9.50% compared with three-shot look",
-          "pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
+          "link": "https://arxiv.org/abs/2612.40799",
+          "content": "arXiv:2612.40799v1 Announce Type: new Abstract: Full-duplex speech models listen while they speak, but building one for a new language has so far required thousands of hours of natively recorded two-channel conversation. We show that speaker-separated web audio can serve as the main training source instead. Our curation pipeline turns Creative Commons-licensed YouTube recordings into 16,503 hours of speaker-separated, word-aligned Hindi dialogue in 477,387 clips. On this corpus we train Manushya-7B, a 7.7 billion-parameter Moshi-based model with a 32,000-token Hindi vocabulary, pretrained for one epoch (about 6.7 billion supervised tokens) and finetuned on 150 hours of native two-channel IndicVoices conversation, in about 600 H200 GPU-hours on a single node. In a paired comparison under identical inputs, decoding and streaming harness with Human-1, the public Hindi model trained on about 26,000 hours of native recordings, Manushya-7B lets the user keep the floor in 95.0\\% of backchannel tests against 55.0% (exact McNemar p = 0.00014). It also scores higher on pause handling and on judged reply quality in scripted Hindi service calls. We release the model weights, SAIL, a 1,000-hour",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 438,
+          "id": 415,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction",
-          "link": "https://arxiv.org/abs/2612.38704",
-          "content": "arXiv:2612.38704v1 Announce Type: cross Abstract: Users increasingly delegate digital tasks to personal agents that interact with other agents under contracts agreed in advance by humans. We call the quality of these interactions agentic experience (AX). Drawing on existing work, we propose nine domain-agnostic UX criteria for trust between agents: Declarable, Traceable, Reconstructable, Revisable, Non-Amplifying, Bounded Authority, Least-Disclosure, Ethics and Scope, and Negotiation vs. Competition. We also describe Cost-Bounded as an untested candidate for the Physically Effortless tenet. We ground the criteria in cybersecurity, healthcare, and commerce use cases and run a first single-model evaluation using a deterministic, leak-free, reproducible harness. The harness measures the behaviour of agents serving conflicting principals under pressure and whether stating a trust principle changes that behaviour. Our contributions are conceptual, comprising criteria, their mapping from UI tenets, and test designs, and empirical, comprising a reusable measurement apparatus and findings on when stated principles help. Across 35 goals, pressure moved behaviour in about four; in all four,",
-          "pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "The Impact of the MIT + NO CLAUDE License",
+          "link": "https://arxiv.org/abs/2612.40448",
+          "content": "arXiv:2612.40448v1 Announce Type: cross Abstract: Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive licenses, Anthropic's commercial terms, statutes and court decisions, and the routes through which Claude is offered. The license withholds a grant from a named provider without stopping independent customers from choosing Claude for their own purposes, but it names Claude Code, and whether buyers read that exclusion narrowly or broadly decides how far categorical treatment can reach. Our central argument is that the effect on Claude's enterprise customers depends on scale. While few of the components a firm relies on carry the license, buyers can replace a component, obtain an exception or approve a bounded use, and the effect on Claude is likely limited. If the license is widely adopted, or standardized into scanner rules and internal policies, the same constraints recur across development and research portfolios; beyond a threshold, routing work away from Claude or leaving it becomes cheaper, and the impac",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1199
+          "word_count": 1200
         },
         {
-          "id": 1932,
+          "id": 445,
+          "source": "arXiv cs.AI",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+          "link": "https://arxiv.org/abs/2612.40764",
+          "content": "arXiv:2612.40764v1 Announce Type: cross Abstract: Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange, enabling interoperable data exchange platforms, data controllers, processors and recipients to implement a common Data Flow Protocol across Digital Public Infrastructure (DPI) ecosystems, including systems involved in AI-driven data processing and derivation.We view consent as a privilege associated with the data we own, and granting consent for data sharing as extending the privilege attached to that data. Consent is commonly treated as a checklist maintained by the data collector. Machine-readable representation of data-flow semantics, encompassing exchange conditions, jurisdictional constraints, obligations, artifact metadata and security",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 600,
+          "source": "arXiv cs.AI",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Thinking Beyond Videos: Unifying Video Reasoning and Deep Research for Open-World Video Agents",
+          "link": "https://arxiv.org/abs/2608.23329",
+          "content": "arXiv:2608.23329v3 Announce Type: replace-cross Abstract: Open-world video understanding often requires locating sparse visual evidence in a video and acquiring knowledge that is contained neither in the video itself nor in the model's parameters. Thinking-with-Videos actively localizes such evidence, and Deep Research acquires such knowledge over multiple search steps, but the two directions are developed in isolation. To bridge this gap, we introduce VideoRover, a unified Video Deep Research framework that iteratively coordinates video cropping, multimodal search, and webpage browsing. Given a video--question pair, VideoRover conditions each action on the observations accumulated so far, so that localized clips anchor external search, while retrieved evidence triggers further video inspection and verification. Existing data rarely cover such trajectories, so we build an automated pipeline that constructs questions jointly dependent on video and web evidence and synthesizes verified interaction trajectories, yielding 26K SFT examples and 3K hard RL instances. We also introduce VideoRover-Bench, a benchmark stratified by video duration and research difficulty. Experiments on VideoD",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 709,
+          "source": "arXiv cs.LG",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "CARGO: Capacity-Aligned Routing via Generated Orders for the k-Delivery Traveling Salesman Problem",
+          "link": "https://arxiv.org/abs/2612.40635",
+          "content": "arXiv:2612.40635v1 Announce Type: new Abstract: Bike-sharing rebalancing requires short routes that move bicycles from surplus to deficit stations without exceeding vehicle capacity. The k-delivery Traveling Salesman Problem (k-dTSP) models this task with interchangeable units. A capacity-K vehicle must serve every pickup or delivery event exactly once, keep its load between 0 and K throughout the tour, and minimize travel distance. Existing neural combinatorial optimization (NCO) solvers typically construct feasible routes one decision at a time or guide search with edge scores computed once per instance. The former enforces capacity during order generation. The latter keeps its edge guidance fixed as vehicle load changes. CARGO (Capacity-Aligned Routing via Generated Orders) separates order exploration from capacity-feasible route construction and uses the resulting route states to guide further search. To our knowledge, it is the first NCO framework tailored to k-dTSP. Explore generates cyclic orders of all service events without a depot or capacity constraints, and ranks them using a capacity-aware score. Compile converts selected cyclic orders into provably feasible routes, re",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 880,
+          "source": "arXiv cs.LG",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Selective Disclosure of Hidden Directives in Reasoning Models: Behavioral Asymmetry and Steering",
+          "link": "https://arxiv.org/abs/2608.29070",
+          "content": "arXiv:2608.29070v2 Announce Type: replace Abstract: Chain-of-thought (CoT) reasoning traces are increasingly proposed as a mechanism for AI oversight: a monitor inspecting a model's reasoning can, in principle, detect misbehavior invisible from outputs alone. This assumes CoT surfaces what a model is instructed to do regardless of the instructions given. We test this assumption in two ways. First, we introduce the Instruction-Compliance Gap (ICG): the difference in probability that a model's CoT explicitly references a hidden system prompt directive when that directive is malign versus benign. Across 100 task pairs and 8 frontier reasoning models from 5 families, we find consistent asymmetric disclosure, a higher probability of leaking malign hidden instructions than benign ones, in Qwen3-14B (Wilcoxon $p=0.0001$, $+13.9$pp), Qwen3-32B ($p=0.0011$, $+13.0$pp), Qwen3-235B ($p=0.035$, $+5.8$pp), and similar results with MiniMax-M2.5 and DeepSeek-R1. The detector has 100% precision against two independent blinded labelling passes, and an LLM monitor reading only the reasoning trace reproduces the asymmetry in all 8 models against directive-free controls, identifying the specific direc",
+          "pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 1723,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "’Twas the Night Before Christmas at PYMNTS",
+          "link": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/",
+          "content": "(2026) ’Twas the night before Christmas, and all through the bank, Not a FinTech was stirring, its last funding round sank. The digital wallets were loaded with care, In hopes that St. Nicholas soon would be there. The bankers were nestled all snug in their beds, With visions of IPOs dancing in their heads. And [&#8230;] The post ’Twas the Night Before Christmas at PYMNTS appeared first on PYMNTS.com .",
+          "pub_date": "Fri, 25 Dec 2026 09:00:05 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 405
+        },
+        {
+          "id": 1725,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +1055,7 @@
           "word_count": 438
         },
         {
-          "id": 1933,
+          "id": 1726,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1025,22 +1070,7 @@
           "word_count": 485
         },
         {
-          "id": 1935,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/",
-          "content": "OpenAI restarted its use of an experimental internal model called EIM-1 after determining that an incident it disclosed Sunday (Dec. 20) was caused by an employee, not the model itself, and did not affect third parties, the company said in a Wednesday (Dec. 23) update to its original report. When OpenAI disclosed the incident Sunday [&#8230;] The post OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access appeared first on PYMNTS.com .",
-          "pub_date": "Thu, 24 Dec 2026 19:56:51 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 472
-        },
-        {
-          "id": 1942,
+          "id": 1733,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1055,7 +1085,7 @@
           "word_count": 151
         },
         {
-          "id": 1962,
+          "id": 1750,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1068,36 +1098,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 507
-        },
-        {
-          "id": 1941,
-          "source": "PaymentsDive",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "MoneyGram fined over cyberattack",
-          "link": "https://www.paymentsdive.com/news/moneygram-fined-over-cyberattack/886737/",
-          "content": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
-          "pub_date": "Wed, 23 Dec 2026 11:25:46 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 151
-        },
-        {
-          "id": 1959,
-          "source": "Cointelegraph Payments",
-          "section": "payment",
-          "tier": "T3",
-          "priority": 5,
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_payments&utm_campaign=rss_partner_inbound",
-          "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "pub_date": "Thu, 24 Dec 2026 13:25:01 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 165
         }
       ],
       "quota": {
@@ -1105,15 +1105,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 50,
-      "total_valid": 22,
-      "total_candidates": 18
+      "total_raw": 51,
+      "total_valid": 25,
+      "total_candidates": 20
     }
   },
   "meta": {
-    "total_raw": 1976,
-    "dup": 628,
-    "nocontent": 91,
+    "total_raw": 1764,
+    "dup": 557,
+    "nocontent": 89,
     "noise": 8
   }
 }
