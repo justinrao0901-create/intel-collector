@@ -4,7 +4,7 @@
   "total": 1248,
   "pool_size": 50,
   "surveys": 4,
-  "china": 11,
+  "china": 12,
   "papers": [
     {
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
@@ -41,7 +41,7 @@
       "link": "https://arxiv.org/abs/2612.37536",
       "upvotes": 211,
       "hn_points": 0,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-21",
       "is_survey": false,
@@ -55,7 +55,7 @@
       "link": "https://arxiv.org/abs/2612.34628",
       "upvotes": 201,
       "hn_points": 0,
-      "citations": null,
+      "citations": 0,
       "source": "HF Daily",
       "pub": "2026-12-20",
       "is_survey": false,
@@ -69,7 +69,7 @@
       "link": "https://arxiv.org/abs/2612.31362",
       "upvotes": 157,
       "hn_points": 0,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-17",
       "is_survey": true,
@@ -97,7 +97,7 @@
       "link": "https://arxiv.org/abs/2612.33656",
       "upvotes": 115,
       "hn_points": 0,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-19",
       "is_survey": false,
@@ -111,12 +111,27 @@
       "link": "https://arxiv.org/abs/2612.18102",
       "upvotes": 108,
       "hn_points": 0,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-10",
       "is_survey": false,
       "is_china": false,
       "score": 324
+    },
+    {
+      "id": "2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+      "link": "https://arxiv.org/abs/2612.41291",
+      "upvotes": 91,
+      "hn_points": 0,
+      "citations": 0,
+      "source": "HF Daily+alphaXiv+arXiv",
+      "pub": "2026-12-23",
+      "_china_affil": true,
+      "is_survey": false,
+      "is_china": true,
+      "score": 308
     },
     {
       "id": "2612.36899",
@@ -166,27 +181,13 @@
       "hn_points": 268,
       "id": "2611.34924",
       "upvotes": 0,
-      "citations": 11,
+      "citations": null,
       "abstract": "",
       "source": "HN",
       "pub": "2026-11-26",
       "is_survey": false,
       "is_china": false,
-      "score": 273.5
-    },
-    {
-      "id": "2612.41291",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
-      "link": "https://arxiv.org/abs/2612.41291",
-      "upvotes": 89,
-      "hn_points": 0,
-      "citations": null,
-      "source": "HF Daily+alphaXiv+arXiv",
-      "pub": "2026-12-23",
-      "is_survey": false,
-      "is_china": false,
-      "score": 267
+      "score": 268
     },
     {
       "id": "2612.31967",
@@ -210,12 +211,12 @@
       "link": "https://arxiv.org/abs/2612.31363",
       "upvotes": 86,
       "hn_points": 0,
-      "citations": null,
+      "citations": 1,
       "source": "HF Daily",
       "pub": "2026-12-17",
       "is_survey": false,
       "is_china": false,
-      "score": 258
+      "score": 258.5
     },
     {
       "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
@@ -237,13 +238,13 @@
       "hn_points": 250,
       "id": "2609.37693",
       "upvotes": 0,
-      "citations": 4,
-      "abstract": "The method gives the first FP6 schemes, an FP8 scheme with fewer GEMMs than any previous one, and an FP4 scheme that the bounds show needs the fewest GEMMs of any scheme in the family whose moduli lie in a stated range.",
+      "citations": null,
+      "abstract": "",
       "source": "HN",
       "pub": "2026-11-29",
       "is_survey": false,
       "is_china": false,
-      "score": 252.0
+      "score": 250
     },
     {
       "title": "Decoupling the Unix Dynamic Linker from the C Library",
@@ -251,8 +252,8 @@
       "hn_points": 247,
       "id": "2612.23815",
       "upvotes": 0,
-      "citations": 0,
-      "abstract": "This paper shows that the loader and libc can be separated, and writes a loader from scratch that works with all three C libraries and reorganizes glibc, musl and FreeBSD's libc around the interface without changing their ABIs.",
+      "citations": null,
+      "abstract": "",
       "source": "HN",
       "pub": "2026-12-16",
       "is_survey": false,
@@ -274,13 +275,28 @@
       "score": 232
     },
     {
+      "id": "2612.32044",
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "abstract": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently ",
+      "link": "https://arxiv.org/abs/2612.32044",
+      "upvotes": 64,
+      "hn_points": 0,
+      "citations": 2,
+      "source": "HF Daily",
+      "pub": "2026-12-18",
+      "_china_affil": true,
+      "is_survey": false,
+      "is_china": true,
+      "score": 228.0
+    },
+    {
       "id": "2612.39625",
       "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
       "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability bench",
       "link": "https://arxiv.org/abs/2612.39625",
       "upvotes": 56,
       "hn_points": 0,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-22",
       "is_survey": true,
@@ -294,7 +310,7 @@
       "link": "https://arxiv.org/abs/2612.10994",
       "upvotes": 62,
       "hn_points": 0,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-07",
       "is_survey": false,
@@ -336,13 +352,13 @@
       "hn_points": 213,
       "id": "2612.26424",
       "upvotes": 0,
-      "citations": null,
-      "abstract": "",
+      "citations": 1,
+      "abstract": "These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
       "source": "HN",
       "pub": "2026-12-18",
       "is_survey": false,
       "is_china": false,
-      "score": 213
+      "score": 213.5
     },
     {
       "id": "2612.32186",
@@ -359,28 +375,13 @@
       "score": 213
     },
     {
-      "title": "Mixture-of-Loops Transformer",
-      "link": "https://arxiv.org/abs/2611.34923",
-      "hn_points": 171,
-      "id": "2611.34923",
-      "upvotes": 0,
-      "citations": 7,
-      "abstract": "U-shaped MoLT (U-MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse across depths and loops, is introduced, which separates memory construction from prediction readout and skips unused decoder traversals without changing predictions.",
-      "source": "HN",
-      "pub": "2026-12-20",
-      "_china_affil": true,
-      "is_survey": false,
-      "is_china": true,
-      "score": 209.5
-    },
-    {
       "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
       "link": "https://arxiv.org/abs/2612.07426",
       "hn_points": 195,
       "id": "2612.07426",
       "upvotes": 0,
-      "citations": 0,
-      "abstract": "The user-installed exit software of 17 RESIP providers is reverse engineer and it is shown that a user-installed exit does not imply a knowing user: some exits came bundled with third-party software or spread through synchronized browser profiles, casting doubt on claims that they ethically source exits.",
+      "citations": null,
+      "abstract": "",
       "source": "HN",
       "pub": "2026-12-07",
       "is_survey": false,
@@ -388,32 +389,18 @@
       "score": 195
     },
     {
-      "id": "2612.32044",
-      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-      "abstract": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently ",
-      "link": "https://arxiv.org/abs/2612.32044",
-      "upvotes": 64,
-      "hn_points": 0,
-      "citations": null,
-      "source": "HF Daily",
-      "pub": "2026-12-18",
-      "is_survey": false,
-      "is_china": false,
-      "score": 192
-    },
-    {
       "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
       "link": "https://arxiv.org/abs/2612.13694",
       "hn_points": 181,
       "id": "2612.13694",
       "upvotes": 0,
-      "citations": null,
-      "abstract": "",
+      "citations": 1,
+      "abstract": "This work shows how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from windowed group operations on a single primed machine down to just one such operation, for a window size of $w$ qubits.",
       "source": "HN",
       "pub": "2026-12-09",
       "is_survey": false,
       "is_china": false,
-      "score": 181
+      "score": 181.5
     },
     {
       "id": "2612.35514",
@@ -428,6 +415,20 @@
       "is_survey": false,
       "is_china": false,
       "score": 180
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "link": "https://arxiv.org/abs/2611.34923",
+      "hn_points": 171,
+      "id": "2611.34923",
+      "upvotes": 0,
+      "citations": null,
+      "abstract": "",
+      "source": "HN",
+      "pub": "2026-12-20",
+      "is_survey": false,
+      "is_china": false,
+      "score": 171
     },
     {
       "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
@@ -506,7 +507,7 @@
       "link": "https://arxiv.org/abs/2612.39353",
       "upvotes": 47,
       "hn_points": 0,
-      "citations": 0,
+      "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-22",
       "is_survey": false,
@@ -584,20 +585,6 @@
       "score": 135
     },
     {
-      "title": "All-Attention Transformer",
-      "link": "https://arxiv.org/abs/1907.01470",
-      "hn_points": 50,
-      "id": "1907.01470",
-      "upvotes": 0,
-      "citations": 167,
-      "abstract": "A new model that solely consists of attention layers is proposed that augment the self-attention layers with persistent memory vectors that play a similar role as the feed-forward layer.",
-      "source": "HN",
-      "pub": "2026-12-05",
-      "is_survey": false,
-      "is_china": false,
-      "score": 133.5
-    },
-    {
       "id": "2612.39200",
       "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
       "abstract": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120 visual working tasks across nine occupational domains and 24 scenarios. The tasks connect observations from images and videos to professional judgments and usable work products. Our construction pipeline begins with occupational demands, assembles realistic workspaces, and inspects their materials to build evidence maps. These maps ground task design, public queries, and grading rubrics, with human review of the evidence, assignments, and assessment criteria. Each task also provides a production skill tailored to its workflow. Evaluation focuses on final artifacts through validity checks, content assessment, and dual-agent verification of functionality, with independent adjudication by a stronger model when judgments disagree. Across nine model-harness configurations, rubric pass rates range fr",
@@ -626,6 +613,20 @@
       "score": 125
     },
     {
+      "id": "2612.38897",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "abstract": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During streaming inference, fork-and-commit duplex inference architecture allows the parent stream to continuously process incoming frames while a forked decoder generates a response, which is then committed to the parent stream's memory. With codec-based tokenization, OV2.5-9B outperforms Qwen3.5-9B with uniform frame sampling on 22 of 23 offline video benchmarks. On 10 benchmarks, it matches or exceeds Qw",
+      "link": "https://arxiv.org/abs/2612.38897",
+      "upvotes": 29,
+      "hn_points": 0,
+      "citations": null,
+      "source": "HF Daily",
+      "pub": "2026-12-22",
+      "is_survey": false,
+      "is_china": true,
+      "score": 122
+    },
+    {
       "id": "2612.37602",
       "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
       "abstract": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) com",
@@ -638,20 +639,6 @@
       "is_survey": false,
       "is_china": true,
       "score": 122
-    },
-    {
-      "id": "2612.38897",
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "abstract": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During streaming inference, fork-and-commit duplex inference architecture allows the parent stream to continuously process incoming frames while a forked decoder generates a response, which is then committed to the parent stream's memory. With codec-based tokenization, OV2.5-9B outperforms Qwen3.5-9B with uniform frame sampling on 22 of 23 offline video benchmarks. On 10 benchmarks, it matches or exceeds Qw",
-      "link": "https://arxiv.org/abs/2612.38897",
-      "upvotes": 28,
-      "hn_points": 0,
-      "citations": null,
-      "source": "HF Daily",
-      "pub": "2026-12-22",
-      "is_survey": false,
-      "is_china": true,
-      "score": 119
     },
     {
       "id": "2612.34004",
@@ -708,6 +695,20 @@
       "is_survey": false,
       "is_china": false,
       "score": 117
+    },
+    {
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "link": "https://arxiv.org/abs/2612.28930",
+      "hn_points": 112,
+      "id": "2612.28930",
+      "upvotes": 0,
+      "citations": null,
+      "abstract": "",
+      "source": "HN",
+      "pub": "2026-12-18",
+      "is_survey": false,
+      "is_china": false,
+      "score": 112
     }
   ]
 }
