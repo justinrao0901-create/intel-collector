@@ -46,7 +46,7 @@
     "TechCrunch AI": {
       "section": "ai",
       "method": "rss",
-      "count": 3,
+      "count": 1,
       "ok": true,
       "latest_pub": "2026-12-25"
     },
@@ -67,23 +67,20 @@
     "arXiv cs.CL": {
       "section": "ai",
       "method": "rss",
-      "count": 208,
-      "ok": true,
-      "latest_pub": "2026-12-25"
+      "count": 0,
+      "ok": true
     },
     "arXiv cs.AI": {
       "section": "ai",
       "method": "rss",
-      "count": 401,
-      "ok": true,
-      "latest_pub": "2026-12-25"
+      "count": 0,
+      "ok": true
     },
     "arXiv cs.LG": {
       "section": "ai",
       "method": "rss",
-      "count": 365,
-      "ok": true,
-      "latest_pub": "2026-12-25"
+      "count": 0,
+      "ok": true
     },
     "Interconnects": {
       "section": "ai",
@@ -95,16 +92,16 @@
     "Latent Space": {
       "section": "ai",
       "method": "rss",
-      "count": 19,
+      "count": 18,
       "ok": true,
       "latest_pub": "2026-12-24"
     },
     "Simon Willison": {
       "section": "ai",
       "method": "rss",
-      "count": 16,
+      "count": 17,
       "ok": true,
-      "latest_pub": "2026-12-25"
+      "latest_pub": "2026-12-26"
     },
     "Hacker News AI": {
       "section": "ai",
@@ -178,7 +175,7 @@
     "STAT News": {
       "section": "vaccine",
       "method": "rss",
-      "count": 1,
+      "count": 0,
       "ok": true,
       "latest_pub": "2026-12-24"
     },
@@ -232,9 +229,9 @@
     "Cell Host Microbe": {
       "section": "vaccine",
       "method": "rss",
-      "count": 2,
+      "count": 3,
       "ok": true,
-      "latest_pub": "2026-12-23"
+      "latest_pub": "2026-12-26"
     },
     "Immunity": {
       "section": "vaccine",
@@ -286,14 +283,14 @@
       "method": "rss",
       "count": 30,
       "ok": true,
-      "latest_pub": "2026-12-23"
+      "latest_pub": "2026-12-25"
     },
     "medRxiv Infectious": {
       "section": "vaccine",
       "method": "rss",
-      "count": 20,
+      "count": 28,
       "ok": true,
-      "latest_pub": "2026-12-23"
+      "latest_pub": "2026-12-25"
     },
     "ClinicalTrials.gov": {
       "section": "vaccine",
@@ -305,7 +302,7 @@
     "Vaccine (journal)": {
       "section": "vaccine",
       "method": "rss",
-      "count": 64,
+      "count": 65,
       "ok": true
     },
     "npj Vaccines": {
@@ -356,7 +353,7 @@
     "BioPharma Dive": {
       "section": "vaccine",
       "method": "rss",
-      "count": 3,
+      "count": 2,
       "ok": true,
       "latest_pub": "2026-12-23"
     },
@@ -405,7 +402,7 @@
       "method": "rss",
       "count": 20,
       "ok": true,
-      "latest_pub": "2026-12-25"
+      "latest_pub": "2026-12-26"
     },
     "Nature Synthetic Biology": {
       "section": "synbio",
@@ -495,9 +492,9 @@
     "PYMNTS.com": {
       "section": "payment",
       "method": "rss",
-      "count": 8,
+      "count": 2,
       "ok": true,
-      "latest_pub": "2026-12-25"
+      "latest_pub": "2026-12-26"
     },
     "PYMNTS Cross-Border": {
       "section": "payment",
@@ -516,14 +513,13 @@
     "Finextra": {
       "section": "payment",
       "method": "rss",
-      "count": 10,
-      "ok": true,
-      "latest_pub": "2027-03-18"
+      "count": 0,
+      "ok": false
     },
     "Payments Cards & Mobile": {
       "section": "payment",
       "method": "rss",
-      "count": 3,
+      "count": 0,
       "ok": true,
       "latest_pub": "2026-12-23"
     },
@@ -580,6 +576,7 @@
     "fail": [
       "Fierce Biotech",
       "Fierce Pharma",
+      "Finextra",
       "Nature",
       "Nature Biotech",
       "Nature Chemical Biology",
@@ -597,7 +594,11 @@
       "Thunes",
       "npj Vaccines"
     ],
-    "sudden_drop": [],
+    "sudden_drop": [
+      "arXiv cs.AI",
+      "arXiv cs.CL",
+      "arXiv cs.LG"
+    ],
     "persistent_zero": [
       "Andrej Karpathy",
       "Chainalysis Blog",
