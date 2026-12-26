@@ -40,9 +40,9 @@
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Knowledge Distillation as Conditional Generation",
-          "link": "https://arxiv.org/abs/2507.14503",
-          "content": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lack of semantic supervision from labels. To address these issues, we introduce a Split Tokenization (SplitTok) strategy, achieving stable and effective unsupervised KD. Additionally, we develop the Distribution Contraction technique to integrate label supervision into the conditional reconstruction process. Our theoretical analysis shows that Distribution Contraction provides a stable gradient surrogate for multi-task learning, enabling efficient supervised training without explicit classification",
+          "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+          "link": "https://arxiv.org/abs/2612.41052",
+          "content": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0). On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit conf",
           "pub_date": "2026-12-23T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -50,14 +50,14 @@
           "word_count": 1200
         },
         {
-          "id": 28,
+          "id": 24,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
-          "link": "https://arxiv.org/abs/2612.41229",
-          "content": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives highe",
+          "title": "Knowledge Distillation as Conditional Generation",
+          "link": "https://arxiv.org/abs/2507.14503",
+          "content": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lack of semantic supervision from labels. To address these issues, we introduce a Split Tokenization (SplitTok) strategy, achieving stable and effective unsupervised KD. Additionally, we develop the Distribution Contraction technique to integrate label supervision into the conditional reconstruction process. Our theoretical analysis shows that Distribution Contraction provides a stable gradient surrogate for multi-task learning, enabling efficient supervised training without explicit classification",
           "pub_date": "2026-12-23T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -70,9 +70,9 @@
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-          "link": "https://arxiv.org/abs/2612.41084",
-          "content": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motio",
+          "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+          "link": "https://arxiv.org/abs/2612.41229",
+          "content": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives highe",
           "pub_date": "2026-12-23T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -191,7 +191,7 @@
         "max": 7
       },
       "total_raw": 1103,
-      "total_valid": 773,
+      "total_valid": 772,
       "total_candidates": 12
     },
     "vaccine": {
@@ -902,7 +902,7 @@
   },
   "meta": {
     "total_raw": 1679,
-    "dup": 573,
+    "dup": 574,
     "nocontent": 89,
     "noise": 4
   }
