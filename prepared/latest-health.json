@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "sources": {
     "OpenAI News": {
       "section": "ai",
@@ -46,9 +46,9 @@
     "TechCrunch AI": {
       "section": "ai",
       "method": "rss",
-      "count": 1,
+      "count": 3,
       "ok": true,
-      "latest_pub": "2026-12-25"
+      "latest_pub": "2026-12-26"
     },
     "Sequoia Capital": {
       "section": "ai",
@@ -108,7 +108,7 @@
       "method": "api",
       "count": 20,
       "ok": true,
-      "latest_pub": "2026-12-25"
+      "latest_pub": "2026-12-26"
     },
     "Mistral AI": {
       "section": "ai",
@@ -353,7 +353,7 @@
     "BioPharma Dive": {
       "section": "vaccine",
       "method": "rss",
-      "count": 2,
+      "count": 0,
       "ok": true,
       "latest_pub": "2026-12-23"
     },
@@ -421,7 +421,7 @@
       "method": "api",
       "count": 25,
       "ok": true,
-      "latest_pub": "2026-12-25"
+      "latest_pub": "2026-12-26"
     },
     "Metabolic Engineering": {
       "section": "synbio",
@@ -492,7 +492,7 @@
     "PYMNTS.com": {
       "section": "payment",
       "method": "rss",
-      "count": 2,
+      "count": 1,
       "ok": true,
       "latest_pub": "2026-12-26"
     },
@@ -513,8 +513,9 @@
     "Finextra": {
       "section": "payment",
       "method": "rss",
-      "count": 0,
-      "ok": false
+      "count": 9,
+      "ok": true,
+      "latest_pub": "2027-03-18"
     },
     "Payments Cards & Mobile": {
       "section": "payment",
@@ -576,7 +577,6 @@
     "fail": [
       "Fierce Biotech",
       "Fierce Pharma",
-      "Finextra",
       "Nature",
       "Nature Biotech",
       "Nature Chemical Biology",
@@ -594,17 +594,16 @@
       "Thunes",
       "npj Vaccines"
     ],
-    "sudden_drop": [
-      "arXiv cs.AI",
-      "arXiv cs.CL",
-      "arXiv cs.LG"
-    ],
+    "sudden_drop": [],
     "persistent_zero": [
       "Andrej Karpathy",
       "Chainalysis Blog",
       "Lancet Infect Dis",
       "Lilian Weng",
-      "WHO News"
+      "WHO News",
+      "arXiv cs.AI",
+      "arXiv cs.CL",
+      "arXiv cs.LG"
     ]
   }
 }
