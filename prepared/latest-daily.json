@@ -65,15 +65,15 @@
           "word_count": 136
         },
         {
-          "id": 13,
+          "id": 15,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-          "link": "https://arxiv.org/abs/2612.40160",
-          "content": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our propos",
-          "pub_date": "2026-12-23T19:00:00.000Z",
+          "title": "Code2World2Action: Code-Guided World Action Models",
+          "link": "https://arxiv.org/abs/2612.42338",
+          "content": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent translates the instruction into a program and revises it in the twin until the simulated robot completes the task. We render the successful rollout from the robot's viewpoint as a twin video, which the WAM follows in closed loop using live observations. The twin video thus carries a plan tested in code to the WAM's learned control, so the same policy handles unseen tasks and layouts without new h",
+          "pub_date": "2026-12-24T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -85,25 +85,25 @@
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-          "link": "https://arxiv.org/abs/2612.40950",
-          "content": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training. Guided by a validation-based reward, this policy closes the loop between model performance and data utilization, enabling the transfer process to adapt to the model's evolving learning needs. Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47",
-          "pub_date": "2026-12-23T19:00:00.000Z",
+          "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+          "link": "https://arxiv.org/abs/2612.41890",
+          "content": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate G",
+          "pub_date": "2026-12-24T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 18,
+          "id": 17,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
-          "link": "https://arxiv.org/abs/2612.40707",
-          "content": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate 14 solver models across 30 benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy tasks where most models score above 81% and ranking reliability drops near zero. BenchSage instead achieves the highest task discrimination, split-half reliability, and LLM-judged validity. Inspecting solver trajectories on the BenchSage benchmarks further reveals where agents fail. On Coding, agents often stop as soon as existing tests pass, so their changes fail on edge cases or break existing f",
-          "pub_date": "2026-12-23T19:00:00.000Z",
+          "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+          "link": "https://arxiv.org/abs/2612.42213",
+          "content": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show",
+          "pub_date": "2026-12-24T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -191,13 +191,13 @@
         "max": 7
       },
       "total_raw": 114,
-      "total_valid": 29,
+      "total_valid": 30,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 229,
+          "id": 230,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 232,
+          "id": 233,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 234,
+          "id": 235,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 415
         },
         {
-          "id": 331,
+          "id": 332,
           "source": "Cell Reports Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 325
         },
         {
-          "id": 332,
+          "id": 333,
           "source": "Cell Reports Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 255
         },
         {
-          "id": 253,
+          "id": 254,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 412
         },
         {
-          "id": 288,
+          "id": 289,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 353
         },
         {
-          "id": 302,
+          "id": 303,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -332,30 +332,45 @@
           "word_count": 346
         },
         {
-          "id": 434,
+          "id": 424,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "接种过痘疫苗的患者病情较轻",
-          "link": "https://www.vaccine.vip/patients-vaccinated-against-mpox-experience-milder-illness/",
-          "content": "Patients vaccinated against mpox experience milder",
-          "pub_date": "Mon, 28 Dec 2026 02:31:12 +0000",
+          "title": "新冠病毒正在迅速传播。麻疹、诺如病毒和其他病毒也是如此。",
+          "link": "https://www.vaccine.vip/covid-19-is-taking-off-same-with-measles-norovirus-and-other-viruses/",
+          "content": "Covid-19 is taking off. Same with measles, norovir",
+          "pub_date": "Tue, 29 Dec 2026 03:00:41 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 435,
+          "id": 425,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "疫苗政策与注册采购信息日报 2026年12月28日（星期一）",
-          "link": "https://www.vaccine.vip/daily-report-on-vaccine-policies-and-registration-procurement-information-20261228/",
-          "content": "&#160; Daily Report on Vaccine Policies and Regist",
-          "pub_date": "Mon, 28 Dec 2026 02:09:31 +0000",
+          "title": "我需要接种麻疹、腮腺炎、风疹疫苗吗？",
+          "link": "https://www.vaccine.vip/do-i-need-a-mmr-vaccine/",
+          "content": "Do I need a MMR vaccine 婴儿早期剂量、1957-1963 年人群、妊娠和抗体",
+          "pub_date": "Tue, 29 Dec 2026 02:55:46 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 50
+        },
+        {
+          "id": 427,
+          "source": "疫苗网",
+          "section": "vaccine",
+          "tier": "T2",
+          "priority": 5,
+          "title": "人们现在问的关于麻疹的问题",
+          "link": "https://www.vaccine.vip/the-measles-questions-people-are-asking-now/",
+          "content": "The measles questions people are asking now Decemb",
+          "pub_date": "Tue, 29 Dec 2026 02:44:58 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -375,21 +390,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 289
-        },
-        {
-          "id": 438,
-          "source": "疫苗网",
-          "section": "vaccine",
-          "tier": "T2",
-          "priority": 5,
-          "title": "第 4 步：决定接种对象",
-          "link": "https://www.vaccine.vip/step-4-deciding-whom-to-vaccinate/",
-          "content": "第 4 步：决定接种对象 ——《成人疫苗接种分步指南》中文译本 原文：Vaccinating Adu",
-          "pub_date": "Sun, 27 Dec 2026 08:15:52 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 50
         },
         {
           "id": 163,
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 328,
-      "total_valid": 163,
+      "total_raw": 329,
+      "total_valid": 165,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 481,
+          "id": 482,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 320
         },
         {
-          "id": 523,
+          "id": 524,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 262
         },
         {
-          "id": 483,
+          "id": 484,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 253
         },
         {
-          "id": 529,
+          "id": 531,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 531,
+          "id": 533,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 530,
+          "id": 532,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -529,14 +529,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 155,
-      "total_valid": 25,
+      "total_raw": 156,
+      "total_valid": 26,
       "total_candidates": 6
     },
     "cross": {
       "candidates": [
         {
-          "id": 331,
+          "id": 332,
           "source": "Cell Reports Medicine",
           "section": "cross",
           "tier": "T1",
@@ -566,7 +566,7 @@
           "word_count": 135
         },
         {
-          "id": 197,
+          "id": 198,
           "source": "bioRxiv Immunology",
           "section": "cross",
           "tier": "T1",
@@ -579,6 +579,21 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
+        },
+        {
+          "id": 530,
+          "source": "bioRxiv SynBio",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Folding Pathway Engineering of the Curvature of Genetically Encoded RNA Filaments",
+          "link": "https://www.biorxiv.org/content/10.64898/2026.12.28.777084v1?rss=1",
+          "content": "Curved protein filaments that store elastic strain drive membrane remodeling in cells. Genetically encoded RNA origami filaments have been built to mimic such cytoskeleton filaments but so far involved straight filaments from unstrained RNA tiles. Here, we develop two-helix RNA origami tiles that fold while being transcribed and quickly self-assemble isothermally end-to-end into filaments of various shapes. Filament shape is set not only by the sequence but also by the order in which the tile folds during transcription: when an internal kissing loop pairs before the tile is complete, the tile is trapped in a bent, strained state and assembles into curved filaments and rings, whereas shifting the transcription start site abolishes the ordered assembly. Simulations estimate the stored strain at about 4.5 kBT per tile. The curved state is kinetically trapped, and the filaments slowly straighten within weeks without coming apart. Aptamers inserted at defined sites remain accessible to binding partners, and filaments can be anchored to lipid membranes. In this approach, folding order becomes a design parameter for genetically encoded RNA filaments, laying a foundation for an RNA-based m",
+          "pub_date": "2026-12-28",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
         }
       ],
       "quota": {
@@ -586,52 +601,52 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 8,
-      "total_valid": 3,
-      "total_candidates": 3
+      "total_raw": 9,
+      "total_valid": 4,
+      "total_candidates": 4
     },
     "china": {
       "candidates": [
         {
-          "id": 429,
+          "id": 424,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "世界卫生组织病毒进化技术咨询小组（TAG-VE）关于中东呼吸综合征冠状病毒的声明",
-          "link": "https://www.vaccine.vip/statement-of-the-who-technical-advisory-group-on-virus-evolution-tag-ve-on-mers-coronavirus/",
-          "content": "Statement of the WHO Technical Advisory Group on V",
-          "pub_date": "Mon, 28 Dec 2026 03:21:00 +0000",
+          "title": "新冠病毒正在迅速传播。麻疹、诺如病毒和其他病毒也是如此。",
+          "link": "https://www.vaccine.vip/covid-19-is-taking-off-same-with-measles-norovirus-and-other-viruses/",
+          "content": "Covid-19 is taking off. Same with measles, norovir",
+          "pub_date": "Tue, 29 Dec 2026 03:00:41 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 430,
+          "id": 425,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "Bexsero (4CMenB) 获得欧盟委员会批准，用于单剂量 B 型脑膜炎加强免疫。",
-          "link": "https://www.vaccine.vip/bexsero-4cmenb-receives-european-commission-approval-for-single-dose-meningitis-b-booster/",
-          "content": "Bexsero (4CMenB) receives European Commission appr",
-          "pub_date": "Mon, 28 Dec 2026 03:13:32 +0000",
+          "title": "我需要接种麻疹、腮腺炎、风疹疫苗吗？",
+          "link": "https://www.vaccine.vip/do-i-need-a-mmr-vaccine/",
+          "content": "Do I need a MMR vaccine 婴儿早期剂量、1957-1963 年人群、妊娠和抗体",
+          "pub_date": "Tue, 29 Dec 2026 02:55:46 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 434,
+          "id": 426,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "接种过痘疫苗的患者病情较轻",
-          "link": "https://www.vaccine.vip/patients-vaccinated-against-mpox-experience-milder-illness/",
-          "content": "Patients vaccinated against mpox experience milder",
-          "pub_date": "Mon, 28 Dec 2026 02:31:12 +0000",
+          "title": "不，并非所有美国人都生病了，也没有什么神秘病毒！",
+          "link": "https://www.vaccine.vip/no-not-every-american-is-sick-and-theres-no-mystery-virus/",
+          "content": "No, not every American is sick, and there’s no mys",
+          "pub_date": "Tue, 29 Dec 2026 02:51:40 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -644,13 +659,28 @@
         "max": 8
       },
       "total_raw": 20,
-      "total_valid": 9,
+      "total_valid": 10,
       "total_candidates": 3
     },
     "payment": {
       "candidates": [
         {
-          "id": 603,
+          "id": 618,
+          "source": "Finextra",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Who controls payment initiation? The battle for the future of payments",
+          "link": "https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "content": "How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?",
+          "pub_date": "Tue, 26 Jan 2027 15:00:00 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 171
+        },
+        {
+          "id": 605,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -665,7 +695,7 @@
           "word_count": 457
         },
         {
-          "id": 609,
+          "id": 611,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -680,7 +710,7 @@
           "word_count": 510
         },
         {
-          "id": 612,
+          "id": 614,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -695,7 +725,7 @@
           "word_count": 517
         },
         {
-          "id": 604,
+          "id": 606,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -710,7 +740,7 @@
           "word_count": 483
         },
         {
-          "id": 605,
+          "id": 607,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -725,7 +755,7 @@
           "word_count": 433
         },
         {
-          "id": 606,
+          "id": 608,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -740,7 +770,7 @@
           "word_count": 448
         },
         {
-          "id": 613,
+          "id": 624,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -755,7 +785,7 @@
           "word_count": 170
         },
         {
-          "id": 614,
+          "id": 625,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -775,15 +805,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 21,
-      "total_valid": 12,
-      "total_candidates": 8
+      "total_raw": 30,
+      "total_valid": 13,
+      "total_candidates": 9
     }
   },
   "meta": {
-    "total_raw": 623,
-    "dup": 308,
-    "nocontent": 88,
+    "total_raw": 634,
+    "dup": 315,
+    "nocontent": 87,
     "noise": 3
   }
 }
