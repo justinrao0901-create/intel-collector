@@ -55,6 +55,36 @@
           "section": "ai",
           "tier": "T2",
           "priority": 5,
+          "title": "Jarvis",
+          "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+          "content": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+          "pub_date": "2026-12-30T01:28:11+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 261
+        },
+        {
+          "id": 2327,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Quoting Amos Wenger",
+          "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+          "content": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . &mdash; Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+          "pub_date": "2026-12-30T01:19:23+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 481
+        },
+        {
+          "id": 2328,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
           "title": "Datasette video advent calendar retrospective",
           "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
           "content": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an excellent platform that we had mostly ignored. The second was more personal: I still drag my heels at the thought of releasing a video, and I'd like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up m",
@@ -80,14 +110,29 @@
           "word_count": 127
         },
         {
-          "id": 17,
+          "id": 8,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
-          "link": "https://arxiv.org/abs/2612.44518",
-          "content": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does not mean better planning. We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model without RL for rewards, and selection by usefulness to the planner. With Qwen3.5-4B, CodeWM-RL raises held-out test success over fine-tuning from 36.3% to 44.2% and success across all 33 environments from 31.8% to 47.7%, more than doubling test-time search at equal budget. The gains carry over to Llama-3.1-8B and compound with reasoning on Qwen3.5-9B, which reaches 64.0% on the test set, matching or e",
+          "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+          "link": "https://arxiv.org/abs/2612.46070",
+          "content": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM's predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter and substantially reduces offline preparation costs. Across eight search and recommendation benchmarks and seven context budgets, TFM-Rank ranks first among 28 configurations with a mean NDCG@10 of 0.7167, while TFM-Rank Lite reaches 0.7082 NDCG@10 at much higher efficiency, placing both variants on the accuracy-time Pareto frontier. With TabPFN-3.5, TFM-Rank and TFM-Rank Lite rank 160 queries 7.3x",
+          "pub_date": "2026-12-28T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1199
+        },
+        {
+          "id": 11,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+          "link": "https://arxiv.org/abs/2612.45409",
+          "content": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inferen",
           "pub_date": "2026-12-27T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -95,29 +140,14 @@
           "word_count": 1200
         },
         {
-          "id": 18,
+          "id": 12,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-          "link": "https://arxiv.org/abs/2612.44265",
-          "content": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future egocentric video and interaction trajectories to indicate the high-level intent. Then System 1 generates the coordinated whole-body motion for humanoid robots that realize the anticipated interactions. The resulting motions are translated to low-level motor commands by System 0 via a high-frequency whole-body humanoid controller. Within a single denoising process, interaction-mediated asymmetric at",
-          "pub_date": "2026-12-27T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 20,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "OMNIVIA Technical Report",
-          "link": "https://arxiv.org/abs/2612.45296",
-          "content": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's intellectual capabilities without retraining the speech model. The system also supports voice cloning from an audio sample. To train Talker, we developed two large-scale data preparation pipelines: one for annotating natural dialogues and another for generating synthetic full-duplex dialogues with modeled backchannels and interruptions. To optimize dialogue dynamics, we developed a reinforcement learning method based on GRPO with frame-level reward assignment, which improves active listening accuracy and reduces interruption reaction time. INT8 quantization and streaming inference optimizations",
+          "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+          "link": "https://arxiv.org/abs/2612.45348",
+          "content": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100, about two thirds of the gain with reference guides. Generators also reproduce errors in the plans they follow. We change one event in each of ten reference programs while keeping the request fixed. Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in no",
           "pub_date": "2026-12-27T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -153,36 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 42,
-          "source": "arXiv cs.CL",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
-          "link": "https://arxiv.org/abs/2612.41716",
-          "content": "arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money. We introduce Solo or Spawn (SoS), a small benchmark for evaluating delegation decisions across fifteen continuous integration (CI) repair tasks. We compare the strategies chosen by eight coding systems with two alternatives using the same model and harness: working alone and following a predefined parallel split. In our experiments, five systems complete every repair when free to choose their own strategy. For each of these systems, we identify a task on which an alternative strategy also succeeds in every run while reducing either mean estimated time or model cost by at least half, without increasing the other. In a separate experiment, we show that explicitly asking Claude Opus 5.5 to use subagents leads to consistent delegation across all three tested tasks, yet only one exhibits a clear reduction in waiting time under the same CPU budget. SoS makes these missed opportunities for savings measura",
-          "pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 453,
-          "source": "arXiv cs.AI",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 6,
-          "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-          "link": "https://arxiv.org/abs/2612.41482",
-          "content": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\\Delta$, selective-update energy, and proximity to the final autoregressive readout, while a calibration-only KL sweep selects the earliest behaviorally safe pruning layer. At 10% FLOP reduction on Mamba-1 2.8B, ReBound reaches 68.0% average lm-evaluation-harness accuracy, only 0.62 points below baseline, and raises WikiText-103 continuation perplexity by only 0.61%. A complete seven-way score ablation shows that the full $\\Delta+E+P$ score is best, and calibration generalizes across architectures, with sharp safe-layer transitions at L44 for Mamba-1 2.8B and L52 for Mamba-2 2.7B. On five LongBench tasks, ReBound preserves long-context quality substantially better than $\\Delta$-only DTP on both architectures. Measured hardware performance at a separate, approximately 14.8% pr",
-          "pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 2371,
-      "total_valid": 1757,
+      "total_raw": 2373,
+      "total_valid": 1760,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 2487,
+          "id": 2489,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1200
         },
         {
-          "id": 2488,
+          "id": 2490,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 2493,
+          "id": 2495,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 1200
         },
         {
-          "id": 2612,
+          "id": 2614,
           "source": "Cell Reports Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 328
         },
         {
-          "id": 2566,
+          "id": 2568,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 327
         },
         {
-          "id": 2578,
+          "id": 2580,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 220
         },
         {
-          "id": 2513,
+          "id": 2515,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 218
         },
         {
-          "id": 2666,
+          "id": 2667,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 339
         },
         {
-          "id": 2667,
+          "id": 2668,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 339
         },
         {
-          "id": 2672,
+          "id": 2673,
           "source": "Nature Communications",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 282
         },
         {
-          "id": 2580,
+          "id": 2582,
           "source": "npj Vaccines",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 149
         },
         {
-          "id": 2372,
+          "id": 2374,
           "source": "Endpoints News",
           "section": "vaccine",
           "tier": "T2",
@@ -377,7 +377,7 @@
           "word_count": 222
         },
         {
-          "id": 2376,
+          "id": 2378,
           "source": "STAT News",
           "section": "vaccine",
           "tier": "T2",
@@ -392,7 +392,7 @@
           "word_count": 126
         },
         {
-          "id": 2606,
+          "id": 2608,
           "source": "Nature Reviews Microbiology",
           "section": "vaccine",
           "tier": "T1",
@@ -407,15 +407,15 @@
           "word_count": 310
         },
         {
-          "id": 2717,
+          "id": 2712,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "肺结核：一种需要现代解决方案的古老疾病",
-          "link": "https://www.vaccine.vip/tuberculosis-an-ancient-disease-needing-modern-solutions/",
-          "content": "Tuberculosis: An Ancient Disease Needing Modern So",
-          "pub_date": "Tue, 29 Dec 2026 06:47:00 +0000",
+          "title": "疫苗政策与注册采购信息日报 2026年12月30日（星期三）",
+          "link": "https://www.vaccine.vip/vaccine-policy-and-registration-procurement-information-daily-report-20261230/",
+          "content": "&#160; Vaccine Policy and Registration Procurement",
+          "pub_date": "Wed, 30 Dec 2026 01:34:56 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 359,
+      "total_raw": 358,
       "total_valid": 186,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 2794,
+          "id": 2795,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 313
         },
         {
-          "id": 2759,
+          "id": 2760,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 232
         },
         {
-          "id": 2760,
+          "id": 2761,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 196
         },
         {
-          "id": 2740,
+          "id": 2741,
           "source": "Nature Machine Intel",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 54
         },
         {
-          "id": 2747,
+          "id": 2748,
           "source": "ACS Synthetic Biology",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 54
         },
         {
-          "id": 2867,
+          "id": 2868,
           "source": "Nature Reviews Bioengineering",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 524
         },
         {
-          "id": 2826,
+          "id": 2827,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 2827,
+          "id": 2828,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 2828,
+          "id": 2829,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -581,7 +581,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 2501,
+          "id": 2503,
           "source": "ClinicalTrials.gov",
           "section": "cross",
           "tier": "T1",
@@ -596,7 +596,7 @@
           "word_count": 322
         },
         {
-          "id": 2398,
+          "id": 2400,
           "source": "Cell Host Microbe",
           "section": "cross",
           "tier": "T1",
@@ -611,7 +611,7 @@
           "word_count": 392
         },
         {
-          "id": 2612,
+          "id": 2614,
           "source": "Cell Reports Medicine",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +626,7 @@
           "word_count": 328
         },
         {
-          "id": 2740,
+          "id": 2741,
           "source": "Nature Machine Intel",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 54
         },
         {
-          "id": 2669,
+          "id": 2670,
           "source": "Nature Communications",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 394
         },
         {
-          "id": 2903,
+          "id": 2904,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 147
         },
         {
-          "id": 2906,
+          "id": 2907,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 224
         },
         {
-          "id": 2909,
+          "id": 2910,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 213
         },
         {
-          "id": 2375,
+          "id": 2377,
           "source": "STAT News",
           "section": "cross",
           "tier": "T2",
@@ -716,7 +716,7 @@
           "word_count": 131
         },
         {
-          "id": 2596,
+          "id": 2598,
           "source": "Nature Rev Drug Discovery",
           "section": "cross",
           "tier": "T1",
@@ -743,7 +743,22 @@
     "china": {
       "candidates": [
         {
-          "id": 2711,
+          "id": 2712,
+          "source": "疫苗网",
+          "section": "china",
+          "tier": "T2",
+          "priority": 5,
+          "title": "疫苗政策与注册采购信息日报 2026年12月30日（星期三）",
+          "link": "https://www.vaccine.vip/vaccine-policy-and-registration-procurement-information-daily-report-20261230/",
+          "content": "&#160; Vaccine Policy and Registration Procurement",
+          "pub_date": "Wed, 30 Dec 2026 01:34:56 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 50
+        },
+        {
+          "id": 2713,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 2712,
+          "id": 2714,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -771,21 +786,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 50
-        },
-        {
-          "id": 2713,
-          "source": "疫苗网",
-          "section": "china",
-          "tier": "T2",
-          "priority": 5,
-          "title": "尼古丁依赖 症状和病因",
-          "link": "https://www.vaccine.vip/nicotine-dependence-symptoms-and-causes/",
-          "content": "Nicotine dependence Symptoms and causes 梅奥诊所工作人员 2",
-          "pub_date": "Tue, 29 Dec 2026 07:33:38 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 50
         }
       ],
       "quota": {
@@ -794,13 +794,13 @@
         "max": 8
       },
       "total_raw": 20,
-      "total_valid": 11,
+      "total_valid": 12,
       "total_candidates": 3
     },
     "payment": {
       "candidates": [
         {
-          "id": 2912,
+          "id": 2913,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +815,7 @@
           "word_count": 454
         },
         {
-          "id": 2915,
+          "id": 2916,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +830,7 @@
           "word_count": 462
         },
         {
-          "id": 2920,
+          "id": 2921,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +845,7 @@
           "word_count": 477
         },
         {
-          "id": 2931,
+          "id": 2932,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +860,7 @@
           "word_count": 348
         },
         {
-          "id": 2932,
+          "id": 2933,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +875,7 @@
           "word_count": 396
         },
         {
-          "id": 2933,
+          "id": 2934,
           "source": "Payments Cards & Mobile",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +890,7 @@
           "word_count": 380
         },
         {
-          "id": 2938,
+          "id": 2939,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -905,7 +905,7 @@
           "word_count": 524
         },
         {
-          "id": 2934,
+          "id": 2935,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -920,7 +920,7 @@
           "word_count": 151
         },
         {
-          "id": 2935,
+          "id": 2936,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -935,7 +935,7 @@
           "word_count": 144
         },
         {
-          "id": 2936,
+          "id": 2937,
           "source": "Cointelegraph Payments",
           "section": "payment",
           "tier": "T3",
@@ -1111,8 +1111,8 @@
     }
   },
   "meta": {
-    "total_raw": 2947,
-    "dup": 862,
+    "total_raw": 2948,
+    "dup": 860,
     "nocontent": 93,
     "noise": 3
   }
