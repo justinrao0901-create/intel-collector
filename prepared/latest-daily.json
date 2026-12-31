@@ -70,9 +70,24 @@
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-          "link": "https://arxiv.org/abs/2612.46914",
-          "content": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautio",
+          "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+          "link": "https://arxiv.org/abs/2612.47551",
+          "content": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replanning raises success by 12 points where DECAF requests it and by only one point where it continues.",
+          "pub_date": "2026-12-29T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 895
+        },
+        {
+          "id": 8,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+          "link": "https://arxiv.org/abs/2612.47118",
+          "content": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing",
           "pub_date": "2026-12-28T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -80,34 +95,19 @@
           "word_count": 1200
         },
         {
-          "id": 15,
+          "id": 9,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-          "link": "https://arxiv.org/abs/2612.46632",
-          "content": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-time view-synthesis transformer co-designed around four complementary principles. A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering quality. We independently encode spatially coherent groups of source views and select the most relevant group for each target, improving both encoding efficiency and rendering quality in many-view settings. Target-aware token pruning further reduces the number of source tokens, while mixed-precision inference accelerates the remaining decoder computation. Together, these designs keep the computati",
+          "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+          "link": "https://arxiv.org/abs/2612.47191",
+          "content": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices o",
           "pub_date": "2026-12-28T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 18,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-          "link": "https://arxiv.org/abs/2612.46990",
-          "content": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to recover it and explain which visual properties carried it; receivers could use Python to analyse the rendered image but had no access to the SVG source. We evaluated 42 sender-receiver pairs across seven models, four of them open-weight. Without hints, the strongest receiver, GPT-6 Astra, recovered 54.5% of free-choice messages hidden by other models. A separate VLM judge verified encodings by attempting to recover the hidden messages using the SVG source and the sender's notes: on verified free-choice images, receivers recovered natural phrases 3.9 times as often as random strings. Across both",
-          "pub_date": "2026-12-28T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1199
         },
         {
           "id": 28,
@@ -191,7 +191,7 @@
         "max": 7
       },
       "total_raw": 1037,
-      "total_valid": 734,
+      "total_valid": 736,
       "total_candidates": 12
     },
     "vaccine": {
@@ -332,7 +332,7 @@
           "word_count": 315
         },
         {
-          "id": 1391,
+          "id": 1393,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -362,7 +362,7 @@
           "word_count": 1200
         },
         {
-          "id": 1399,
+          "id": 1401,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -743,7 +743,7 @@
     "china": {
       "candidates": [
         {
-          "id": 1387,
+          "id": 1389,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 1388,
+          "id": 1390,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 1389,
+          "id": 1391,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -805,14 +805,14 @@
           "section": "payment",
           "tier": "T2",
           "priority": 4,
-          "title": "New York Updates Stablecoin Rules Ahead of Federal GENIUS Act Implementation",
+          "title": "New York Sets New Risk Controls for Stablecoin Issuers",
           "link": "https://www.pymnts.com/cryptocurrency/2026/new-york-updates-stablecoin-rules-ahead-of-federal-genius-act-implementation/",
-          "content": "The New York Department of Financial Services (DFS) adopted regulations that it said harmonizes its long-standing guidance on the issuance of U.S. dollar-backed stablecoins with federal requirements put in place under the GENIUS Act as well as the U.S. Department of the Treasury‘s principles for substantial similarity, DFS said in a Wednesday (Dec. 30) press [&#8230;] The post New York Updates Stablecoin Rules Ahead of Federal GENIUS Act Implementation appeared first on PYMNTS.com .",
+          "content": "The New York Department of Financial Services (DFS) adopted regulations that it said harmonizes its long-standing guidance on the issuance of U.S. dollar-backed stablecoins with federal requirements put in place under the GENIUS Act as well as the U.S. Department of the Treasury‘s principles for substantial similarity, DFS said in a Wednesday (Dec. 30) press [&#8230;] The post New York Sets New Risk Controls for Stablecoin Issuers appeared first on PYMNTS.com .",
           "pub_date": "Wed, 30 Dec 2026 21:10:22 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 487
+          "word_count": 465
         },
         {
           "id": 1598,
@@ -1070,7 +1070,7 @@
           "word_count": 454
         },
         {
-          "id": 1620,
+          "id": 1618,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1090,15 +1090,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 49,
+      "total_raw": 47,
       "total_valid": 26,
       "total_candidates": 19
     }
   },
   "meta": {
-    "total_raw": 1628,
-    "dup": 574,
-    "nocontent": 93,
+    "total_raw": 1626,
+    "dup": 569,
+    "nocontent": 94,
     "noise": 3
   }
 }
