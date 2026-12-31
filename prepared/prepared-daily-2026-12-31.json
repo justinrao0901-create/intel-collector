@@ -65,7 +65,22 @@
           "word_count": 450
         },
         {
-          "id": 13,
+          "id": 6,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+          "link": "https://arxiv.org/abs/2612.46914",
+          "content": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautio",
+          "pub_date": "2026-12-28T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 14,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -80,7 +95,7 @@
           "word_count": 1200
         },
         {
-          "id": 19,
+          "id": 20,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -93,21 +108,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 16,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-          "link": "https://arxiv.org/abs/2612.46990",
-          "content": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to recover it and explain which visual properties carried it; receivers could use Python to analyse the rendered image but had no access to the SVG source. We evaluated 42 sender-receiver pairs across seven models, four of them open-weight. Without hints, the strongest receiver, GPT-6 Astra, recovered 54.5% of free-choice messages hidden by other models. A separate VLM judge verified encodings by attempting to recover the hidden messages using the SVG source and the sender's notes: on verified free-choice images, receivers recovered natural phrases 3.9 times as often as random strings. Across both",
-          "pub_date": "2026-12-28T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1199
         },
         {
           "id": 28,
@@ -191,7 +191,7 @@
         "max": 7
       },
       "total_raw": 1037,
-      "total_valid": 734,
+      "total_valid": 733,
       "total_candidates": 12
     },
     "vaccine": {
@@ -479,7 +479,7 @@
           "word_count": 217
         },
         {
-          "id": 1505,
+          "id": 1519,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 1506,
+          "id": 1520,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 1509,
+          "id": 1523,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -522,6 +522,51 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
+        },
+        {
+          "id": 1500,
+          "source": "bioRxiv SynBio",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Solvophilicity of polymerases and Cas nucleases enables ultrarapid synthetic evolution of nucleic acid diagnostic and gene editing systems",
+          "link": "https://www.biorxiv.org/content/10.64898/2026.12.27.776894v1?rss=1",
+          "content": "While proteins fold through the hydrophobic effect, their function involves hydrophilic surface residues that are typically believed to be solvophobic with respect to organic solvents. Protein solvophilicity toward organic cosolvents is largely unknown across the proteome. Here we report the discovery of thermostable enzyme solvophilicity - the dramatic upregulation of thermostable enzyme activity by polar organic cosolvents - for nucleic acid enzymes, including polymerases and CRISPR-Cas nucleases. Our findings reveal that (1) polar organic cosolvents broadly enhance catalytic activity of thermostable polymerases (RNA and XNA substrates) and Cas enzymes (DNA substrates); (2) this upregulation is further improved by artificial evolution; and (3) these cosolvents accelerate artificial evolution within in vitro selection systems. Based on these discoveries, we developed a synthetic evolution platform combining droplet microfluidics, computational modeling, and deep sequencing in aqueous-organic media. Using this platform, we engineered: a) reverse transcriptases with >1000% activity upregulation in one selection round, improving RNA diagnostic sensitivity tenfold; b) RNA-dependent XN",
+          "pub_date": "2026-12-30",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 1501,
+          "source": "bioRxiv SynBio",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Gene-overlap with RelE toxin limits horizontal gene transfer in microbial soil derived communities",
+          "link": "https://www.biorxiv.org/content/10.64898/2026.12.28.775916v1?rss=1",
+          "content": "A barrier to deploying genetically engineered microbes in environmental settings is the risk that horizontal gene transfer (HGT) will spread engineered traits to native microbes. Although several HGT prevention methods have been developed, they have rarely been tested beyond model host organisms. Here, we evaluated a gene-overlap strategy--in which a toxin gene (relE) is encoded in an alternative reading frame within a gene of interest (GOI, ilvA)--for its ability to prevent GOI transfer in bacterial populations ranging in complexity from single isolates to soil-derived communities. The design effectively limited gene transfer in diverse Gram-negative and Gram-positive soil isolates and within a synthetic soil consortium. Fluorescence-activated cell sorting revealed a ~1,000-fold reduction in transformation in a soil-derived microbial community. Of the 13 species that dominated the soil-derived community, only three acquired the ilvAWT vector and one acquired the ilvA/relE overlap, indicating that the relE toxin further restricts recipient host-range. Using a large-scale selection approach, we also assessed whether native RelB antitoxins could neutralize RelE. Naturally occurring R",
+          "pub_date": "2026-12-30",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 1502,
+          "source": "bioRxiv SynBio",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 6,
+          "title": "A Comprehensive Biophysical-Machine Learning Framework for Understanding Antisense Oligonucleotide Activity for its Efficient Rational Design",
+          "link": "https://www.biorxiv.org/content/10.64898/2026.12.26.776871v1?rss=1",
+          "content": "Antisense oligonucleotides (ASOs) are widely used in therapeutics and research, yet potent sequences remain difficult to understand and design. Here we present Mechanistic Activity Predictor for Gapmers (MAP-GAP), a gradient-boosted model based on 679 interpretable biophysical features for ranking gapmers. Trained on 143,253 re-curated ASO Atlas measurements, MAP-GAP outperforms published tools on canonical 2'-MOE and cEt gapmers : nearly doubling within-experiment variance explained over the prior state of the art (r^2=0.40 vs. 0.21; Spearman 0.61 vs. 0.45) while generalizing to unseen genes and maintaining its lead with only 15 features. Importantly, MAP-GAP provides for the first time insights into the leading mechanisms for ASO-based RNA degradation via the ranking of fundamental determinants spanning hybridization, splicing, target accessibility, transcript context, sequence and chemistry, RNA-binding protein occupancy, off-target burden, cellular context, and ASO:RNA duplex geometry from molecular dynamics simulations. Experimental validation confirmed MAP-GAP's design utility on the MALAT1 benchmark gene and against DIAPH3, a gene linked to autosomal dominant auditory neurop",
+          "pub_date": "2026-12-30",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
         }
       ],
       "quota": {
@@ -529,14 +574,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 164,
-      "total_valid": 28,
-      "total_candidates": 6
+      "total_raw": 178,
+      "total_valid": 34,
+      "total_candidates": 9
     },
     "cross": {
       "candidates": [
         {
-          "id": 1509,
+          "id": 1523,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -691,8 +736,8 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 25,
-      "total_valid": 13,
+      "total_raw": 27,
+      "total_valid": 15,
       "total_candidates": 10
     },
     "china": {
@@ -755,7 +800,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1583,
+          "id": 1598,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -770,22 +815,22 @@
           "word_count": 487
         },
         {
-          "id": 1584,
+          "id": 1599,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
           "priority": 4,
-          "title": "7 Financial Firms Seek Stablecoin Licenses Before GENIUS Deadline",
+          "title": "Fidelity and SoFi Lead Stablecoin License Seekers Before GENIUS Deadline",
           "link": "https://www.pymnts.com/cryptocurrency/2026/7-financial-firms-seek-stablecoin-licenses-before-genius-deadline/",
-          "content": "Seven companies are now seeking payment stablecoin licenses before the GENIUS Act goes into effect next month. The latest application came from Fidelity Digital Assets on Monday (Dec. 28), while SoFi and Paxos submitted their applications last week. The GENIUS Act is due to go into effect Jan. 18. Joining Paxos, Fidelity and SoFI are MoonPay, Brale, Anzen and 1Money, according to the Office of the Comptroller of [&#8230;] The post 7 Financial Firms Seek Stablecoin Licenses Before GENIUS Deadline appeared first on PYMNTS.com .",
+          "content": "Seven companies are now seeking payment stablecoin licenses before the GENIUS Act goes into effect next month. The latest application came from Fidelity Digital Assets on Monday (Dec. 28), while SoFi and Paxos submitted their applications last week. The GENIUS Act is due to go into effect Jan. 18. Joining Paxos, Fidelity and SoFI are MoonPay, Brale, Anzen and 1Money, according to the Office of the Comptroller of [&#8230;] The post Fidelity and SoFi Lead Stablecoin License Seekers Before GENIUS Deadline appeared first on PYMNTS.com .",
           "pub_date": "Wed, 30 Dec 2026 21:00:04 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 531
+          "word_count": 538
         },
         {
-          "id": 1585,
+          "id": 1600,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -800,7 +845,7 @@
           "word_count": 471
         },
         {
-          "id": 1586,
+          "id": 1601,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +860,7 @@
           "word_count": 447
         },
         {
-          "id": 1589,
+          "id": 1604,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,22 +875,7 @@
           "word_count": 545
         },
         {
-          "id": 1590,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "5 States Ring in 2027 With New Automated Decision-Making Rules",
-          "link": "https://www.pymnts.com/legal/2026/5-states-ring-in-2027-with-new-automated-decision-making-rules/",
-          "content": "A growing number of states are moving to regulate the use of automated decision-making technology (ADMT), creating a patchwork of compliance obligations for businesses that rely on AI to make decisions affecting consumers’ access to critical goods and services. New laws taking effect on the stroke of the New Year in Alabama, California, Colorado, Louisiana [&#8230;] The post 5 States Ring in 2027 With New Automated Decision-Making Rules appeared first on PYMNTS.com .",
-          "pub_date": "Wed, 30 Dec 2026 18:50:36 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 471
-        },
-        {
-          "id": 1591,
+          "id": 1605,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1025,7 +1055,22 @@
           "word_count": 1019
         },
         {
-          "id": 1607,
+          "id": 1595,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Prediction Markets Eye Idle Users, Data Business for 2027 Growth",
+          "link": "https://www.pymnts.com/economy/markets/2026/prediction-markets-eye-idle-users-data-business-for-2027-growth/",
+          "content": "The most important prediction market customers in 2027 could be the users who have never bought an event contract. At least, not yet. For all the attention paid to the extraordinary growth of platforms like Kalshi and Polymarket in 2026, trading volume captures only one side of the emerging industry’s commercial proposition. The other is [&#8230;] The post Prediction Markets Eye Idle Users, Data Business for 2027 Growth appeared first on PYMNTS.com .",
+          "pub_date": "Thu, 31 Dec 2026 01:03:10 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 454
+        },
+        {
+          "id": 1621,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1051,8 +1096,8 @@
     }
   },
   "meta": {
-    "total_raw": 1615,
-    "dup": 566,
+    "total_raw": 1629,
+    "dup": 575,
     "nocontent": 93,
     "noise": 3
   }
