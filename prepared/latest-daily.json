@@ -65,7 +65,7 @@
           "word_count": 450
         },
         {
-          "id": 6,
+          "id": 7,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -80,7 +80,7 @@
           "word_count": 1200
         },
         {
-          "id": 14,
+          "id": 15,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -95,19 +95,19 @@
           "word_count": 1200
         },
         {
-          "id": 20,
+          "id": 18,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-          "link": "https://arxiv.org/abs/2612.43893",
-          "content": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%. Our harness lets it head a team of workers for industry needs, from long-video summarization to multi-drone search. A compact edge mode",
+          "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+          "link": "https://arxiv.org/abs/2612.46990",
+          "content": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to recover it and explain which visual properties carried it; receivers could use Python to analyse the rendered image but had no access to the SVG source. We evaluated 42 sender-receiver pairs across seven models, four of them open-weight. Without hints, the strongest receiver, GPT-6 Astra, recovered 54.5% of free-choice messages hidden by other models. A separate VLM judge verified encodings by attempting to recover the hidden messages using the SVG source and the sender's notes: on verified free-choice images, receivers recovered natural phrases 3.9 times as often as random strings. Across both",
           "pub_date": "2026-12-28T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1200
+          "word_count": 1199
         },
         {
           "id": 28,
@@ -191,7 +191,7 @@
         "max": 7
       },
       "total_raw": 1037,
-      "total_valid": 733,
+      "total_valid": 734,
       "total_candidates": 12
     },
     "vaccine": {
@@ -332,7 +332,7 @@
           "word_count": 315
         },
         {
-          "id": 1392,
+          "id": 1391,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -362,7 +362,7 @@
           "word_count": 1200
         },
         {
-          "id": 1400,
+          "id": 1399,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 367,
-      "total_valid": 184,
+      "total_raw": 366,
+      "total_valid": 183,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1487,
+          "id": 1486,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 284
         },
         {
-          "id": 1467,
+          "id": 1466,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 217
         },
         {
-          "id": 1490,
+          "id": 1489,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 217
         },
         {
-          "id": 1519,
+          "id": 1518,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 1520,
+          "id": 1519,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 1523,
+          "id": 1522,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1500,
+          "id": 1499,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1501,
+          "id": 1500,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 1502,
+          "id": 1501,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -581,7 +581,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 1523,
+          "id": 1522,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -743,7 +743,7 @@
     "china": {
       "candidates": [
         {
-          "id": 1388,
+          "id": 1387,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 1389,
+          "id": 1388,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 1390,
+          "id": 1389,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -800,7 +800,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1598,
+          "id": 1597,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +815,7 @@
           "word_count": 487
         },
         {
-          "id": 1599,
+          "id": 1598,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +830,7 @@
           "word_count": 538
         },
         {
-          "id": 1600,
+          "id": 1599,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +845,7 @@
           "word_count": 471
         },
         {
-          "id": 1601,
+          "id": 1600,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +860,7 @@
           "word_count": 447
         },
         {
-          "id": 1604,
+          "id": 1603,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +875,7 @@
           "word_count": 545
         },
         {
-          "id": 1605,
+          "id": 1604,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1055,7 +1055,7 @@
           "word_count": 1019
         },
         {
-          "id": 1595,
+          "id": 1594,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1070,7 +1070,7 @@
           "word_count": 454
         },
         {
-          "id": 1621,
+          "id": 1620,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1096,8 +1096,8 @@
     }
   },
   "meta": {
-    "total_raw": 1629,
-    "dup": 575,
+    "total_raw": 1628,
+    "dup": 574,
     "nocontent": 93,
     "noise": 3
   }
