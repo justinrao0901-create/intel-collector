@@ -20,22 +20,7 @@
           "word_count": 85
         },
         {
-          "id": 26,
-          "source": "TechCrunch AI",
-          "section": "ai",
-          "tier": "T2",
-          "priority": 4,
-          "title": "AI will get cheaper to use, and pricier to build, in 2027",
-          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-          "content": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-          "pub_date": "Tue, 29 Dec 2026 15:45:00 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 217
-        },
-        {
-          "id": 973,
+          "id": 972,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -50,7 +35,7 @@
           "word_count": 187
         },
         {
-          "id": 993,
+          "id": 992,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -110,7 +95,7 @@
           "word_count": 1200
         },
         {
-          "id": 28,
+          "id": 27,
           "source": "arXiv cs.CL",
           "section": "ai",
           "tier": "T1",
@@ -125,7 +110,7 @@
           "word_count": 1200
         },
         {
-          "id": 29,
+          "id": 28,
           "source": "arXiv cs.CL",
           "section": "ai",
           "tier": "T1",
@@ -140,7 +125,7 @@
           "word_count": 1200
         },
         {
-          "id": 30,
+          "id": 29,
           "source": "arXiv cs.CL",
           "section": "ai",
           "tier": "T1",
@@ -155,7 +140,7 @@
           "word_count": 1200
         },
         {
-          "id": 222,
+          "id": 221,
           "source": "arXiv cs.AI",
           "section": "ai",
           "tier": "T1",
@@ -170,7 +155,7 @@
           "word_count": 1200
         },
         {
-          "id": 224,
+          "id": 223,
           "source": "arXiv cs.AI",
           "section": "ai",
           "tier": "T1",
@@ -183,6 +168,21 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
+        },
+        {
+          "id": 224,
+          "source": "arXiv cs.AI",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 6,
+          "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+          "link": "https://arxiv.org/abs/2612.45519",
+          "content": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering loss compares the spatial organisation of atomic features in predicted and native ligands across four wavelet scales without introducing trainable parameters. We prove that this loss can distinguish configurations with identical coordinate and pairwise-distance reconstruction errors. For each model, we selected the checkpoint with the lowest diffusion validation loss from a single training run. The selected checkpoints differed in the number of optimiser updates. Each model generated 100 ligands per pocket for 530 matched pockets from the PDBbind v2020 refined set. Before relaxation, the mean Wasserstein-1 distance between generated and native bond-length distributions decreased from 0.155742 angstroms with DiffSBDD to 0.081435 angstroms with ScattSBDD, a reduction of 47.71% (95% paired bootstrap confidence interval 47.02-48.40%). The corresponding reduction for bond angles was 15.30% (95%",
+          "pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1037,
-      "total_valid": 736,
+      "total_raw": 1036,
+      "total_valid": 735,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1160,
+          "id": 1159,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 1113
         },
         {
-          "id": 1161,
+          "id": 1160,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 861
         },
         {
-          "id": 1162,
+          "id": 1161,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 561
         },
         {
-          "id": 1252,
+          "id": 1251,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 322
         },
         {
-          "id": 1226,
+          "id": 1225,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 304
         },
         {
-          "id": 1188,
+          "id": 1187,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 295
         },
         {
-          "id": 1278,
+          "id": 1277,
           "source": "Nature Rev Drug Discovery",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 171
         },
         {
-          "id": 1063,
+          "id": 1062,
           "source": "Cell Host Microbe",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 354
         },
         {
-          "id": 1061,
+          "id": 1060,
           "source": "Cell",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 315
         },
         {
-          "id": 1393,
+          "id": 1392,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -347,7 +347,7 @@
           "word_count": 50
         },
         {
-          "id": 1299,
+          "id": 1298,
           "source": "Derek Lowe In the Pipeline",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +362,7 @@
           "word_count": 1200
         },
         {
-          "id": 1401,
+          "id": 1400,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -377,7 +377,7 @@
           "word_count": 50
         },
         {
-          "id": 1069,
+          "id": 1068,
           "source": "Immunity",
           "section": "vaccine",
           "tier": "T1",
@@ -392,7 +392,7 @@
           "word_count": 470
         },
         {
-          "id": 1065,
+          "id": 1064,
           "source": "Cell Host Microbe",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 362
         },
         {
-          "id": 1115,
+          "id": 1114,
           "source": "bioRxiv Immunology",
           "section": "vaccine",
           "tier": "T1",
@@ -434,7 +434,7 @@
     "synbio": {
       "candidates": [
         {
-          "id": 1486,
+          "id": 1485,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 284
         },
         {
-          "id": 1466,
+          "id": 1465,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 217
         },
         {
-          "id": 1489,
+          "id": 1488,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 217
         },
         {
-          "id": 1518,
+          "id": 1517,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 1519,
+          "id": 1518,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 1522,
+          "id": 1521,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1499,
+          "id": 1498,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1500,
+          "id": 1499,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 1501,
+          "id": 1500,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -581,7 +581,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 1522,
+          "id": 1521,
           "source": "Nucleic Acids Research",
           "section": "cross",
           "tier": "T1",
@@ -596,7 +596,7 @@
           "word_count": 1200
         },
         {
-          "id": 1042,
+          "id": 1041,
           "source": "STAT News",
           "section": "cross",
           "tier": "T2",
@@ -611,7 +611,7 @@
           "word_count": 151
         },
         {
-          "id": 1040,
+          "id": 1039,
           "source": "STAT News",
           "section": "cross",
           "tier": "T2",
@@ -626,7 +626,7 @@
           "word_count": 100
         },
         {
-          "id": 1304,
+          "id": 1303,
           "source": "Derek Lowe In the Pipeline",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 1305,
+          "id": 1304,
           "source": "Derek Lowe In the Pipeline",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 331,
+          "id": 330,
           "source": "arXiv cs.AI",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +671,7 @@
           "word_count": 1200
         },
         {
-          "id": 453,
+          "id": 452,
           "source": "arXiv cs.AI",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +686,7 @@
           "word_count": 1200
         },
         {
-          "id": 1118,
+          "id": 1117,
           "source": "bioRxiv Immunology",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 1200
         },
         {
-          "id": 1119,
+          "id": 1118,
           "source": "bioRxiv Immunology",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 1200
         },
         {
-          "id": 1120,
+          "id": 1119,
           "source": "bioRxiv Immunology",
           "section": "cross",
           "tier": "T1",
@@ -743,7 +743,7 @@
     "china": {
       "candidates": [
         {
-          "id": 1389,
+          "id": 1388,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 1390,
+          "id": 1389,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 1391,
+          "id": 1390,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -800,7 +800,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1597,
+          "id": 1596,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +815,7 @@
           "word_count": 465
         },
         {
-          "id": 1598,
+          "id": 1597,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +830,7 @@
           "word_count": 538
         },
         {
-          "id": 1599,
+          "id": 1598,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +845,7 @@
           "word_count": 471
         },
         {
-          "id": 1600,
+          "id": 1599,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +860,7 @@
           "word_count": 447
         },
         {
-          "id": 1603,
+          "id": 1602,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -875,7 +875,7 @@
           "word_count": 545
         },
         {
-          "id": 1604,
+          "id": 1603,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -890,7 +890,7 @@
           "word_count": 260
         },
         {
-          "id": 148,
+          "id": 147,
           "source": "arXiv cs.CL",
           "section": "payment",
           "tier": "T1",
@@ -905,7 +905,7 @@
           "word_count": 1200
         },
         {
-          "id": 224,
+          "id": 223,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -920,7 +920,7 @@
           "word_count": 1200
         },
         {
-          "id": 238,
+          "id": 237,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -935,7 +935,7 @@
           "word_count": 1200
         },
         {
-          "id": 242,
+          "id": 241,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -950,7 +950,7 @@
           "word_count": 1200
         },
         {
-          "id": 272,
+          "id": 271,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -965,7 +965,7 @@
           "word_count": 1200
         },
         {
-          "id": 320,
+          "id": 319,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -980,7 +980,7 @@
           "word_count": 1200
         },
         {
-          "id": 457,
+          "id": 456,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -995,7 +995,7 @@
           "word_count": 1200
         },
         {
-          "id": 844,
+          "id": 843,
           "source": "arXiv cs.LG",
           "section": "payment",
           "tier": "T1",
@@ -1010,7 +1010,7 @@
           "word_count": 1200
         },
         {
-          "id": 726,
+          "id": 725,
           "source": "arXiv cs.LG",
           "section": "payment",
           "tier": "T1",
@@ -1025,7 +1025,7 @@
           "word_count": 1199
         },
         {
-          "id": 785,
+          "id": 784,
           "source": "arXiv cs.LG",
           "section": "payment",
           "tier": "T1",
@@ -1040,7 +1040,7 @@
           "word_count": 1039
         },
         {
-          "id": 203,
+          "id": 202,
           "source": "arXiv cs.CL",
           "section": "payment",
           "tier": "T1",
@@ -1055,7 +1055,7 @@
           "word_count": 1019
         },
         {
-          "id": 1594,
+          "id": 1593,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -1070,7 +1070,7 @@
           "word_count": 454
         },
         {
-          "id": 1618,
+          "id": 1617,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1096,7 +1096,7 @@
     }
   },
   "meta": {
-    "total_raw": 1626,
+    "total_raw": 1625,
     "dup": 569,
     "nocontent": 94,
     "noise": 3
