@@ -5,7 +5,7 @@
     "ai": {
       "candidates": [
         {
-          "id": 22,
+          "id": 21,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -20,7 +20,7 @@
           "word_count": 84
         },
         {
-          "id": 23,
+          "id": 22,
           "source": "TechCrunch AI",
           "section": "ai",
           "tier": "T2",
@@ -35,7 +35,22 @@
           "word_count": 149
         },
         {
-          "id": 955,
+          "id": 973,
+          "source": "Simon Willison",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "Grok 5 and River-1-Base",
+          "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "content": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rac",
+          "pub_date": "2026-12-31T23:33:36+00:00",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 954,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -50,7 +65,7 @@
           "word_count": 50
         },
         {
-          "id": 1005,
+          "id": 1006,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -65,7 +80,7 @@
           "word_count": 1200
         },
         {
-          "id": 8,
+          "id": 9,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -80,37 +95,37 @@
           "word_count": 1200
         },
         {
-          "id": 20,
+          "id": 14,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-          "link": "https://arxiv.org/abs/2612.47762",
-          "content": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In addition, hardware-specific training and inference optimizations on Huawei Ascend accelerators further reduce resource requirements. On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute. This cost is 6-34 times lower than those of the evaluated real-time configurations. Automatic and hum",
+          "title": "Image Generation Is Not Pixel Reconstruction",
+          "link": "https://arxiv.org/abs/2612.49053",
+          "content": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochastic decoder to render diverse, scene-consistent images in one forward pass? Guided by the principle generate the scene, then render the details, we introduce GiR (Generative image Rendering), which leverages a single frozen visual encoder in two complementary roles. Its global token and average-pooled final features define a compact scene state modeled by an independently trained State Prior via Flow Matching. Its unpooled intermediate features supervise a one-pass stochastic Generative Renderer through a feature-space Energy Score, encouraging diverse realizations from a single reference photograph per state. On ImageNet-256, finer spatial grids improve rendering FID on encoded states, yet a",
           "pub_date": "2026-12-29T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1200
+          "word_count": 1199
         },
         {
-          "id": 21,
+          "id": 8,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
-          "link": "https://arxiv.org/abs/2612.47778",
-          "content": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-step runs in two distributional ways: (i) a loss of power across frequency bands and (ii) a mean shift in a feature space. Because both are distribution-level properties, they cannot be precisely measured or corrected along a single sampling trajectory: the large per-sample variance masks the overall mean shift and distorts frequency measurements. To address this issue, we propose ENCORE, a training-free, post-hoc correction that reuses the differences between denoising outputs at consecutive steps, which the sampler otherwise discards, and thus requires no additional network evaluation. In a spectral-then-mean (S2M) pipeline, ENCORE first compensates for the per-band power loss via magnitude scaling and then realigns the sample centroid in a pre-trained feature space by",
+          "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+          "link": "https://arxiv.org/abs/2612.47693",
+          "content": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image. ByteHand predicts 21 joint locations under a shared storage budget for code and weights. To represent many hand orientations with few parameters, we reuse each appearance filter across rotations and reflections through circular correlation. We then score fingers individually and refine joint locations in local bone coordinates. On FreiHAND, PCK@0.1 measures the percentage of joints localized within 10% of the crop width. ByteHand scores 33.07% in 1,017 bytes and 55.44% in 16,374 bytes.",
           "pub_date": "2026-12-29T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1200
+          "word_count": 992
         },
         {
-          "id": 26,
+          "id": 25,
           "source": "arXiv cs.CL",
           "section": "ai",
           "tier": "T1",
@@ -125,7 +140,7 @@
           "word_count": 1200
         },
         {
-          "id": 27,
+          "id": 26,
           "source": "arXiv cs.CL",
           "section": "ai",
           "tier": "T1",
@@ -140,7 +155,7 @@
           "word_count": 1200
         },
         {
-          "id": 28,
+          "id": 27,
           "source": "arXiv cs.CL",
           "section": "ai",
           "tier": "T1",
@@ -155,7 +170,7 @@
           "word_count": 1200
         },
         {
-          "id": 246,
+          "id": 245,
           "source": "arXiv cs.AI",
           "section": "ai",
           "tier": "T1",
@@ -168,21 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 249,
-          "source": "arXiv cs.AI",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-          "link": "https://arxiv.org/abs/2612.47265",
-          "content": "arXiv:2612.47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. First, useful progress can become fragmented across lineages: a population may accumulate complementary discoveries that are not jointly realized by any individual agent. Second, task capability and self-improvement capability are inherited together even though they require different forms of feedback. We introduce \\textbf{Looped-RSI}, which augments branching self-improvement with periodic population-level consolidation. Rather than selecting only among existing agents, Looped-RSI reasons over the evidence accumulated across the population to construct a successor, while separately consolidating the improver according to the quality of the descendants it produces. Across several interactive environments, using both Qwen and Gemini models, Looped-RSI produces stronger self-improvement trajectories at comparable or lower total inference cost, reaching up to \\textbf{9.9$\\times$} higher best scores than HyperAgent. We further show that consolidation can recover substan",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1015,
-      "total_valid": 733,
+      "total_raw": 1016,
+      "total_valid": 736,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1122,
+          "id": 1104,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 420
         },
         {
-          "id": 1116,
+          "id": 1098,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 376
         },
         {
-          "id": 1127,
+          "id": 1109,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,52 @@
           "word_count": 270
         },
         {
-          "id": 1026,
+          "id": 1056,
+          "source": "The Lancet",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "[Department of Error] Department of Error",
+          "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02604-8/fulltext?rss=yes",
+          "content": "Ziegler A-G, Achenbach P, Weiß A, et al. Efficacy of once-daily, high-dose, oral insulin immunotherapy in children genetically at risk for type 1 diabetes (POInT): a European, randomised, placebo-controlled, primary prevention trial. Lancet 2025; 406: 2564–76—In this Article, the first sentence of the third paragraph of the Results should have read “The secondary outcome of one or more islet autoantibodies developed in 68 (13%) of 524 participants in the oral insulin group versus 55 (11%) of 517 in the placebo group (HR 1·23 [95% CI 0·86-1·76])”.",
+          "pub_date": "2027-01-02",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 552
+        },
+        {
+          "id": 1058,
+          "source": "The Lancet",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "[Department of Error] Department of Error",
+          "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02606-1/fulltext?rss=yes",
+          "content": "Domínguez-Rodríguez S, Tagarro A, Moraleda C, et al. Empirical tuberculosis treatment in infants living with HIV hospitalised with severe pneumonia in Africa (EMPIRICAL): a multicentre, randomised, open-label, 2 × 2 factorial, controlled superiority trial. Lancet 2026; 408: 2109–24—In this Article, the names of the collaborator group have been supplied for indexing on PubMed. These corrections have been made to the online version as of Dec 31, 2026.",
+          "pub_date": "2027-01-02",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 453
+        },
+        {
+          "id": 1050,
+          "source": "The Lancet",
+          "section": "vaccine",
+          "tier": "T1",
+          "priority": 2,
+          "title": "[Correspondence] The hepatitis B paradox: rising deaths despite an effective vaccine",
+          "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02370-6/fulltext?rss=yes",
+          "content": "WHO warns that the world is off track to eliminate viral hepatitis as a public health threat by 2030. Paradoxically, an effective hepatitis B vaccine has been available for more than four decades, yet deaths from hepatitis B virus (HBV)-related cirrhosis and liver cancer rose by an estimated 17% between 2015 and 2024, reaching 1·1 million in 2024.1",
+          "pub_date": "2027-01-02",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 350
+        },
+        {
+          "id": 1027,
           "source": "NEJM",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +302,7 @@
           "word_count": 86
         },
         {
-          "id": 1146,
+          "id": 1128,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +317,7 @@
           "word_count": 429
         },
         {
-          "id": 1203,
+          "id": 1185,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +332,7 @@
           "word_count": 405
         },
         {
-          "id": 1150,
+          "id": 1132,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +347,7 @@
           "word_count": 241
         },
         {
-          "id": 1335,
+          "id": 1314,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -317,7 +362,7 @@
           "word_count": 50
         },
         {
-          "id": 1336,
+          "id": 1315,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -332,7 +377,7 @@
           "word_count": 50
         },
         {
-          "id": 1337,
+          "id": 1316,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -347,7 +392,7 @@
           "word_count": 50
         },
         {
-          "id": 1061,
+          "id": 1082,
           "source": "Immunity",
           "section": "vaccine",
           "tier": "T1",
@@ -362,7 +407,7 @@
           "word_count": 588
         },
         {
-          "id": 1241,
+          "id": 1223,
           "source": "Cell Reports Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -375,51 +420,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 427
-        },
-        {
-          "id": 1051,
-          "source": "Cell",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Activation of the human sweet taste receptor by a sweet protein",
-          "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01512-6?rss=yes",
-          "content": "Cryo-EM structures capture the human sweet receptor from its resting state to the fully active complex bound to a sweetener and a heterotrimeric G protein. A structure with thaumatin reveals that this large sweet protein binds at sites far from the sweetener pocket yet hijacks the receptor’s own activation logic.",
-          "pub_date": "2026-12-31",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 314
-        },
-        {
-          "id": 1054,
-          "source": "Cell Host Microbe",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Gut microbiota drives pancreatic injury through dendritic cell migration",
-          "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00507-X?rss=yes",
-          "content": "Tianqi Lu et al. show that gut Corynebacterium striatum is carried by dendritic cells to the pancreas in severe acute pancreatitis, where it activates inflammatory macrophages. Its metabolite isovaleric acid promotes this migration. Blocking this route reduces disease, suggesting new biomarkers and treatments.",
-          "pub_date": "2026-12-31",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 311
-        },
-        {
-          "id": 1240,
-          "source": "Cell Reports Medicine",
-          "section": "vaccine",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Patient-derived organoid platform for predicting immunotherapy response in advanced gastric cancer",
-          "link": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00670-1?rss=yes",
-          "content": "Kim et al. establish an organoid-immune co-culture system that functionally mirrors individual responses to immune checkpoint inhibitors. This rapid ex vivo assay offers a practical approach for predicting immunotherapy benefit and may support more precise treatment decisions in gastric cancer.",
-          "pub_date": "2026-12-31",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 295
         }
       ],
       "quota": {
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 339,
-      "total_valid": 181,
+      "total_raw": 317,
+      "total_valid": 168,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1472,
+          "id": 1447,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 1153
         },
         {
-          "id": 1412,
+          "id": 1390,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 204
         },
         {
-          "id": 1420,
+          "id": 1398,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 198
         },
         {
-          "id": 1436,
+          "id": 1414,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 196
         },
         {
-          "id": 1471,
+          "id": 1446,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 1473,
+          "id": 1448,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1451,
+          "id": 1428,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1450,
+          "id": 1427,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1170
         },
         {
-          "id": 1452,
+          "id": 1429,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -574,14 +574,59 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 188,
+      "total_raw": 175,
       "total_valid": 38,
       "total_candidates": 9
     },
     "cross": {
       "candidates": [
         {
-          "id": 1420,
+          "id": 1046,
+          "source": "The Lancet",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "[Perspectives] Narrative medicine and its intersubjective aims",
+          "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02602-4/fulltext?rss=yes",
+          "content": "There has been an explosion of health-care training projects that use the narrative medicine workshop format since the discipline of narrative medicine was established at Columbia University, New York, NY, USA, in the early 2000s. Participants study a text or image (called the third object), discuss it, respond to a facilitator's writing prompt, and read aloud what has been written. We outline here the intellectual, pedagogical, and relational preparation needed to facilitate such workshops. Beyond aims such as fostering team cohesion and resiliency, we argue that narrative medicine facilitation is an intellectual and relational skill that brings participants to the edge of what is known about a work of art, themselves, and one another.",
+          "pub_date": "2027-01-02",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 746
+        },
+        {
+          "id": 1044,
+          "source": "The Lancet",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "[Perspectives] Anil Lalwani: an accidental visionary",
+          "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02600-0/fulltext?rss=yes",
+          "content": "“After flying for over 18 hours from Delhi to New York, we drove to Lansing, Michigan”, Anil Lalwani reminisces. “We had driven 9 hours, and about an hour before we reached our destination, there was an exit for Delhi. I asked my father, ‘If Delhi is so close…why did I have to fly in an aeroplane and then take this drive forever, when we were literally right next door?’” In a way, Lalwani's childhood confusion between two Delhis—the one northeast of Jodhpur, India, where he was born and spent his early years, and the one south of Lansing, USA, where his family settled in the early 1970s—predicted the shape of his life.",
+          "pub_date": "2027-01-02",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 626
+        },
+        {
+          "id": 1049,
+          "source": "The Lancet",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "[Correspondence] AI and the clinical research workforce",
+          "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02502-X/fulltext?rss=yes",
+          "content": "In November, 2026, Anthropic CEO Dario Amodei predicted that advances in AI would turn “cancer, Alzheimer's, heart disease, and mental illness” into “relics of the past” within a decade.1 Predictions such as his have become central to the idealist case for accelerating AI development—as have suggestions that AI might substantially reduce demand for much of the clinical and research workforce.2,3 Yet, a future in which AI accelerates the discovery of new treatments would actually require greater investment in this workforce, not less.",
+          "pub_date": "2027-01-02",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 539
+        },
+        {
+          "id": 1398,
           "source": "Metabolic Engineering",
           "section": "cross",
           "tier": "T1",
@@ -596,7 +641,7 @@
           "word_count": 198
         },
         {
-          "id": 1342,
+          "id": 1321,
           "source": "疫苗网",
           "section": "cross",
           "tier": "T2",
@@ -611,7 +656,7 @@
           "word_count": 50
         },
         {
-          "id": 144,
+          "id": 143,
           "source": "arXiv cs.CL",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +671,7 @@
           "word_count": 1200
         },
         {
-          "id": 170,
+          "id": 169,
           "source": "arXiv cs.CL",
           "section": "cross",
           "tier": "T1",
@@ -641,37 +686,7 @@
           "word_count": 1200
         },
         {
-          "id": 1069,
-          "source": "bioRxiv Immunology",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 6,
-          "title": "An HDL-binding PET radiotracer detects pathological macrophage accumulation in cardiovascular disease",
-          "link": "https://www.biorxiv.org/content/10.64898/2026.12.30.777478v1?rss=1",
-          "content": "Background: Macrophages' dominant role in the atherosclerosis pathophysiology and its clinical consequence, myocardial infarction, makes this immune cell population an attractive imaging target for non-invasive disease assessment. Objectives: Here, we evaluated the diagnostic and predictive value of our recently developed macrophage PET imaging tracer 89Zr-mA1 in murine models and explored its translational potential using a 68Ga-labeled analog in pigs. Methods: Apoe-/- mice fed a Western diet for the induction of atherosclerosis and mice with permanent coronary artery ligation for the induction of myocardial infarction were used in extensive in vivo 89Zr-mA1 PET/CT imaging studies, complemented with ex vivo analyses. Preliminary studies in pigs involved PET/CT imaging with 68Ga-mA1 in one Large White pig with ischemia-reperfusion injury and one PCSK9D347Y transgenic minipig with atherosclerosis. Results: We provide evidence of 89Zr-mA1 accumulation in atherosclerotic plaques and the infarcted myocardium, demonstrating the ability of 89Zr-mA1 to detect pathological macrophage accumulation in both models. Additionally, in vivo 89Zr-mA1 aortic root uptake measured non-invasively by P",
-          "pub_date": "2026-12-31",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 1070,
-          "source": "bioRxiv Immunology",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Single-cell transcriptomic profiling reveals MAIT cell loss and immunosenescence signatures in age-related macular degeneration",
-          "link": "https://www.biorxiv.org/content/10.64898/2026.12.30.777534v1?rss=1",
-          "content": "Age-related macular degeneration (AMD) is a progressive retinal disease and a leading cause of vision loss among older adults. Although AMD has traditionally been considered a disorder of retinal aging and local inflammation, emerging evidence suggests that systemic immune dysregulation and the gut-immune axis may contribute to disease progression. Here, we analyzed publicly available single-cell RNA sequencing (scRNA-seq) data from peripheral blood mononuclear cells (PBMCs) of AMD patients to characterize disease-associated changes in immune cell composition and transcriptional states. We focused on T-cell populations with established roles in mucosal immunity, aging, and chronic inflammation, including mucosal-associated invariant T (MAIT) cells, CD8+ naive T cells, and CD8+ effector memory T (TEM) cells. AMD patients exhibited a significant reduction in circulating MAIT cell abundance compared with controls. Although no significant genome-wide transcriptional differences were detected in MAIT cells, targeted analyses identified a nominal enrichment of oxidative phosphorylation-related genes, suggesting altered immune regulation and metabolic remodeling within this population. Be",
-          "pub_date": "2026-12-31",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 1099,
+          "id": 1089,
           "source": "medRxiv Infectious",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +701,7 @@
           "word_count": 1200
         },
         {
-          "id": 1451,
+          "id": 1428,
           "source": "bioRxiv SynBio",
           "section": "cross",
           "tier": "T1",
@@ -701,22 +716,7 @@
           "word_count": 1200
         },
         {
-          "id": 1072,
-          "source": "bioRxiv Immunology",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Persistent recipient antibodies and donor-derived antibody bursts define the early humoral immune reconstitution after allogeneic stem cell transplantation",
-          "link": "https://www.biorxiv.org/content/10.64898/2026.12.29.777455v1?rss=1",
-          "content": "Allogeneic hematopoietic stem cell transplantation (allo-HSCT) profoundly remodels the human immune system, but its impact on the circulating antibody repertoire remains poorly understood. Here, we longitudinally characterized the serum proteome and IgG1 clonal antibody repertoire in ten adult acute myeloid leukemia (AML) patients. Serum proteomics revealed extensive changes in antibody titers across Ig (sub)classes. Quantitative LC-MS-based IgG1 profiling revealed that recipient-derived antibodies persist for at least 12 months despite myeloablative conditioning. Additionally, 3-6 months after allo-HSCT, new antibody clones emerged, originating from short-lived, massive expansions. LC-MS-based Fc-profiling revealed that these burst-associated antibodies originate from donor-derived plasma cells but acquire inflammation-related glycosylation signatures. Together, our findings demonstrate that humoral reconstitution after allo-HSCT involves complex remodeling, in which persistent recipient-derived antibodies coexist with transient donor-derived antibodies.",
-          "pub_date": "2026-12-31",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1071
-        },
-        {
-          "id": 1452,
+          "id": 1429,
           "source": "bioRxiv SynBio",
           "section": "cross",
           "tier": "T1",
@@ -736,14 +736,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 25,
-      "total_valid": 13,
+      "total_raw": 23,
+      "total_valid": 10,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1335,
+          "id": 1314,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 1336,
+          "id": 1315,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 1337,
+          "id": 1316,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -800,7 +800,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1555,
+          "id": 1521,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +815,7 @@
           "word_count": 458
         },
         {
-          "id": 1564,
+          "id": 1530,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +830,7 @@
           "word_count": 464
         },
         {
-          "id": 145,
+          "id": 144,
           "source": "arXiv cs.CL",
           "section": "payment",
           "tier": "T1",
@@ -845,7 +845,7 @@
           "word_count": 1200
         },
         {
-          "id": 172,
+          "id": 171,
           "source": "arXiv cs.CL",
           "section": "payment",
           "tier": "T1",
@@ -860,7 +860,7 @@
           "word_count": 1200
         },
         {
-          "id": 255,
+          "id": 254,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -875,7 +875,7 @@
           "word_count": 1200
         },
         {
-          "id": 368,
+          "id": 367,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -890,7 +890,7 @@
           "word_count": 1200
         },
         {
-          "id": 389,
+          "id": 388,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -905,7 +905,7 @@
           "word_count": 1200
         },
         {
-          "id": 458,
+          "id": 457,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
@@ -920,7 +920,7 @@
           "word_count": 1200
         },
         {
-          "id": 856,
+          "id": 855,
           "source": "arXiv cs.LG",
           "section": "payment",
           "tier": "T1",
@@ -935,7 +935,7 @@
           "word_count": 1200
         },
         {
-          "id": 1556,
+          "id": 1522,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +950,7 @@
           "word_count": 473
         },
         {
-          "id": 1557,
+          "id": 1523,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +965,7 @@
           "word_count": 459
         },
         {
-          "id": 1558,
+          "id": 1524,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +980,7 @@
           "word_count": 468
         },
         {
-          "id": 1559,
+          "id": 1525,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +995,7 @@
           "word_count": 415
         },
         {
-          "id": 1565,
+          "id": 1531,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +1010,7 @@
           "word_count": 125
         },
         {
-          "id": 1578,
+          "id": 1544,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1036,9 +1036,9 @@
     }
   },
   "meta": {
-    "total_raw": 1584,
-    "dup": 542,
-    "nocontent": 78,
-    "noise": 3
+    "total_raw": 1550,
+    "dup": 519,
+    "nocontent": 76,
+    "noise": 4
   }
 }
