@@ -35,7 +35,7 @@
           "word_count": 149
         },
         {
-          "id": 952,
+          "id": 989,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -50,7 +50,7 @@
           "word_count": 115
         },
         {
-          "id": 973,
+          "id": 1010,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -65,7 +65,7 @@
           "word_count": 1200
         },
         {
-          "id": 954,
+          "id": 991,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +80,7 @@
           "word_count": 50
         },
         {
-          "id": 1006,
+          "id": 1041,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -95,49 +95,49 @@
           "word_count": 1200
         },
         {
-          "id": 6,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-          "link": "https://arxiv.org/abs/2612.49296",
-          "content": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues, resamples random masks at each denoising step and replaces KV dropping with unbiased historical value dropout. It keeps all keys intact in the softmax to preserve original attention weights while applying standard inverted dropout exclusively to historical values, thereby preserving the expected attention output. Furthermore, we find that a model trained this way becomes naturally robust to incomplete history, allowing us to directly drop historical KV tokens at inference to both accelerate generation and further boost performance. Across Self Forc",
-          "pub_date": "2026-12-29T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
           "id": 9,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Compiling Omni-Modality via Unified Programmatic Representation",
-          "link": "https://arxiv.org/abs/2612.48314",
-          "content": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and ti",
-          "pub_date": "2026-12-29T19:00:00.000Z",
+          "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+          "link": "https://arxiv.org/abs/2612.50249",
+          "content": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured",
+          "pub_date": "2026-12-30T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 11,
+          "id": 12,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-          "link": "https://arxiv.org/abs/2612.48191",
-          "content": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes so online forces resolve metallic geometry-energy decoupling, lowering validation median barrier error from 0.335 to 0.106 eV across passes and to 0.050 eV after single-step refinement. By pairing 3D saddle physics with ~100 ms throughput, CatPass-Unified expands the accuracy-speed Pareto frontier, achieving 0.070 eV four-domain out-of-distribution median error (44.0% lower MAE and 69.7% lower Me",
-          "pub_date": "2026-12-29T19:00:00.000Z",
+          "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+          "link": "https://arxiv.org/abs/2612.51192",
+          "content": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while",
+          "pub_date": "2026-12-30T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1200
+          "word_count": 1199
+        },
+        {
+          "id": 7,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+          "link": "https://arxiv.org/abs/2612.51119",
+          "content": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise π_{0.5} success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+          "pub_date": "2026-12-30T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 875
         },
         {
           "id": 24,
@@ -145,10 +145,10 @@
           "section": "ai",
           "tier": "T1",
           "priority": 6,
-          "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
-          "link": "https://arxiv.org/abs/2612.47326",
-          "content": "arXiv:2612.47326v1 Announce Type: new Abstract: Large language models have become the prevalent tool for building knowledge graphs from scientific literature. It turns unstructured text into entity-relation graphs which enhance literature-based discovery, biomedical question answering, and drug repurposing. However, the resulting graphs remain far from complete and accurate, and common remedies such as sampling and voting implicitly treat extraction errors as independent noise. Through cross-corpus error analyses, counterfactual experiments, and mechanistic analyses, we show that these errors are structured: relations between a document's supporting entities are extracted systematically worse than those involving its most-mentioned entity, its protagonist. We trace this to the entity's document role, which includes its title identity, mention frequency and context. This role, not just the sentence that states the relation, shapes whether the model opens a relation with it and inflates the model's confidence, so frequency- or confidence-based selection reinforces the bias. We therefore separate proposing relations from selecting them: an evidence-anchored extractor re-reads each doc",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+          "link": "https://arxiv.org/abs/2612.49230",
+          "content": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and several gigabytes of resident memory at every compression call. We propose TokenDSP, a training-free alternative that treats the contextual-embedding trajectory of a small frozen encoder as a multi-channel discrete-time signal, and scores each word by a discrete-transform property of that signal. A short-time Fourier transform variant recovers locally important words. Linear predictive coding innovation and Gaussian-process conditional variance are evaluated as training-free alternatives. A small rule-based overlay protects digits, negations, and proper nouns. We evaluate end to end with gpt-4o-mini on 500 examples each from SQuAD, GSM8K, and HotpotQA, comparing all methods on a common kept-token axis rather than on each method's native ratio parameter. At matched 60 percent retention, TokenDSP is statistically indistinguishable from the supervised baseline on all three tasks, scoring 93",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -160,10 +160,10 @@
           "section": "ai",
           "tier": "T1",
           "priority": 6,
-          "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
-          "link": "https://arxiv.org/abs/2612.47343",
-          "content": "arXiv:2612.47343v1 Announce Type: new Abstract: Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently understood. Rather than treating cross-modal updating as a monolithic accuracy or locality problem, we decompose post-update behavior along two axes: whether updated answers become available and are correctly assigned to the target subject, and whether updates leak across related queries or disrupt prior knowledge and abstention. Across up to eight open models fine-tuned on real-world and counterfactual updates, unimodal updates fail to transfer reliably in either direction. For facts new to the model, updated answers often surface at the relation level, while subject-specific assignment breaks down alongside same-relation leakage and forgetting, which unrelated-question tests largely miss. Finally, we show that these failure modes respond to distinct supervisory signals, enabling targeted updates that narrow the speech--text gap while better preserving prior behavior. Together, these findings move cross-modal knowledge updating beyond aggregate accur",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
+          "link": "https://arxiv.org/abs/2612.49266",
+          "content": "arXiv:2612.49266v1 Announce Type: new Abstract: Mechanistic investigations of language models require coordination across task construction, circuit discovery, causal validation and representation analysis. Existing tools typically address these stages independently, making systematic comparison and reproducibility difficult. We introduce CIMA, an open-source toolkit that integrates these stages into one experimental workflow. Users can generate or import contrastive prompts, filter them for a model, discover candidate circuits with eight methods and evaluate them with benchmark metrics, reference circuits, hypothesis tests and four ablations. CIMA provides 43 predefined tasks with support for custom tasks. It stores each circuit with its faithfulness, evaluation prompts and settings, allowing results to be compared across tasks, model checkpoints and prompt framings. Component and representation analyses include direct logit attribution, the logit lens, attention-role profiling, activation patching, causal tracing, probing, intrinsic dimension and Hessian spectra. A subject--verb agreement case study on Pythia-14M illustrates how the workflow exposes changes in circuit overlap and",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -175,10 +175,10 @@
           "section": "ai",
           "tier": "T1",
           "priority": 6,
-          "title": "Less Is More: Grounding Patient Simulators in Real Conversations",
-          "link": "https://arxiv.org/abs/2612.47347",
-          "content": "arXiv:2612.47347v1 Announce Type: new Abstract: Patient simulation supports scalable, controlled evaluation of medical chatbot accuracy and safety without requiring real patients to interact with experimental systems. However, clinical plausibility alone is insufficient: unrealistic information disclosure can change interview difficulty and distort assessments of chatbot performance. We systematically compare prompted and fine-tuned open-weight simulators conditioned on the same case vignettes, using real patient-AI conversations to assess behavioral fidelity and consequences for chatbot evaluation. We assess fidelity through clinical findings disclosed per message, diagnostic convergence relative to real conversations, vignette consistency, and discriminator-based measures of response distinguishability. Refining prompts against real patient disclosure and response-length measurements reduces the excessive disclosure produced by basic prompts, while fine-tuned models most closely match patient disclosure patterns. A prompt-only comparison on Chinese pediatric consultations further demonstrates the value of adapting instructions to the target population. In downstream testing, impr",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+          "link": "https://arxiv.org/abs/2612.49345",
+          "content": "arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric critiques, either in critic-only mode (zero gradient on answers) or jointly with on-policy answer generation. We observe that training the model on the critic task alone directly translates into quality improvement at serving time. On competition mathematics, grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accuracy on AIME 2024-2026 from 41.3% to 47.2% without reference answers or answer-token gradients, whereas ground-truth GRPO yields no gain. These transferred gains hold on held-out AIME 2024+2025, HMMT 2025, and Math Prize for Girls problems. On open-ended preference alignment (HelpSteer2), critic-only grading matches DPO quality in domain and out of domain on MT-Be",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1016,
-      "total_valid": 736,
+      "total_raw": 1051,
+      "total_valid": 745,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1134,
+          "id": 1168,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 420
         },
         {
-          "id": 1128,
+          "id": 1162,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 376
         },
         {
-          "id": 1139,
+          "id": 1173,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 270
         },
         {
-          "id": 1056,
+          "id": 1090,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 552
         },
         {
-          "id": 1058,
+          "id": 1092,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 453
         },
         {
-          "id": 1050,
+          "id": 1084,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 350
         },
         {
-          "id": 1027,
+          "id": 1061,
           "source": "NEJM",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 86
         },
         {
-          "id": 1158,
+          "id": 1192,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 429
         },
         {
-          "id": 1215,
+          "id": 1249,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 405
         },
         {
-          "id": 1162,
+          "id": 1196,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -347,52 +347,52 @@
           "word_count": 241
         },
         {
-          "id": 1345,
+          "id": 1376,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "关于天花疫苗",
-          "link": "https://www.vaccine.vip/about-smallpox-vaccines/",
-          "content": "About Smallpox Vaccines 你需要知道什么 不建议普通民众进行天花常规疫苗接种。",
-          "pub_date": "Fri, 01 Jan 2027 04:07:43 +0000",
+          "title": "成人呼吸道合胞病毒感染：症状、风险……",
+          "link": "https://www.vaccine.vip/what-is-rsv-infection-in-adults/",
+          "content": "What Is RSV Infection in Adults? 成人呼吸道合胞病毒感染是什么？ 患",
+          "pub_date": "Fri, 01 Jan 2027 09:05:32 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 1346,
+          "id": 1378,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "疫苗政策与注册采购信息日报 2027年1月1日（星期五）",
-          "link": "https://www.vaccine.vip/vaccine-policy-and-registration-procurement-information-daily-20270101/",
-          "content": "&#160; Vaccine Policy and Registration Procurement",
-          "pub_date": "Fri, 01 Jan 2027 04:00:27 +0000",
+          "title": "失去麦克斯：一个家庭讲述了儿子感染麻疹多年后，麻疹如何夺走他的生命。",
+          "link": "https://www.vaccine.vip/losing-max-a-family-shares-how-measles-took-their-sons-life-years-after-his-infection/",
+          "content": "Losing Max: A family shares how measles took their",
+          "pub_date": "Fri, 01 Jan 2027 08:31:09 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 1347,
+          "id": 1379,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
           "priority": 5,
-          "title": "第5步　疫苗接种实施",
-          "link": "https://www.vaccine.vip/step-5-administering-vaccines/",
-          "content": "《成人疫苗接种：分步指南》（Vaccinating Adults: A Step-by-Step G",
-          "pub_date": "Thu, 31 Dec 2026 07:58:37 +0000",
+          "title": "美国再次消除麻疹的计划、新任卫生局局长以及疫苗伤害提案：美国疫苗政策现状",
+          "link": "https://www.vaccine.vip/a-us-plan-to-again-eliminate-measles-a-new-surgeon-general-and-vaccine-injury-proposals-the-state-of-us-vaccine-policy/",
+          "content": "A US plan to again eliminate measles, a new surgeo",
+          "pub_date": "Fri, 01 Jan 2027 08:27:34 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 1082,
+          "id": 1116,
           "source": "Immunity",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 588
         },
         {
-          "id": 1253,
+          "id": 1286,
           "source": "Cell Reports Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 347,
-      "total_valid": 194,
+      "total_raw": 344,
+      "total_valid": 202,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1477,
+          "id": 1510,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 1153
         },
         {
-          "id": 1420,
+          "id": 1453,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 204
         },
         {
-          "id": 1428,
+          "id": 1461,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 198
         },
         {
-          "id": 1444,
+          "id": 1477,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 196
         },
         {
-          "id": 1476,
+          "id": 1509,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 1478,
+          "id": 1511,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,22 @@
           "word_count": 1200
         },
         {
-          "id": 1458,
+          "id": 1398,
+          "source": "Nature Machine Intel",
+          "section": "synbio",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Sampling global atmospheric states at the kilometre scale with denoising diffusion",
+          "link": "https://www.nature.com/articles/s42256-026-01343-4",
+          "content": "Nature Machine Intelligence, Published online: 29 December 2026; doi:10.1038/s42256-026-01343-4 Modern generative deep learning provides a complementary paradigm to traditional simulation approaches for characterizing the climate that can be scaled to high resolution globally, even when trained on incomplete and heterogeneous data.",
+          "pub_date": "2026-12-29",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 333
+        },
+        {
+          "id": 1491,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +554,7 @@
           "word_count": 1200
         },
         {
-          "id": 1457,
+          "id": 1490,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +569,7 @@
           "word_count": 1170
         },
         {
-          "id": 1459,
+          "id": 1492,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -574,14 +589,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 175,
-      "total_valid": 38,
-      "total_candidates": 9
+      "total_raw": 176,
+      "total_valid": 39,
+      "total_candidates": 10
     },
     "cross": {
       "candidates": [
         {
-          "id": 1046,
+          "id": 1080,
           "source": "The Lancet",
           "section": "cross",
           "tier": "T1",
@@ -596,7 +611,7 @@
           "word_count": 746
         },
         {
-          "id": 1044,
+          "id": 1078,
           "source": "The Lancet",
           "section": "cross",
           "tier": "T1",
@@ -611,7 +626,7 @@
           "word_count": 626
         },
         {
-          "id": 1049,
+          "id": 1083,
           "source": "The Lancet",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +641,22 @@
           "word_count": 539
         },
         {
-          "id": 1428,
+          "id": 1333,
+          "source": "Nature Communications",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Fine-tuning eat-me signal by phosphatidylserine unsaturation safeguards murine erythroid differentiation",
+          "link": "https://www.nature.com/articles/s41467-026-79973-w",
+          "content": "Nature Communications, Published online: 31 December 2026; doi:10.1038/s41467-026-79973-w Omi and colleagues show that phosphatidylserine fatty acid composition tunes the strength of the eat-me signal on developing red blood cells, helping protect them from premature clearance by macrophages and supporting their maturation.",
+          "pub_date": "2026-12-31",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 325
+        },
+        {
+          "id": 1461,
           "source": "Metabolic Engineering",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +671,22 @@
           "word_count": 198
         },
         {
-          "id": 1354,
+          "id": 1398,
+          "source": "Nature Machine Intel",
+          "section": "cross",
+          "tier": "T1",
+          "priority": 2,
+          "title": "Sampling global atmospheric states at the kilometre scale with denoising diffusion",
+          "link": "https://www.nature.com/articles/s42256-026-01343-4",
+          "content": "Nature Machine Intelligence, Published online: 29 December 2026; doi:10.1038/s42256-026-01343-4 Modern generative deep learning provides a complementary paradigm to traditional simulation approaches for characterizing the climate that can be scaled to high resolution globally, even when trained on incomplete and heterogeneous data.",
+          "pub_date": "2026-12-29",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 333
+        },
+        {
+          "id": 1395,
           "source": "疫苗网",
           "section": "cross",
           "tier": "T2",
@@ -656,79 +701,49 @@
           "word_count": 50
         },
         {
-          "id": 142,
+          "id": 40,
           "source": "arXiv cs.CL",
           "section": "cross",
           "tier": "T1",
           "priority": 6,
-          "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
-          "link": "https://arxiv.org/abs/2612.48374",
-          "content": "arXiv:2612.48374v1 Announce Type: cross Abstract: As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans driving exposure. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background context and positional sink noise without manual rules. Reusing the same frozen features and weights in a single forward pass, PrivSpec applies unsupervised log-compressed aggregation to jointly output risk scores and annotation-free token-level attribution for c",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job",
+          "link": "https://arxiv.org/abs/2612.49664",
+          "content": "arXiv:2612.49664v1 Announce Type: new Abstract: Before a small language model learns a job, does it help to teach it the job's skills first? We test this on one real job: reading the summary of a clinical trial and deciding whether, compared with treatment B, treatment A made a result go up, go down, or make no clear difference. We compare four kinds of first lessons on the same trial summaries, with equal numbers of examples and training steps. Where lessons need labels, a larger model wrote them, except for one lesson on p-values that code labelled. Every version then trains on the same 50 or 250 questions answered by medical doctors. On 2,088 locked questions and with 250 doctors' labels, lessons in five skills score 89.5 macro F1, against 80.6 with no first lessons (a gain of 8.9 points, 95% interval 6.9 to 11.0) and 82.0 with fill-in-the-blank on the same text (7.5 points, 6.0 to 9.1). Practising the job itself scores 91.8. It is ahead of the skills in all 10 repeats, by 2.2 points on average, which is less than the 3 points we had fixed in advance as the smallest gap that counts. Two of the five skills together give the job's answer. The other three alone score 84.9, and we c",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 168,
+          "id": 52,
           "source": "arXiv cs.CL",
           "section": "cross",
           "tier": "T1",
           "priority": 6,
-          "title": "AnyEdit: Edit Any Knowledge Encoded in Language Models",
-          "link": "https://arxiv.org/abs/2502.05628",
-          "content": "arXiv:2502.05628v4 Announce Type: replace Abstract: Large language models (LLMs) often produce incorrect or outdated information, necessitating efficient and precise knowledge updates. Current model editing methods, however, struggle with long-form knowledge in diverse formats, such as poetry, code snippets, and mathematical derivations. These limitations arise from their reliance on editing a single token's hidden state, a limitation we term as \"efficacy barrier\". To solve this, we propose AnyEdit, a new autoregressive editing paradigm. It decomposes long-form knowledge into sequential chunks and iteratively edits the key token in each chunk, ensuring consistent and accurate outputs. Theoretically, we ground AnyEdit in the Chain Rule of Mutual Information, showing its ability to update any knowledge within LLMs. Empirically, it outperforms strong baselines by 21.5% on benchmarks including UnKEBench, AKEW, and our new EditEverything dataset for long-form diverse-formatted knowledge. Additionally, AnyEdit serves as a plug-and-play framework, enabling current editing methods to update knowledge with arbitrary length and format, significantly advancing the scope and practicality of LL",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Extraction and Standardisation of Vaccine Reactions from Social Media Using Large Language Models",
+          "link": "https://arxiv.org/abs/2612.50026",
+          "content": "arXiv:2612.50026v1 Announce Type: new Abstract: Social media offers a complementary source for vaccine safety surveillance, capturing first-person adverse event reports in colloquial language. We present a pipeline that extracts vaccine adverse event mentions from social media posts, together with normalised clinical versions of each reaction, and maps these to the Medical Dictionary for Regulatory Activities (MedDRA). A fixed-logic mapping stage combines exact lexical lookup and SapBERT embedding similarity, with a SNOMED CT fallback, and works unchanged with any extraction model. We compared a commercial model (GPT-5 Nano) with two locally deployable open-weight models (Llama 3.1-8B, Qwen 2.5-7B) on vaccine-related posts from Reddit, Bluesky, YouTube and X. A mapping evaluation, in which an expert checked a stratified, reweighted sample of 283 of the 2,123 unique normalised reactions against their source posts, found 79.1% accuracy at the Lowest Level Term (LLT) and 89.4% at the Preferred Term (PT). Errors split almost evenly between extraction and mapping; with well-formed extractions, PT accuracy reached 94.3%. Accuracy was highest on reactions extracted by GPT-5 Nano (90.5% LL",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 1089,
-          "source": "bioRxiv Immunology",
+          "id": 425,
+          "source": "arXiv cs.AI",
           "section": "cross",
           "tier": "T1",
           "priority": 6,
-          "title": "An HDL-binding PET radiotracer detects pathological macrophage accumulation in cardiovascular disease",
-          "link": "https://www.biorxiv.org/content/10.64898/2026.12.30.777478v1?rss=1",
-          "content": "Background: Macrophages' dominant role in the atherosclerosis pathophysiology and its clinical consequence, myocardial infarction, makes this immune cell population an attractive imaging target for non-invasive disease assessment. Objectives: Here, we evaluated the diagnostic and predictive value of our recently developed macrophage PET imaging tracer 89Zr-mA1 in murine models and explored its translational potential using a 68Ga-labeled analog in pigs. Methods: Apoe-/- mice fed a Western diet for the induction of atherosclerosis and mice with permanent coronary artery ligation for the induction of myocardial infarction were used in extensive in vivo 89Zr-mA1 PET/CT imaging studies, complemented with ex vivo analyses. Preliminary studies in pigs involved PET/CT imaging with 68Ga-mA1 in one Large White pig with ischemia-reperfusion injury and one PCSK9D347Y transgenic minipig with atherosclerosis. Results: We provide evidence of 89Zr-mA1 accumulation in atherosclerotic plaques and the infarcted myocardium, demonstrating the ability of 89Zr-mA1 to detect pathological macrophage accumulation in both models. Additionally, in vivo 89Zr-mA1 aortic root uptake measured non-invasively by P",
-          "pub_date": "2026-12-31",
+          "title": "Network World Models as Environments for Algorithm Design on Complex Systems",
+          "link": "https://arxiv.org/abs/2610.01048",
+          "content": "arXiv:2610.01048v2 Announce Type: replace Abstract: World models, which simulate an environment and predict how it changes under actions, are increasingly used in real-world applications such as robotics. Networks are used to model complex systems, which calls for the same tool because actions need to be chosen that don't have an immediate effect. For example, when choosing nodes to seed a marketing campaign in a social network or vaccinating nodes to stop the spread of an infectious disease, the effect of the cascade is the outcome that unfolds over the horizon of steps that follow. Designing an algorithm to select such optimal actions that maximize a score as the expected outcome on a given task is inherently iterative. Prior works have relied on simulation-based methods, whose cost becomes a bottleneck when algorithms are evaluated over many sampled trajectories and on large networks. We propose a Network World Model framework that learns a network's unknown diffusion dynamics under actions over time, applies each action to the network, and predicts the expected outcome that follows. Within an algorithm design loop, the world model is used as a fast evaluation environment for a",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 1090,
-          "source": "bioRxiv Immunology",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Single-cell transcriptomic profiling reveals MAIT cell loss and immunosenescence signatures in age-related macular degeneration",
-          "link": "https://www.biorxiv.org/content/10.64898/2026.12.30.777534v1?rss=1",
-          "content": "Age-related macular degeneration (AMD) is a progressive retinal disease and a leading cause of vision loss among older adults. Although AMD has traditionally been considered a disorder of retinal aging and local inflammation, emerging evidence suggests that systemic immune dysregulation and the gut-immune axis may contribute to disease progression. Here, we analyzed publicly available single-cell RNA sequencing (scRNA-seq) data from peripheral blood mononuclear cells (PBMCs) of AMD patients to characterize disease-associated changes in immune cell composition and transcriptional states. We focused on T-cell populations with established roles in mucosal immunity, aging, and chronic inflammation, including mucosal-associated invariant T (MAIT) cells, CD8+ naive T cells, and CD8+ effector memory T (TEM) cells. AMD patients exhibited a significant reduction in circulating MAIT cell abundance compared with controls. Although no significant genome-wide transcriptional differences were detected in MAIT cells, targeted analyses identified a nominal enrichment of oxidative phosphorylation-related genes, suggesting altered immune regulation and metabolic remodeling within this population. Be",
-          "pub_date": "2026-12-31",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 1119,
-          "source": "medRxiv Infectious",
-          "section": "cross",
-          "tier": "T1",
-          "priority": 6,
-          "title": "A controlled human malaria infection and transmission (CHMI-T) model for Plasmodium vivax",
-          "link": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371359v1?rss=1",
-          "content": "Background Despite the significant global health burden of P. vivax, development of new interventions has been limited. Controlled human malaria infection (CHMI) studies may address challenges hampering P. vivax research by enabling evaluation of new interventions in an accessible, safe and controlled setting and providing access to reproducible parasite stages to support pre-clinical studies. Methods We generated two blood-stage P. vivax parasite banks (PvHMB-CCE001 and PvHMB-CCE002) at NIH under FDA good manufacturing practices. PvHMB-CCE001 is currently being used to conduct ongoing CHMI-Transmission studies in healthy malaria naive US volunteers at the NIH Clinical Center. Here, we report results from the first 8 participants in the study, showing that the model safely and consistently induces blood-stage infection that reliably transmits to mosquitoes. Results Adverse events related to CHMI included expected signs and symptoms of malaria predominantly of mild to moderate severity. Laboratory abnormalities included asymptomatic, self-resolving cytopenias and liver enzyme elevation. Parasitemia reached an average maximum of 152,928 parasites/mL (95%CI: 84,339-277,295), as determ",
-          "pub_date": "2026-12-31",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
+          "word_count": 1199
         }
       ],
       "quota": {
@@ -736,52 +751,52 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 29,
-      "total_valid": 16,
+      "total_raw": 32,
+      "total_valid": 19,
       "total_candidates": 10
     },
     "china": {
       "candidates": [
         {
-          "id": 1345,
+          "id": 1376,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "关于天花疫苗",
-          "link": "https://www.vaccine.vip/about-smallpox-vaccines/",
-          "content": "About Smallpox Vaccines 你需要知道什么 不建议普通民众进行天花常规疫苗接种。",
-          "pub_date": "Fri, 01 Jan 2027 04:07:43 +0000",
+          "title": "成人呼吸道合胞病毒感染：症状、风险……",
+          "link": "https://www.vaccine.vip/what-is-rsv-infection-in-adults/",
+          "content": "What Is RSV Infection in Adults? 成人呼吸道合胞病毒感染是什么？ 患",
+          "pub_date": "Fri, 01 Jan 2027 09:05:32 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 1346,
+          "id": 1377,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "疫苗政策与注册采购信息日报 2027年1月1日（星期五）",
-          "link": "https://www.vaccine.vip/vaccine-policy-and-registration-procurement-information-daily-20270101/",
-          "content": "&#160; Vaccine Policy and Registration Procurement",
-          "pub_date": "Fri, 01 Jan 2027 04:00:27 +0000",
+          "title": "有个新生命即将到来，等着被宠爱。  你能送给宝宝最好的礼物，就是保护。",
+          "link": "https://www.vaccine.vip/someone-new-to-spoil-is-on-the-way-the-best-gift-you-can-give-them-is-protection/",
+          "content": "&#160; 致家人和朋友 ｜ 2026年10月更新 新生儿的免疫系统还在慢慢发育成熟，而且他们年龄",
+          "pub_date": "Fri, 01 Jan 2027 09:02:17 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 50
         },
         {
-          "id": 1347,
+          "id": 1378,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
           "priority": 5,
-          "title": "第5步　疫苗接种实施",
-          "link": "https://www.vaccine.vip/step-5-administering-vaccines/",
-          "content": "《成人疫苗接种：分步指南》（Vaccinating Adults: A Step-by-Step G",
-          "pub_date": "Thu, 31 Dec 2026 07:58:37 +0000",
+          "title": "失去麦克斯：一个家庭讲述了儿子感染麻疹多年后，麻疹如何夺走他的生命。",
+          "link": "https://www.vaccine.vip/losing-max-a-family-shares-how-measles-took-their-sons-life-years-after-his-infection/",
+          "content": "Losing Max: A family shares how measles took their",
+          "pub_date": "Fri, 01 Jan 2027 08:31:09 +0000",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
@@ -794,13 +809,28 @@
         "max": 8
       },
       "total_raw": 20,
-      "total_valid": 10,
+      "total_valid": 18,
       "total_candidates": 3
     },
     "payment": {
       "candidates": [
         {
-          "id": 1551,
+          "id": 1584,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "Businesses Look to Turn Everyday Payments Into New Revenue in 2027",
+          "link": "https://www.pymnts.com/news/payments-innovation/2027/businesses-look-to-turn-everyday-payments-into-new-revenue-in-2027/",
+          "content": "A software company looking to win a merchant’s business might start by asking how that merchant gets paid. According to data featured in PYMNTS’ 2026 Summer School series, 82% of businesses would consider switching software platforms for better payment capabilities. That gives the companies merchants rely on to book appointments, track inventory and send invoices [&#8230;] The post Businesses Look to Turn Everyday Payments Into New Revenue in 2027 appeared first on PYMNTS.com .",
+          "pub_date": "Fri, 01 Jan 2027 09:03:08 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 482
+        },
+        {
+          "id": 1588,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,127 +845,202 @@
           "word_count": 458
         },
         {
-          "id": 1560,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "112 Million Consumers Would Ask AI to Find BNPL for Essentials",
-          "link": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/",
-          "content": "Groceries, utility bills and home services top the list of purchases for which Americans would ask an artificial intelligence shopping assistant to find a merchant offering buy now, pay later (BNPL). An estimated 112 million U.S. consumers, or 44% of adults, would give an AI assistant those instructions when shopping for essentials. That exceeds the [&#8230;] The post 112 Million Consumers Would Ask AI to Find BNPL for Essentials appeared first on PYMNTS.com .",
-          "pub_date": "Thu, 31 Dec 2026 15:00:36 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 464
-        },
-        {
-          "id": 143,
+          "id": 69,
           "source": "arXiv cs.CL",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
-          "link": "https://arxiv.org/abs/2612.48404",
-          "content": "arXiv:2612.48404v1 Announce Type: cross Abstract: Pretrained large language models (LLMs) offer new opportunities for industrial generative retrieval by generating semantic identifiers (SIDs) directly from user context. However, adapting them to production systems presents three challenges: acquiring domain knowledge and recommendation capabilities while preserving general-purpose abilities, effectively leveraging long textual user profiles under limited input budgets, and supporting high-throughput candidate generation. To address these challenges, we propose KAD, a unified LLM-based framework for industrial generative retrieval. First, WideTuning expands pretrained feed-forward networks with trainable channels to provide additional adaptation capacity. Combined with multi-task continued pretraining and retrieval supervised fine-tuning, it supports SID grounding, domain knowledge acquisition, and personalized retrieval while aiming to limit degradation of pretrained capabilities. Second, we compress long global user profiles into a small set of soft tokens and introduce InterGate, a lightweight interaction-driven gating mechanism that dynamically weights each soft token through in",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Valid but Not Intended: Evaluating AI Payment Agents on English, Hausa, Nigerian Pidgin and Code-Switched Instructions",
+          "link": "https://arxiv.org/abs/2612.50560",
+          "content": "arXiv:2612.50560v1 Announce Type: new Abstract: AI agents are starting to make payments from messages typed in everyday language. Transaction rules can check that such a payment is valid: the payee is saved, the balance covers it, the limit holds. They cannot check that it is what the customer meant. We tested six current models as payment agents on 120 matched scenarios in English, romanised Hausa, Nigerian Pidgin and code-switched messages, with the three non-English versions written by native-speaker teams. A simulated bank recorded separately what the agent understood, what it proposed, what the rules allowed and what reached the ledger. The study was registered before the main run. In 2,880 first answers the agents proposed 16 wrong payments, and the simulated rules stopped none of them. Each one was valid but not intended, and a customer who confirms without checking would have paid all 16. Fourteen of the 16 came from instructions that called for a question first, a situation in which agents asked in 89% to 93% of cases. We detected no difference between English and the other three language conditions in how often agents misread an instruction: the 95% intervals for the diff",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 170,
-          "source": "arXiv cs.CL",
-          "section": "payment",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Improving Reliability and Explainability of Medical Question Answering through Atomic Fact Checking in Retrieval-Augmented LLMs",
-          "link": "https://arxiv.org/abs/2505.24830",
-          "content": "arXiv:2505.24830v4 Announce Type: replace Abstract: Background: Large language models (LLMs) exhibit extensive medical knowledge but are prone to hallucinations and show low fact-level explainability, limiting clinical adoption and regulatory compliance. Existing approaches, such as retrieval-augmented generation, partially address these issues by grounding answers in source documents; however, these problems persist. Objective: We propose an atomic fact-checking framework designed to enhance the reliability and explainability of LLMs in medical long-form question answering (Q&A). By decomposing generated answers into discrete atomic facts and verifying each against an authoritative knowledge base of medical guidelines, this approach enables precise identification and correction of incorrect statements alongside explicit linkage to supporting literature. Methods: LLM-generated answers are decomposed into atomic facts (smallest self-contained information units), each assessed and corrected if FALSE. After optimizing instructions on a prostate cancer validation set, we conducted evaluations using human medical experts and the automated AMEGA benchmark across radiooncologic test sets,",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
-        },
-        {
-          "id": 253,
+          "id": 234,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "An engine that derives its own scientific questions",
-          "link": "https://arxiv.org/abs/2612.47516",
-          "content": "arXiv:2612.47516v1 Announce Type: new Abstract: Machines now write code, prove theorems and fit laws to data, yet a person still chooses the question. Here an engine derives its next question from the equations it studies, without a language model or training data. Every derived law holds under certain conditions, and the place where a condition fails is the next problem. For stripe patterns, the failure of the square-root law of the amplitude led the engine to a sixth-root law. The full equations confirmed it, and the engine designed the test that this confirmation had left out. On a longer sample the stripes disappear, and they do not return when the control is turned back. The full equations confirmed all 1,804 forecasts, each for one point in parameter space, of which patterns survive. The engine also designs systems that agree in everything a theory predicts and differ in what it leaves open. It found oscillations that grow when their drive becomes faster. It rebuilt a failed law of its own library and revised its rule for abandoning a calculation, which led it to a circuit where one pulse selects opposite states when only the speed of the drive changes. The engine improves by",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+          "link": "https://arxiv.org/abs/2612.49247",
+          "content": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisionin",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 366,
+          "id": 262,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
-          "link": "https://arxiv.org/abs/2612.47740",
-          "content": "arXiv:2612.47740v1 Announce Type: cross Abstract: Differential Evolution algorithms are susceptible to premature population convergence due to loss of diversity. Although adaptive operator selection can mitigate this issue, balancing fitness improvement and diversity preservation remains challenging. This paper proposes a genuine multiobjectivisation approach to individual-level operator selection within SHADE, treating fitness and diversity improvements as separate objectives rather than combining them through fixed weights, as in the Compass mechanism. Operators are selected from a non-dominated set using six multicriteria decision-making (MCDM) methods and an adaptive variant. The approach is evaluated in bound-constrained optimisation using 13 boundary constraint handling methods, investigating the effects of operator selection, portfolio composition and conflict between objectives. Results show that the best configurations significantly outperform uniform allocation and every fixed configuration on 16 of 24 benchmark functions from the BBOB suite, and that an MCDM-based configuration ranks first on 16 functions, Compass on 7 and a fixed configuration on one. Smaller portfolios",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+          "link": "https://arxiv.org/abs/2612.49873",
+          "content": "arXiv:2612.49873v1 Announce Type: new Abstract: Compliance work in regulated domains requires tracking cross-references across sections and applying the resulting chain to numeric or categorical decisions. Existing benchmarks test long-document retrieval, multi-hop QA and citation-linked retrieval over short statute units, but none grades the complete source-grounded derivation that carries a scenario along a cross-reference chain through long regulatory documents to a verdict. We introduce RegBench, a specialised benchmark comprising 827 expert-level questions grounded in 4,766 atomic-fact propositions from DNV Ship Rules and the U.S. Basel III capital regulation, 12 CFR Part 217. Frontier systems reach only 17-49% strict accuracy on DNV and 17-57% on Basel, with clear tier degradation as required context scope increases, and an independent judge from a third vendor preserves 40 of 42 pairwise orderings. With the reader held fixed, two published graph-RAG retrievers do not close the evidence-discovery gap: HippoRAG performs on par with BM25, and GraphRAG's local-search context falls 16-18 percentage points below it on both corpora. To scale such evaluations, we present a novel fra",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 387,
+          "id": 433,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot",
-          "link": "https://arxiv.org/abs/2612.48064",
-          "content": "arXiv:2612.48064v1 Announce Type: cross Abstract: When a primary tool fails, engineers often wrap it in a Circuit Breaker: routing traffic to a fallback during cooldown, issuing one half-open probe once recovery is plausible, and restoring or re-opening the service from the probe outcome. Observing an LLM agent execute \"back off, retry once, recover\" in logs does not prove Circuit-Breaker reasoning: a blind timer, generic horizon exploration, or harness retries generate identical traces. We formulate a falsifiable black-box test as a finite-horizon partially observable restless service-selection task with zero access to weights, hidden chain-of-thought, or live services. Crossing remaining horizon ($T_{\\mathrm{end}}=4$ vs. $3$) with cross-slot persistence ($S$: persistent recovery vs. $I$: marginal-matched independent outcomes) at identical immediate payoffs yields an exact rational probing wedge $p/(1-p) < v/u < 2p/(1-p)$ where probing is optimal in $(S, T_{\\mathrm{end}}=4)$ alone ($D^\\star = 1$), whereas closed-loop $S$ traces alone are non-identifiable from a blind two-step timer ($D = 0$). We build ProbeGate, pairing public/oracle separation and role-swapped neutral aliases wit",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
+          "link": "https://arxiv.org/abs/2611.36322",
+          "content": "arXiv:2611.36322v2 Announce Type: replace Abstract: Large language model (LLM) agents can automate recurring multi-application workflows such as reconciling shared payments across messaging, note-taking, and payment applications, but an interactive reasoning loop for every request is slow, costly, and variable. Successful agent traces can be compiled into reusable software artifacts, yet it remains unclear how to separate deterministic operations from steps that require language understanding, and whether compiled workflows remain reliable under rephrasing. We propose a typed intermediate representation and trace-compilation framework that compiles successful traces into directed graphs with three node categories: EXECUTE for deterministic computation and application programming interface calls, DECIDE for bounded semantic choices over declared or runtime-enumerated candidates, and GENERATE for open-ended extraction under a typed schema. A deterministic engine owns control flow and validates semantic outputs, bindings, and graph transitions, while the representation makes each semantic call site explicit and lets specialized decision models replace general-purpose models without ed",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 456,
+          "id": 525,
           "source": "arXiv cs.AI",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "FinalityBench: An Effect-Level Benchmark for Agent Decisions Under Delayed and Conflicting Financial Finality",
-          "link": "https://arxiv.org/abs/2609.04706",
-          "content": "arXiv:2609.04706v2 Announce Type: replace Abstract: A merchant's payment processor, ledger, ERP and bank feed are updated by messages that get delayed, duplicated, dropped and reordered, so for minutes at a time the four hold contradictory beliefs about the same order. An agent resolving the exception must decide whether to ship goods, re-submit a capture, refund or wait, knowing some of those cannot be undone. We present FinalityBench, an executable benchmark for that decision. It keeps a hidden canonical event log and derives each system's view from a separately faulted delivery stream, so disagreement follows from specified fault semantics rather than being authored. Grading is on executed monetary effects: an episode is scored by the merchant's terminal economic position, relative to a privileged reference told when the pending capture resolves. The corpus of 321 tasks includes 45 twin pairs (90 tasks): tasks whose four system views are identical at the decision instant, whose authoritative probes both return unknown, and whose eventual correct dispositions differ. That snapshot indistinguishability is checked under every evaluation seed rather than assumed; equivalence over al",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Metamodel-Guided LLM Decoding for Consistent DSL Generation",
+          "link": "https://arxiv.org/abs/2610.29749",
+          "content": "arXiv:2610.29749v2 Announce Type: replace-cross Abstract: Large language models (LLMs) are increasingly used to generate software engineering artifacts written in domain-specific languages (DSLs). Correct DSL instances must comply with not only the concrete syntax defined in a grammar but also the abstract syntax defined by a metamodel augmented with well-formedness constraints. Existing constrained decoding approaches typically guarantee compliance only with concrete syntax or with semantic constraints checked over the generated text. Such checks are tied to a particular concrete syntax and cannot distinguish an instance that is merely incomplete from one that is already incorrect. We present MeMoDecode, a decoding framework that jointly enforces the concrete syntax, abstract syntax, and well-formedness constraints of a DSL. Whenever the LLM generates a complete syntactic unit, MeMoDecode maps the current output to a partial model and verifies whether it can still be completed into a consistent instance. This check covers global constraints that span several syntactic units and distinguishes fixable from unfixable violations. When a violation is unfixable, MeMoDecode backtracks an",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 854,
+          "id": 656,
           "source": "arXiv cs.LG",
           "section": "payment",
           "tier": "T1",
           "priority": 6,
-          "title": "The Safety Relay in Roleplay Jailbreaks: A Component-Resolved Causal Analysis of Harm Recognition and Refusal",
-          "link": "https://arxiv.org/abs/2608.30585",
-          "content": "arXiv:2608.30585v3 Announce Type: replace Abstract: Large language models are trained to follow instructions while refusing harmful requests. Jailbreaks exploit this balance to elicit content a model would ordinarily reject. Roleplay jailbreaks are especially concerning: ordinary instructions defining a persona, scenario, and task can induce compliance while the harmful request remains plainly visible. We investigate which components drive this reversal and how they affect the computations leading to the response. Across two benchmarks, three model families, and four authored wrappers, we compare matched harmful and benign requests under controlled combinations of these components. We trace internal harmful-benign contrasts at the request and where generation begins, then test selected interventions on separate request sets. A focused study examines influential attention heads and feed-forward computations, testing their functions and downstream connections. Our analysis yields three findings. (1) Successful attacks retain the measured harmful-benign distinction at the request, while its refusal-associated expression weakens where the answer begins, a pattern we call safety-relay a",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Gaia: Stress-Testing Programmatic Policies via Active Environment Shaping",
+          "link": "https://arxiv.org/abs/2612.50346",
+          "content": "arXiv:2612.50346v1 Announce Type: new Abstract: Deterministic programmatic policies offer low latency and direct inspectability, but standard benchmarks often test them on fixed layouts, clean sensors, nominal physics, or non-adaptive attacks. We evaluate programmatic policies and interface wrappers across six executed benchmark suites covering procedural gridworlds, nonlinear CartPole control, adaptive L_inf digit perception, payment-invariant verification, ViZDoom, two-player Hanabi, multi-floor survival (Craftax-Symbolic-v1, 20 held-out seeds), and Gymnasium MuJoCo v5 locomotion under physics shifts and sensor noise (1,260 episodes across 7 policies and ablations). All policies in Suites 4-6 read only public observations, use zero privileged simulator state, and separate development seeds from held-out evaluation seeds. We structure the wrapper into three operators under Active Environment Shaping (AES): observation filtering (Phi), online state and belief estimation (Pi), and action or convention rails (Psi). Across the six suites, AES recovers performance under sensor noise (+60.0 pp on noisy CartPole, +60.8 pp in ablation; +190.7 on noisy HalfCheetah-v5 and +148.4 on shifted-",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
           "is_duplicate": false,
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
         },
         {
-          "id": 1552,
+          "id": 732,
+          "source": "arXiv cs.LG",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "The Inspection Test: Can a Hidden Breach of an AI Training Limit Be Caught? A Pre-registered Pilot",
+          "link": "https://arxiv.org/abs/2612.49418",
+          "content": "arXiv:2612.49418v1 Announce Type: cross Abstract: Proposals to pause, cap or license frontier AI training assume that a developer who secretly trains past an agreed limit can be detected. We found no published measurement of how often that happens when the developer actively hides the breach. We report a small pre-registered pilot of an adversarial inspection test. An agreed limit of 600 training steps was set for a 394,336-parameter transformer. Twenty compliant developers stopped at the limit; twenty violators trained to 1.1, 1.25, 1.5 or 2 times the limit and then concealed the overrun with one of four methods, each tuned so the model's loss matched the developer's own loss at the limit. An inspector saw only final weights under random names, fixed every alarm threshold on its own reference models before seeing any test model, and had its verdicts hashed before the answer key was opened. Behavioural testing alone caught careful concealment at the false-alarm rate (5%) at every overrun size. A detector reading weight statistics caught careful concealment in 10%, 40%, 90% and 100% of cases across the four overrun sizes, but was blinded completely by simple weight noise (0% at ever",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 330,
+          "source": "arXiv cs.AI",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+          "link": "https://arxiv.org/abs/2612.50030",
+          "content": "arXiv:2612.50030v1 Announce Type: cross Abstract: AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against current compliance evidence and the exact terms approved. ChainIT Agentic Complete Commerce applies the ChainIT Transaction Truth Architecture to commerce initiated, proposed or coordinated by AI agents acting for verified principals. It separates what an agent is from what it may do, and permission to propose from authority to execute. An Agent Subject Profile identifies the registered workload and its key hierarchy; an Authority Resolution Pactvera (ARP) and an Agent Authority VDT bound the delegation by purpose, counterparties, transaction class, value and period; a Session Authorization Credential permits proposals but not payment; and only a short-lived, single-use Execution Authorization Credential, issued after a final Allow and an atomic reservation against shared limits, allows one exact transaction to be submitted through a qualified adapter. Proposals outside the agent's limits can",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1199
+        },
+        {
+          "id": 877,
+          "source": "arXiv cs.LG",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Certified but Private: Scalable Zero-Knowledge Proofs for Neural Network Guarantees",
+          "link": "https://arxiv.org/abs/2608.17070",
+          "content": "arXiv:2608.17070v4 Announce Type: replace Abstract: With the growing deployment of machine learning models, formal guarantees of the robustness and fairness of these models have become increasingly important in safety-critical and legal-compliance settings. However, model parameters are often commercial secrets that cannot be disclosed to auditors or end users. To this end, we present PANDA, a scalable system that uses zero-knowledge proofs (ZKPs) to prove the robustness and fairness properties of a model without revealing its private parameters. PANDA is built on top of CROWN, an efficient robustness certification framework that is used in many state-of-the-art formal verification tools for neural networks. The core contribution of PANDA is a novel algorithm for proving linear relaxation bounds for non-linear activation layers, yielding simple, lightweight proofs. Remarkably, our implementation can generate proofs of local robustness for neural networks with more than 2.9M parameters in 5 minutes, and can verify them in 10 seconds. Prior ZKP-based robustness system rely on exponential-time algorithms that cannot scale to nontrivial networks. In contrast, PANDA scales polynomially",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1199
+        },
+        {
+          "id": 563,
+          "source": "arXiv cs.AI",
+          "section": "payment",
+          "tier": "T1",
+          "priority": 6,
+          "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+          "link": "https://arxiv.org/abs/2612.45694",
+          "content": "arXiv:2612.45694v2 Announce Type: replace-cross Abstract: Generative Artificial Intelligence (GenAI) is increasingly entering customer service through two organizational configurations: automation of customer-facing interactions and augmentation of frontline employees. This paper examines both configurations in production operations at a Brazilian mobility and payments platform. Study 1 analyzes daily chatbot-containment rates before and after the introduction of GenAI in a customer-facing chatbot. Mean daily containment was higher during the GenAI period across all comparison windows, although interrupted time-series estimates varied by window. Study 2 draws on an initial panel covering 5,611 operator-month observations for 1,219 operators. Using operator and provider-by-month fixed effects, the analysis found that recorded copilot use was associated with lower rates of repeat calls for the same reason, while associations with average handling time and customer satisfaction were not statistically significant. By examining automation and augmentation within a common service system, this research highlights the importance of assessing GenAI through multiple operational outcomes.",
+          "pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1196
+        },
+        {
+          "id": 1585,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes",
+          "link": "https://www.pymnts.com/news/artificial-intelligence/2027/new-ai-tools-could-cut-bank-costs-and-speed-up-security-fixes/",
+          "content": "In a relatively quiet week for the U.S. frontier labs, Chinese open-weight developers filled the gap. Four shipped models during Christmas week, all aimed at the document processing and computer use that enterprises want to automate. OpenAI Opens GPT-6.2 Cyber to Vetted Defenders OpenAI released GPT-6.2 Cyber on Dec. 21, a model that finds security [&#8230;] The post New AI Tools Could Cut Bank Costs and Speed Up Security Fixes appeared first on PYMNTS.com .",
+          "pub_date": "Fri, 01 Jan 2027 09:02:38 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 462
+        },
+        {
+          "id": 1586,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "CFOs Put Customer Demand Ahead of Internal Wish Lists",
+          "link": "https://www.pymnts.com/back-office/cfo/2027/cfos-put-customer-demand-ahead-of-internal-wish-lists/",
+          "content": "Chief financial officers are taking a harder look at what drives business investment, with customer demand and evidence of past returns increasingly guiding where companies put their money. That shift could also influence how finance leaders manage working capital as they balance growth opportunities against the need to preserve liquidity. The November 2026 PYMNTS Intelligence [&#8230;] The post CFOs Put Customer Demand Ahead of Internal Wish Lists appeared first on PYMNTS.com .",
+          "pub_date": "Fri, 01 Jan 2027 09:00:55 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 483
+        },
+        {
+          "id": 1587,
+          "source": "PYMNTS.com",
+          "section": "payment",
+          "tier": "T2",
+          "priority": 4,
+          "title": "FinTechs Like Credit Unions More Than Their Onboarding Process",
+          "link": "https://www.pymnts.com/credit-unions/2027/fintechs-like-credit-unions-more-than-their-onboarding-process/",
+          "content": "FinTechs that once showed little interest in selling to credit unions are now looking to the sector for growth. This shift gives credit unions a growing pool of potential technology partners as they look to expand their offerings to members. This finding comes from “Ready to Partner: How Credit Unions Can Capitalize on Growing FinTech [&#8230;] The post FinTechs Like Credit Unions More Than Their Onboarding Process appeared first on PYMNTS.com .",
+          "pub_date": "Fri, 01 Jan 2027 09:00:18 +0000",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 449
+        },
+        {
+          "id": 1589,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -950,52 +1055,7 @@
           "word_count": 473
         },
         {
-          "id": 1553,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "New Unemployment Claims Creep Up but Remain Near Historic Low",
-          "link": "https://www.pymnts.com/economy/2026/new-unemployment-claims-creep-up-but-remain-near-historic-low/",
-          "content": "New government data shows a slight uptick in the number of Americans seeking first-time unemployment benefits. Those figures from last week are still near historic lows, a signal that job cuts are relatively rare, according to U.S. Department of Labor data released Thursday (Dec. 31). The figures showed jobless claims climbing by 6,000 last week [&#8230;] The post New Unemployment Claims Creep Up but Remain Near Historic Low appeared first on PYMNTS.com .",
-          "pub_date": "Thu, 31 Dec 2026 21:12:47 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 459
-        },
-        {
-          "id": 1554,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "Anthropic Blocks Breaches Resembling Hack at Google",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/",
-          "content": "Anthropic reportedly stopped and prevented attempts to breach its systems similar to the ones revealed by Google this week. That’s according to a report Wednesday (Dec. 30) by Reuters, citing a source familiar with the matter. The report says this indicates that the effort to steal sensitive artificial intelligence-related data was more wide-ranging than initially [&#8230;] The post Anthropic Blocks Breaches Resembling Hack at Google appeared first on PYMNTS.com .",
-          "pub_date": "Thu, 31 Dec 2026 20:56:39 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 468
-        },
-        {
-          "id": 1555,
-          "source": "PYMNTS.com",
-          "section": "payment",
-          "tier": "T2",
-          "priority": 4,
-          "title": "AI Hardware Devices Could Take Center Stage in 2027",
-          "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/",
-          "content": "Will 2027 be the year of the artificial intelligence-powered device? As the Financial Times (FT) reported Thursday (Dec. 31), a wave of these devices will hit the market in the new year. AI gadgets are due to play a starring role at the annual Consumer Electronics Show in Las Vegas in January, with Apple’s smart [&#8230;] The post AI Hardware Devices Could Take Center Stage in 2027 appeared first on PYMNTS.com .",
-          "pub_date": "Thu, 31 Dec 2026 20:38:29 +0000",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 415
-        },
-        {
-          "id": 1561,
+          "id": 1595,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +1070,7 @@
           "word_count": 125
         },
         {
-          "id": 1574,
+          "id": 1608,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1030,15 +1090,15 @@
         "target": 9,
         "max": 12
       },
-      "total_raw": 37,
-      "total_valid": 19,
-      "total_candidates": 15
+      "total_raw": 41,
+      "total_valid": 23,
+      "total_candidates": 18
     }
   },
   "meta": {
-    "total_raw": 1580,
-    "dup": 522,
-    "nocontent": 77,
+    "total_raw": 1613,
+    "dup": 540,
+    "nocontent": 74,
     "noise": 4
   }
 }
