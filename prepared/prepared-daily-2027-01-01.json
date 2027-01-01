@@ -35,7 +35,22 @@
           "word_count": 149
         },
         {
-          "id": 973,
+          "id": 953,
+          "source": "Latent Space",
+          "section": "ai",
+          "tier": "T2",
+          "priority": 5,
+          "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+          "link": "https://latent.space/p/ainews-grok-5/",
+          "content": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+          "pub_date": "Fri, 01 Jan 2027 02:03:22 GMT",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 115
+        },
+        {
+          "id": 975,
           "source": "Simon Willison",
           "section": "ai",
           "tier": "T2",
@@ -50,7 +65,7 @@
           "word_count": 1200
         },
         {
-          "id": 954,
+          "id": 955,
           "source": "Latent Space",
           "section": "ai",
           "tier": "T2",
@@ -65,7 +80,7 @@
           "word_count": 50
         },
         {
-          "id": 1006,
+          "id": 1008,
           "source": "Artificial Analysis",
           "section": "ai",
           "tier": "T2",
@@ -80,7 +95,22 @@
           "word_count": 1200
         },
         {
-          "id": 6,
+          "id": 7,
+          "source": "HuggingFace Daily Papers",
+          "section": "ai",
+          "tier": "T1",
+          "priority": 5,
+          "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+          "link": "https://arxiv.org/abs/2612.48314",
+          "content": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and ti",
+          "pub_date": "2026-12-29T19:00:00.000Z",
+          "is_duplicate": false,
+          "has_content": true,
+          "is_noise": false,
+          "word_count": 1200
+        },
+        {
+          "id": 9,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -95,7 +125,7 @@
           "word_count": 1200
         },
         {
-          "id": 10,
+          "id": 13,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -108,21 +138,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 15,
-          "source": "HuggingFace Daily Papers",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 5,
-          "title": "Image Generation Is Not Pixel Reconstruction",
-          "link": "https://arxiv.org/abs/2612.49053",
-          "content": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochastic decoder to render diverse, scene-consistent images in one forward pass? Guided by the principle generate the scene, then render the details, we introduce GiR (Generative image Rendering), which leverages a single frozen visual encoder in two complementary roles. Its global token and average-pooled final features define a compact scene state modeled by an independently trained State Prior via Flow Matching. Its unpooled intermediate features supervise a one-pass stochastic Generative Renderer through a feature-space Energy Score, encouraging diverse realizations from a single reference photograph per state. On ImageNet-256, finer spatial grids improve rendering FID on encoded states, yet a",
-          "pub_date": "2026-12-29T19:00:00.000Z",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1199
         },
         {
           "id": 25,
@@ -168,21 +183,6 @@
           "has_content": true,
           "is_noise": false,
           "word_count": 1200
-        },
-        {
-          "id": 245,
-          "source": "arXiv cs.AI",
-          "section": "ai",
-          "tier": "T1",
-          "priority": 6,
-          "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-          "link": "https://arxiv.org/abs/2612.47203",
-          "content": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning. By combining the relative-score structure of the tug-of-war (TOW) principle for efficient decision-making with generalized noncontextuality and information theory, we derive two exact information-cost functions that quantify how much preparation information a classical representation must retain to reproduce the decision statistics. We show that preserving operational equivalences can force a classical representation to retain information about a preparation axis that is invisible to every permitted readout after sign randomization, and determine exactly how relaxing a measurement equivalence reduces that cost. A reward-driven learning protocol demonstrates how this representational obstruction emerges through adaptation, while a physical realization illustrates the removal of redundant distinctions without altering decision statistics. These findings establish semantic minimal",
-          "pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 1200
         }
       ],
       "quota": {
@@ -190,14 +190,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 1016,
-      "total_valid": 735,
+      "total_raw": 1018,
+      "total_valid": 736,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1134,
+          "id": 1136,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 420
         },
         {
-          "id": 1128,
+          "id": 1130,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 376
         },
         {
-          "id": 1139,
+          "id": 1141,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 270
         },
         {
-          "id": 1056,
+          "id": 1058,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 552
         },
         {
-          "id": 1058,
+          "id": 1060,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 453
         },
         {
-          "id": 1050,
+          "id": 1052,
           "source": "The Lancet",
           "section": "vaccine",
           "tier": "T1",
@@ -287,7 +287,7 @@
           "word_count": 350
         },
         {
-          "id": 1027,
+          "id": 1029,
           "source": "NEJM",
           "section": "vaccine",
           "tier": "T1",
@@ -302,7 +302,7 @@
           "word_count": 86
         },
         {
-          "id": 1158,
+          "id": 1160,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -317,7 +317,7 @@
           "word_count": 429
         },
         {
-          "id": 1215,
+          "id": 1217,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 405
         },
         {
-          "id": 1162,
+          "id": 1164,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -347,7 +347,7 @@
           "word_count": 241
         },
         {
-          "id": 1344,
+          "id": 1346,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -362,7 +362,7 @@
           "word_count": 50
         },
         {
-          "id": 1345,
+          "id": 1347,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -377,7 +377,7 @@
           "word_count": 50
         },
         {
-          "id": 1346,
+          "id": 1348,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -392,7 +392,7 @@
           "word_count": 50
         },
         {
-          "id": 1082,
+          "id": 1084,
           "source": "Immunity",
           "section": "vaccine",
           "tier": "T1",
@@ -407,7 +407,7 @@
           "word_count": 588
         },
         {
-          "id": 1253,
+          "id": 1255,
           "source": "Cell Reports Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -434,7 +434,7 @@
     "synbio": {
       "candidates": [
         {
-          "id": 1477,
+          "id": 1479,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 1153
         },
         {
-          "id": 1420,
+          "id": 1422,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 204
         },
         {
-          "id": 1428,
+          "id": 1430,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 198
         },
         {
-          "id": 1444,
+          "id": 1446,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 196
         },
         {
-          "id": 1476,
+          "id": 1478,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1200
         },
         {
-          "id": 1478,
+          "id": 1480,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,7 +524,7 @@
           "word_count": 1200
         },
         {
-          "id": 1458,
+          "id": 1460,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -539,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1457,
+          "id": 1459,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -554,7 +554,7 @@
           "word_count": 1170
         },
         {
-          "id": 1459,
+          "id": 1461,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -581,7 +581,7 @@
     "cross": {
       "candidates": [
         {
-          "id": 1046,
+          "id": 1048,
           "source": "The Lancet",
           "section": "cross",
           "tier": "T1",
@@ -596,7 +596,7 @@
           "word_count": 746
         },
         {
-          "id": 1044,
+          "id": 1046,
           "source": "The Lancet",
           "section": "cross",
           "tier": "T1",
@@ -611,7 +611,7 @@
           "word_count": 626
         },
         {
-          "id": 1049,
+          "id": 1051,
           "source": "The Lancet",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +626,7 @@
           "word_count": 539
         },
         {
-          "id": 1428,
+          "id": 1430,
           "source": "Metabolic Engineering",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +641,7 @@
           "word_count": 198
         },
         {
-          "id": 1351,
+          "id": 1353,
           "source": "疫苗网",
           "section": "cross",
           "tier": "T2",
@@ -686,7 +686,7 @@
           "word_count": 1200
         },
         {
-          "id": 1089,
+          "id": 1091,
           "source": "bioRxiv Immunology",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +701,7 @@
           "word_count": 1200
         },
         {
-          "id": 1090,
+          "id": 1092,
           "source": "bioRxiv Immunology",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +716,7 @@
           "word_count": 1200
         },
         {
-          "id": 1119,
+          "id": 1121,
           "source": "medRxiv Infectious",
           "section": "cross",
           "tier": "T1",
@@ -743,7 +743,7 @@
     "china": {
       "candidates": [
         {
-          "id": 1344,
+          "id": 1346,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +758,7 @@
           "word_count": 50
         },
         {
-          "id": 1345,
+          "id": 1347,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +773,7 @@
           "word_count": 50
         },
         {
-          "id": 1346,
+          "id": 1348,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -800,7 +800,7 @@
     "payment": {
       "candidates": [
         {
-          "id": 1551,
+          "id": 1553,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -815,7 +815,7 @@
           "word_count": 458
         },
         {
-          "id": 1560,
+          "id": 1562,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -935,7 +935,7 @@
           "word_count": 1200
         },
         {
-          "id": 1552,
+          "id": 1554,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -950,7 +950,7 @@
           "word_count": 473
         },
         {
-          "id": 1553,
+          "id": 1555,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -965,7 +965,7 @@
           "word_count": 459
         },
         {
-          "id": 1554,
+          "id": 1556,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -980,7 +980,7 @@
           "word_count": 468
         },
         {
-          "id": 1555,
+          "id": 1557,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -995,7 +995,7 @@
           "word_count": 415
         },
         {
-          "id": 1561,
+          "id": 1563,
           "source": "Finextra",
           "section": "payment",
           "tier": "T2",
@@ -1010,7 +1010,7 @@
           "word_count": 125
         },
         {
-          "id": 1574,
+          "id": 1576,
           "source": "Ledger Insights",
           "section": "payment",
           "tier": "T2",
@@ -1036,8 +1036,8 @@
     }
   },
   "meta": {
-    "total_raw": 1580,
-    "dup": 524,
+    "total_raw": 1582,
+    "dup": 525,
     "nocontent": 76,
     "noise": 4
   }
