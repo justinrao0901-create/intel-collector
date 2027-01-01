@@ -249,14 +249,14 @@
       "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
       "abstract": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
       "link": "https://arxiv.org/abs/2612.48821",
-      "upvotes": 58,
+      "upvotes": 59,
       "hn_points": 0,
       "citations": null,
       "source": "HF Daily",
       "pub": "2026-12-29",
       "is_survey": false,
       "is_china": false,
-      "score": 174
+      "score": 177
     },
     {
       "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
@@ -571,6 +571,20 @@
       "score": 81
     },
     {
+      "id": "2612.51192",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while ",
+      "link": "https://arxiv.org/abs/2612.51192",
+      "upvotes": 26,
+      "hn_points": 0,
+      "citations": null,
+      "source": "HF Daily+arXiv",
+      "pub": "2026-12-30",
+      "is_survey": false,
+      "is_china": false,
+      "score": 78
+    },
+    {
       "id": "2612.46430",
       "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
       "abstract": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech Rollout then combines these contexts with synthesized speech timing to synchronize dialogue with the unfolding video, grounding each participant's decisions in what they have seen and heard so far. The resulting VisualFD-27k comprises 27.3K hours of full-duplex interaction across nearly 600K dialogues grounded in 300K real-world videos, with balanced coverage of Chinese and English. Beyond scale, VisualFD-27k captures how visual events reshape ongoing dialogue through interruptions and mid-utterance self-revisions. These behaviors occur in 80.8% of dialogues, with 95.5% of interruptions visually gro",
@@ -583,6 +597,20 @@
       "is_survey": false,
       "is_china": false,
       "score": 78
+    },
+    {
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "hn_points": 77,
+      "id": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "upvotes": 0,
+      "citations": null,
+      "abstract": "",
+      "source": "HN",
+      "pub": "2026-12-31",
+      "is_survey": false,
+      "is_china": false,
+      "score": 77
     },
     {
       "id": "2612.48731",
@@ -599,20 +627,6 @@
       "score": 77
     },
     {
-      "title": "Microsoft's AI Chief: 15 predictions for 2027",
-      "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-      "hn_points": 76,
-      "id": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-      "upvotes": 0,
-      "citations": null,
-      "abstract": "",
-      "source": "HN",
-      "pub": "2026-12-31",
-      "is_survey": false,
-      "is_china": false,
-      "score": 76
-    },
-    {
       "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
       "link": "https://arxiv.org/abs/2609.16720",
       "hn_points": 76,
@@ -625,20 +639,6 @@
       "is_survey": false,
       "is_china": false,
       "score": 76
-    },
-    {
-      "id": "2612.51192",
-      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-      "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while ",
-      "link": "https://arxiv.org/abs/2612.51192",
-      "upvotes": 25,
-      "hn_points": 0,
-      "citations": null,
-      "source": "HF Daily+arXiv",
-      "pub": "2026-12-30",
-      "is_survey": false,
-      "is_china": false,
-      "score": 75
     },
     {
       "id": "2612.41976",
