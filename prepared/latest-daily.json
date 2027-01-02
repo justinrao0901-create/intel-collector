@@ -5,7 +5,7 @@
     "ai": {
       "candidates": [
         {
-          "id": 8,
+          "id": 9,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -20,7 +20,7 @@
           "word_count": 1200
         },
         {
-          "id": 11,
+          "id": 12,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
@@ -35,14 +35,14 @@
           "word_count": 1200
         },
         {
-          "id": 7,
+          "id": 6,
           "source": "HuggingFace Daily Papers",
           "section": "ai",
           "tier": "T1",
           "priority": 5,
-          "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
-          "link": "https://arxiv.org/abs/2612.48018",
-          "content": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII records what these heads look at, and then lowers later attention to it. When every key in a list is updated 24 times, accuracy rises from 0.017 to 0.733 for Qwen2.5-7B and from 0.457 to 0.664 for Qwen2.5-72B. On questions about revised facts, RII improves ten of fourteen models, by up to 0.48. The gains extend to paraphrased updates and to benchmarks made by others, and exceed those of published training-free methods. The cost falls on valid facts that resemble the changed ones. A check without labels warns of models in which RII would also inhibit current values. Code: https://github.com/Ary",
+          "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+          "link": "https://arxiv.org/abs/2612.49288",
+          "content": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt. In our full pipeline, a finetuned video generator acts as a \"virtual gonioreflectometer\", converting the image or text prompt into an 81-frame sequence under prescribed illuminations and viewpoints. From this sequence, we select six frontal relightings and six oblique views that instantiate a plausible target material. MatDuet then alternates discrete and continuous optimization. A coding agent writes an executable Blender program and declares its continuous parameters, which a differentiable renderer fits to the virtual gonioreflectometer relightings while holding the program fixed. The resulting program, its rendered images, matching scores, and visual critique are fed back to the coding agent, allowing fitting residuals to guide subsequent program revisions. The output is reso",
           "pub_date": "2026-12-29T19:00:00.000Z",
           "is_duplicate": false,
           "has_content": true,
@@ -191,13 +191,13 @@
         "max": 7
       },
       "total_raw": 1047,
-      "total_valid": 718,
+      "total_valid": 717,
       "total_candidates": 12
     },
     "vaccine": {
       "candidates": [
         {
-          "id": 1162,
+          "id": 1160,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -212,7 +212,7 @@
           "word_count": 260
         },
         {
-          "id": 1171,
+          "id": 1169,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -227,7 +227,7 @@
           "word_count": 1200
         },
         {
-          "id": 1177,
+          "id": 1175,
           "source": "ClinicalTrials.gov",
           "section": "vaccine",
           "tier": "T1",
@@ -242,7 +242,7 @@
           "word_count": 1200
         },
         {
-          "id": 1224,
+          "id": 1222,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -257,7 +257,7 @@
           "word_count": 531
         },
         {
-          "id": 1183,
+          "id": 1181,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -272,7 +272,7 @@
           "word_count": 511
         },
         {
-          "id": 1186,
+          "id": 1184,
           "source": "Vaccine (journal)",
           "section": "vaccine",
           "tier": "T1",
@@ -332,7 +332,7 @@
           "word_count": 553
         },
         {
-          "id": 1371,
+          "id": 1369,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -347,7 +347,7 @@
           "word_count": 50
         },
         {
-          "id": 1372,
+          "id": 1370,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -362,7 +362,7 @@
           "word_count": 50
         },
         {
-          "id": 1373,
+          "id": 1371,
           "source": "疫苗网",
           "section": "vaccine",
           "tier": "T2",
@@ -407,7 +407,7 @@
           "word_count": 311
         },
         {
-          "id": 1283,
+          "id": 1281,
           "source": "Cell Reports Medicine",
           "section": "vaccine",
           "tier": "T1",
@@ -427,14 +427,14 @@
         "target": 5,
         "max": 7
       },
-      "total_raw": 339,
+      "total_raw": 337,
       "total_valid": 184,
       "total_candidates": 15
     },
     "synbio": {
       "candidates": [
         {
-          "id": 1443,
+          "id": 1440,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -449,7 +449,7 @@
           "word_count": 375
         },
         {
-          "id": 1418,
+          "id": 1415,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -464,7 +464,7 @@
           "word_count": 316
         },
         {
-          "id": 1415,
+          "id": 1412,
           "source": "Metabolic Engineering",
           "section": "synbio",
           "tier": "T1",
@@ -479,7 +479,7 @@
           "word_count": 222
         },
         {
-          "id": 1509,
+          "id": 1504,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -494,7 +494,7 @@
           "word_count": 1200
         },
         {
-          "id": 1507,
+          "id": 1502,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -509,7 +509,7 @@
           "word_count": 1199
         },
         {
-          "id": 1508,
+          "id": 1503,
           "source": "Nucleic Acids Research",
           "section": "synbio",
           "tier": "T1",
@@ -524,37 +524,7 @@
           "word_count": 1100
         },
         {
-          "id": 1499,
-          "source": "Nature Chemical Biology",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Simulation-guided design of selective drugs for safer psychedelic therapies",
-          "link": "https://www.nature.com/articles/s41589-026-02395-8",
-          "content": "Nature Chemical Biology, Published online: 29 December 2026; doi:10.1038/s41589-026-02395-8 Drugs targeting the 5-HT2A serotonin receptor (5HT2A) for the treatment of neuropsychiatric disorders also activate the closely related 5-HT2B receptor (5HT2B), which can cause valvular heart disease. Now molecular dynamics simulations reveal a minor conformation adopted only by 5HT2A, enabling the design of 5HT2A-selective agonists targeting this conformation with strong antidepressant-like effects in mice.",
-          "pub_date": "2026-12-29",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 503
-        },
-        {
-          "id": 1498,
-          "source": "Nature Chemical Biology",
-          "section": "synbio",
-          "tier": "T1",
-          "priority": 2,
-          "title": "Safer psychedelic therapeutics",
-          "link": "https://www.nature.com/articles/s41589-026-02418-4",
-          "content": "Nature Chemical Biology, Published online: 29 December 2026; doi:10.1038/s41589-026-02418-4 Classic psychedelics activate serotonin 2A receptors (5-HT2A), with probable antidepressant effects, and serotonin 2B receptors (5-HT2B), whose activation is linked with heart-valve disease. Now, molecular dynamics simulations have guided the design of 5-HT2A-selective agonists with antidepressant activity in mice.",
-          "pub_date": "2026-12-29",
-          "is_duplicate": false,
-          "has_content": true,
-          "is_noise": false,
-          "word_count": 408
-        },
-        {
-          "id": 1488,
+          "id": 1485,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -569,7 +539,7 @@
           "word_count": 1200
         },
         {
-          "id": 1489,
+          "id": 1486,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -584,7 +554,7 @@
           "word_count": 946
         },
         {
-          "id": 1493,
+          "id": 1490,
           "source": "bioRxiv SynBio",
           "section": "synbio",
           "tier": "T1",
@@ -604,14 +574,14 @@
         "target": 3,
         "max": 5
       },
-      "total_raw": 179,
-      "total_valid": 35,
-      "total_candidates": 11
+      "total_raw": 176,
+      "total_valid": 33,
+      "total_candidates": 9
     },
     "cross": {
       "candidates": [
         {
-          "id": 1570,
+          "id": 1565,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -626,7 +596,7 @@
           "word_count": 293
         },
         {
-          "id": 1573,
+          "id": 1568,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -641,7 +611,7 @@
           "word_count": 286
         },
         {
-          "id": 1572,
+          "id": 1567,
           "source": "Nature Methods",
           "section": "cross",
           "tier": "T1",
@@ -656,7 +626,7 @@
           "word_count": 251
         },
         {
-          "id": 1294,
+          "id": 1292,
           "source": "Derek Lowe In the Pipeline",
           "section": "cross",
           "tier": "T1",
@@ -671,7 +641,7 @@
           "word_count": 1200
         },
         {
-          "id": 1115,
+          "id": 1113,
           "source": "bioRxiv Immunology",
           "section": "cross",
           "tier": "T1",
@@ -686,7 +656,7 @@
           "word_count": 1200
         },
         {
-          "id": 1116,
+          "id": 1114,
           "source": "bioRxiv Immunology",
           "section": "cross",
           "tier": "T1",
@@ -701,7 +671,7 @@
           "word_count": 1200
         },
         {
-          "id": 1145,
+          "id": 1143,
           "source": "medRxiv Infectious",
           "section": "cross",
           "tier": "T1",
@@ -716,7 +686,7 @@
           "word_count": 1200
         },
         {
-          "id": 1118,
+          "id": 1116,
           "source": "bioRxiv Immunology",
           "section": "cross",
           "tier": "T1",
@@ -743,7 +713,7 @@
     "china": {
       "candidates": [
         {
-          "id": 1371,
+          "id": 1369,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -758,7 +728,7 @@
           "word_count": 50
         },
         {
-          "id": 1372,
+          "id": 1370,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -773,7 +743,7 @@
           "word_count": 50
         },
         {
-          "id": 1373,
+          "id": 1371,
           "source": "疫苗网",
           "section": "china",
           "tier": "T2",
@@ -815,7 +785,7 @@
           "word_count": 1027
         },
         {
-          "id": 1578,
+          "id": 1573,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -830,7 +800,7 @@
           "word_count": 445
         },
         {
-          "id": 1579,
+          "id": 1574,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -845,7 +815,7 @@
           "word_count": 504
         },
         {
-          "id": 1586,
+          "id": 1581,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -860,7 +830,7 @@
           "word_count": 459
         },
         {
-          "id": 1587,
+          "id": 1582,
           "source": "PYMNTS.com",
           "section": "payment",
           "tier": "T2",
@@ -886,9 +856,9 @@
     }
   },
   "meta": {
-    "total_raw": 1602,
-    "dup": 588,
-    "nocontent": 68,
+    "total_raw": 1597,
+    "dup": 590,
+    "nocontent": 65,
     "noise": 4
   }
 }
